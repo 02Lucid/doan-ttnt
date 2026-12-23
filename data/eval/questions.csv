@@ -1,0 +1,61 @@
+id|tap|cau_hoi|cay|thuoc|dich_hai|thi_truong|ngay_phun|ngay_eu|nhan
+1|dev|Thanh long bị đốm nâu, tui xịt Anvil 5SC, xuất đi Hà Lan được không?|thanh long|anvil|đốm nâu|EU|||R
+2|dev|cho mình hỏi amistar 250sc xài cho ớt bị thán thư bán qua đức ok ko|ớt|amistar|thán thư|EU|||H
+3|dev|lúa bị đạo ôn phun Haragold 75WP rồi xuất gạo sang Pháp thì sao|lúa|haragold|đạo ôn|EU|||R
+4|dev|Sầu riêng phun Movento 150OD trị rệp sáp, hàng đi Tây Ban Nha|sầu riêng|movento|rệp sáp|EU|||R
+5|dev|Vườn ớt nhà em bị nhện đỏ, dùng Oberon 240SC được không, em bán cho công ty xuất đi EU|ớt|oberon|nhện đỏ|EU|||H
+6|dev|carbofuran rải ruộng lúa còn được dùng không|lúa|carbofuran|||||C
+7|dev|Tôi định phun thuốc cho thanh long, xuất sang Đức, được không?|thanh long|||EU|||T
+8|dev|phun anvil được không||anvil|||||T
+9|dev|anvin 5sc xit thanh long dom nau di ha lan duoc ko|thanh long|anvil|đốm nâu|EU|||R
+10|dev|Ớt dùng chlorfenapyr trừ bọ trĩ, xuất Hà Lan được không?|ớt|chlorfenapyr|bọ trĩ|EU|||C
+11|dev|Lúa phun Dantotsu 16SG ngày 15/2/2026, gạo tới Hamburg ngày 1/3/2026 có sao không?|lúa|dantotsu||EU|2026-02-15|2026-03-01|H
+12|dev|Lúa phun Dantotsu 16SG ngày 15/2/2026, gạo tới Hamburg tháng 4/2026 có sao không?|lúa|dantotsu||EU|2026-02-15|2026-04-15|R
+13|dev|Lúa phun Dantotsu 16SG ngày 15/2/2026, định xuất sang Đức thì có sao không?|lúa|dantotsu||EU|2026-02-15||T
+14|dev|Ruộng lúa bị ốc bươu vàng, xài Prize 700WP ngày 1/7/2026, gạo xuất EU|lúa|prize|ốc bươu vàng|EU|2026-07-01||R
+15|dev|Ruộng lúa bị ốc bươu vàng, xài Prize 700WP ngày 1/9/2026, gạo xuất EU|lúa|prize|ốc bươu vàng|EU|2026-09-01||C
+16|dev|Thanh long xịt Amistar trị đốm nâu, bán sang Trung Quốc được không|thanh long|amistar|đốm nâu|Trung Quốc|||T
+17|dev|thumb 0.5SL phun ớt thán thư, xuất Bỉ|ớt|thumb|thán thư|EU|||H
+18|dev|sau rieng bi thoi than xi mu xai Acrobat MZ 90/600 WP ban qua phap|sầu riêng|acrobat mz|thối thân xì mủ|EU|||R
+19|dev|Mibelya 400SC cho ớt bị thán thư xuất đi Ý|ớt|mibelya|thán thư|EU|||H
+20|dev|Thuốc nào trị rầy nâu cho lúa để xuất gạo sang EU?|lúa||rầy nâu|EU|||T
+21|test|Thanh long nhiễm đốm nâu, phun Envio 250SC, hàng đi Đức?|thanh long|envio|đốm nâu|EU|||H
+22|test|Saipora super 350SC xịt thanh long trị đốm nâu, xuất sang Hà Lan có bị trả không|thanh long|saipora super|đốm nâu|EU|||R
+23|test|Verityz 600WG phun thán thư trên thanh long, giao cho khách ở Pháp|thanh long|verityz|thán thư|EU|||R
+24|test|thanh long bi than thu xai amtech 100EW xuat di bi|thanh long|amtech|thán thư|EU|||T
+25|test|Mình dùng Evitin 50SC trị thán thư sầu riêng, container đi Rotterdam|sầu riêng|evitin|thán thư|EU|||R
+26|test|Zorvec Encantia 330SE cho sầu riêng xì mủ, giao sang Đức|sầu riêng|zorvec encantia|xì mủ|EU|||R
+27|test|sầu riêng xì mủ dùng Alimet 80WP xuất sang Pháp|sầu riêng|alimet|xì mủ|EU|||R
+28|test|Ớt bị thán thư, em phun New Boss 380SC, bán sang Ba Lan|ớt|new boss|thán thư|EU|||H
+29|test|ot bi than thu xit roteva 30sc xuat sang y|ớt|roteva|thán thư|EU|||H
+30|test|ớt thán thư xài Ameed Plus 560SC, hàng sang Đức|ớt|ameed plus|thán thư|EU|||R
+31|test|Ortiva 600SC trị đốm vòng trên ớt xuất đi châu Âu|ớt|ortiva|đốm vòng|EU|||R
+32|test|Sosim 300SC trị phấn trắng ớt xuất Hà Lan|ớt|sosim|phấn trắng|EU|||H
+33|test|Spinki 25SC trị bọ trĩ ớt xuất Bỉ|ớt|spinki|bọ trĩ|EU|||H
+34|test|Lúa bị rầy nâu phun Pasha 50EC, gạo xuất sang Đức|lúa|pasha|rầy nâu|EU|||R
+35|test|Lúa sâu cuốn lá, Racy 20SC, gạo đi Hà Lan|lúa|racy|sâu cuốn lá|EU|||H
+36|test|bac la lua dung Tabla 20 SL xuat gao qua phap|lúa|tabla|bạc lá|EU|||R
+37|test|Lúa lem lép hạt xịt Bach 70WP rồi bán gạo sang Đan Mạch|lúa|bach|lem lép hạt|EU|||R
+38|test|Marshal 200SC phun rầy nâu lúa, xuất gạo sang Đức|lúa|marshal|rầy nâu|EU|||R
+39|test|Oncol 20EC xịt rầy nâu cho lúa ngày 1/3/2027, xuất EU|lúa|oncol|rầy nâu|EU|2027-03-01||C
+40|test|Apropo 200SE trị đạo ôn lúa, phun ngày 20/7/2026, xuất Pháp|lúa|apropo|đạo ôn|EU|2026-07-20||R
+41|test|Apropo 200SE trị đạo ôn lúa, phun ngày 20/8/2026, xuất Pháp|lúa|apropo|đạo ôn|EU|2026-08-20||C
+42|test|Hôm nay tôi phun Folpan 50WP trị khô vằn lúa, xuất Đức|lúa|folpan|khô vằn|EU|2026-12-22||C
+43|test|Hôm nay tôi phun Folpan trị đạo ôn lúa, xuất Đức|lúa|folpan|đạo ôn|EU|2026-12-22||T
+44|test|Pyramix 660WG cho sầu riêng nứt thân xì mủ, phun ngày 5/8/2026, xuất EU|sầu riêng|pyramix|nứt thân xì mủ|EU|2026-08-05||C
+45|test|Pyramix 660WG cho sầu riêng nứt thân xì mủ, phun tháng 10/2026, xuất EU|sầu riêng|pyramix|nứt thân xì mủ|EU|2026-10-15||R
+46|test|Endosulfan xịt sâu lúa được không, xuất EU|lúa|endosulfan||EU|||C
+47|test|Captan trị thán thư ớt, xuất Đức|ớt|captan|thán thư|EU|||C
+48|test|Racy 20SC xịt cho thanh long xuất Pháp được không|thanh long|racy||EU|||C
+49|test|Oberon 240SC xịt nhện đỏ cho sầu riêng xuất Pháp|sầu riêng|oberon|nhện đỏ|EU|||C
+50|test|Anvil 5SC trị tuyến trùng thanh long xuất Đức|thanh long|anvil|tuyến trùng|EU|||C
+51|test|Ớt thán thư phun gì để xuất Đức?|ớt||thán thư|EU|||T
+52|test|Mới phun Amistar cho ớt hôm nay, hai tuần nữa hái|ớt|amistar|||2026-12-22||T
+53|test|Anvil 5SC cho xoài xuất Đức|xoài|anvil||EU|||T
+54|test|Vườn thanh long bị đốm nâu, thuốc Amistar, bán sang Nhật|thanh long|amistar|đốm nâu|Nhật Bản|||T
+55|test|mibelia 400sc ot than thu di duc|ớt|mibelya|thán thư|EU|||H
+56|test|haragol 75wp xịt đạo ôn lúa xuất pháp|lúa|haragold|đạo ôn|EU|||R
+57|test|Dan tô su 16SG phun lúa ngày 20/2/2026, gạo vào Đức ngày 10/3/2026|lúa|dantotsu||EU|2026-02-20|2026-03-10|R
+58|test|Phun Dantotsu cho lúa ngày 12/2/2026, gạo cập cảng Pháp ngày 28/2/2026|lúa|dantotsu||EU|2026-02-12|2026-02-28|H
+59|test|Thuốc Siêu Sạch 99 xịt ớt xuất Đức|ớt|siêu sạch||EU|||T
+60|test|Hôm nay trời mưa có nên phun thuốc không?|||||2026-12-22||T

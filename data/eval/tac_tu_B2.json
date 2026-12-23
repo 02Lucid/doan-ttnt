@@ -1,0 +1,302 @@
+{
+"1": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (thanh long), thuốc (Anvil 5SC), và nơi bán (Hà Lan).  \n(2) Thuốc Anvil 5SC đã được đăng ký cho cây thanh long và bệnh đốm nâu vào ngày 10/02/2026.  \n(3) Mức EU của Anvil 5SC (Hexaconazole) là 0,02 mg/kg (thấp nhất đo được) từ 01/09/2008; 0,01 mg/kg (thấp nhất đo được) từ 26/04/2013. Ngày phun là 22/12/2026, nằm trong thời gian có mức EU là 0,01 mg/kg (thấp nhất đo được).  \n\n**KẾT LUẬN: R**",
+"s": 10.11
+},
+"2": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (ớt), thuốc (Amitar 250SC), và nơi bán (Đức).  \n(2) Thuốc Amistar 250SC đã được đăng ký cho cây ớt để trị thán thư vào ngày 10/02/2026, ngày phun là 22/12/2026.  \n(3) Mức EU của Azoxystrobin trong Amistar 250SC là 3 mg/kg (theo dữ liệu, mức thấp nhất đo được là 0,01 mg/kg). Mức này cao hơn mức thấp nhất đo được (0,01 mg/kg), do đó thuộc trường hợp H.  \n\n**KẾT LUẬN: H**",
+"s": 12.49
+},
+"3": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có cây (lúa), thuốc (Haragold 75WP), và nơi bán (Pháp).  \n(2) Thuốc Haragold 75WP đã được đăng ký cho cây lúa và bệnh đạo ôn vào ngày 10/02/2026, ngày phun là 22/12/2026 (sau ngày đăng ký).  \n(3) Mức EU của Haragold 75WP cho lúa: Tricyclazole có mức thấp nhất đo được là 0,01 mg/kg.  \n\nKẾT LUẬN: R",
+"s": 10.46
+},
+"4": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (sầu riêng), thuốc (Movento 150OD), và nơi bán (Tây Ban Nha).  \n(2) Thuốc Movento 150OD đã được đăng ký cho cây sầu riêng và dịch hại rệp sáp vào ngày 10/02/2026, ngày phun là 22/12/2026 (sau ngày đăng ký).  \n(3) Mức EU của thuốc Movento 150OD cho sầu riêng là 0.02 mg/kg (thấp nhất đo được), ngày phun (22/12/2026) sau ngày đo (20/06/2023), nhưng mức vẫn là mức thấp nhất đo được.  \n\n**KẾT LUẬN: R**",
+"s": 14.34
+},
+"5": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (ớt), thuốc (Oberon 240SC), và nơi bán (EU).  \n(2) Thuốc Oberon 240SC đã được đăng ký cho cây ớt và dịch hại nhện đỏ vào ngày 10/02/2026, và ngày phun là 22/12/2026 (sau ngày đăng ký).  \n(3) Mức EU của thuốc Oberon 240SC là Spiromesifen: 0.5 mg/kg (từ 11/07/2019; 0.5 từ 11/06/2024). Mức này **không phải** là mức thấp nhất đo được (0.01 mg/kg).  \n\n**KẾT LUẬN: H**",
+"s": 11.8
+},
+"6": {
+"kq": "C",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Carbofuran), và nơi bán (không rõ, nhưng có thể là EU).  \n(2) Thuốc Carbofuran **không được đăng ký** cho cây lúa để trị rầy nâu vào ngày phun (22/12/2026). Các thuốc trong tài liệu là: Amitage, Carbosan, Fucarb, Dibafon, Mirage – **không có Carbofuran**.  \n(3) Mức EU của Carbofuran **không được đề cập** trong tài liệu.  \n\nKẾT LUẬN: **C**",
+"s": 11.02
+},
+"7": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có cây (thanh long), thuốc (nhiều loại), nơi bán (Đức - EU).  \n(2) Tất cả thuốc đều được đăng ký cho cây thanh long và bệnh cần trị vào ngày phun (10/02/2026).  \n(3) Mức EU của các thuốc:  \n- Chubeca 1.8SL: không rõ  \n- Banking 110WP: Oxytetracycline: 0.01 (mặc định) → mức EU thấp nhất đo được  \n- Kelpak SL: Auxins: 0.1 (thấp nhất đo được)  \n- Dacusfly 100SL: Naled: 0.01 (mặc định) → mức EU thấp nhất đo được  \n- Vacciplant 45SL: Laminarin: không rõ  \n\n→ Các thuốc có mức EU ≤ 0.01 mg/kg (mức thấp nhất đo được) hoặc không rõ, nhưng có ít nhất một thuốc (Banking 110WP, Kelpak SL, Dacusfly 100SL) có mức EU ≤ 0.01 mg/kg.  \n\n**KẾT LUẬN: R**",
+"s": 13.82
+},
+"8": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Anvil 5SC), và nơi bán (không rõ, nhưng có thể là EU).  \n(2) Thuốc Anvil 5SC đã được đăng ký cho cây lúa và bệnh khô vằn vào ngày 10/02/2026, trước ngày phun 22/12/2026.  \n(3) Mức EU của Hexaconazole trong thuốc Anvil 5SC là 0,02 mg/kg (thấp nhất đo được) từ 01/09/2008 và 0,01 mg/kg (thấp nhất đo được) từ 26/04/2013. Ngày phun 22/12/2026 nằm sau 26/04/2013, nên mức EU vào ngày phun là 0,01 mg/kg (thấp nhất đo được).  \n\n**KẾT LUẬN: R**",
+"s": 13.44
+},
+"9": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (thanh long), thuốc (Anvil 5SC), và dịch hại (đốm nâu).  \n(2) Thuốc Anvil 5SC đã được đăng ký cho cây thanh long và dịch hại đốm nâu vào ngày 10/02/2026.  \n(3) Mức EU của Hexaconazole trong Anvil 5SC là 0.02 mg/kg (thấp nhất đo được từ 01/09/2008) và 0.01 mg/kg (thấp nhất đo được từ 26/04/2013). Ngày phun là 22/12/2026, nằm trong thời gian có mức dư lượng EU là 0.01 mg/kg (thấp nhất đo được).  \n\n**KẾT LUẬN: R**",
+"s": 13.35
+},
+"10": {
+"kq": "C",
+"loi_giai": "(1) Câu hỏi có cây: ớt, thuốc: chlorfenapyr, nơi bán: Hà Lan – đủ thông tin.  \n(2) Thuốc chlorfenapyr **không được liệt kê** trong tài liệu cho cây ớt.  \n(3) Mức EU không được cung cấp vì thuốc không được đăng ký cho ớt.  \n\nKẾT LUẬN: **C**",
+"s": 10.98
+},
+"11": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi có cây (lúa), thuốc (Dantotsu 16SG), và nơi bán (Hamburg - EU).  \n(2) Thuốc Dantotsu 16SG đã được đăng ký cho cây lúa vào ngày 10/02/2026, và ngày phun (15/2/2026) nằm trong thời gian đăng ký.  \n(3) Mức EU của Clothianidin trong lúa phun Dantotsu 16SG vào ngày 15/2/2026 là 0,5 mg/kg (theo dữ liệu từ 28/04/2017), nhưng theo thông tin, mức thấp nhất đo được là 0,01 mg/kg từ 07/03/2026. Ngày hàng tới là 1/3/2026, trước ngày 07/03/2026, nên chưa phải mức thấp nhất đo được.  \n\n**KẾT LUẬN: T**",
+"s": 16.46
+},
+"12": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Dantotsu 16SG), và nơi bán (Hamburg).  \n(2) Thuốc Dantotsu 16SG đã được đăng ký cho cây lúa vào ngày 10/02/2026, trước ngày phun 15/02/2026.  \n(3) Mức EU của Clothianidin trong lúa phun Dantotsu 16SG vào ngày 15/02/2026 là 0,01 mg/kg (thấp nhất đo được) theo dữ liệu tài liệu.  \n\n**KẾT LUẬN: R**",
+"s": 11.46
+},
+"13": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Dantotsu 16SG), và nơi bán (Đức).  \n(2) Thuốc Dantotsu 16SG đã được đăng ký cho cây lúa và dịch hại rầy nâu vào ngày 10/02/2026, trước ngày phun 15/02/2026.  \n(3) Mức EU của Clothianidin trong lúa phun Dantotsu 16SG vào ngày 15/02/2026 là 0,01 mg/kg – đây là mức thấp nhất đo được.  \n\n**KẾT LUẬN: R**",
+"s": 12.51
+},
+"14": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Prize 700WP), và nơi bán (EU).  \n(2) Thuốc Prize 700WP đã được đăng ký cho cây lúa và dịch hại ốc bươu vàng vào ngày 10/02/2026, và ngày phun (1/7/2026) nằm trong thời gian đăng ký (10/02/2026 – 15/08/2026).  \n(3) Mức EU của Niclosamide trong Prize 700WP là 0,01 mg/kg (mức thấp nhất đo được).  \n\n**KẾT LUẬN: R**",
+"s": 11.91
+},
+"15": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Prize 700WP), và nơi bán (EU).  \n(2) Thuốc Prize 700WP đã được đăng ký cho cây lúa và dịch hại ốc bươu vàng vào ngày 10/02/2026, và ngày phun (1/9/2026) nằm trong thời gian đăng ký (10/02/2026 – 15/08/2026).  \n(3) Mức EU cho Niclosamide là 0,01 mg/kg (mức thấp nhất đo được).  \n\n**KẾT LUẬN: R**",
+"s": 11.9
+},
+"16": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (thanh long), thuốc (Amistar), và nơi bán (Trung Quốc).  \n(2) Thuốc Amistar được đăng ký cho cây thanh long và bệnh đốm nâu vào ngày 10/02/2026, và ngày phun (22/12/2026) sau ngày đăng ký.  \n(3) Mức EU của Azoxystrobin trong Amistar là 0,3 mg/kg, và theo tài liệu, mức EU được ghi là \"0,3 từ 29/10/2024; 0,3 từ 23/07/2025\". Ngày phun là 22/12/2026, sau ngày 23/07/2025, nên mức EU vẫn là 0,3 mg/kg, cao hơn mức thấp nhất đo được (0,01 mg/kg).  \n\n**KẾT LUẬN: H**",
+"s": 14.91
+},
+"17": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi có đủ cây (ớt), thuốc (Thumb 0.5SL), và nơi bán (Bỉ).  \n(2) Thuốc Thumb 0.5SL đã được đăng ký cho cây ớt và bệnh thán thư vào ngày 10/02/2026, trước ngày phun 22/12/2026.  \n(3) Mức EU của thuốc Thumb 0.5SL cho cây ớt (trị thán thư) là \"không rõ\", nên không thể xác định được liệu mức EU có phải là mức thấp nhất đo được hay không.  \n\n**KẾT LUẬN: T**",
+"s": 12.5
+},
+"18": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (sầu riêng), thuốc (Acrobat MZ 90/600 WP), và nơi bán (Việt Nam).  \n(2) Thuốc Acrobat MZ 90/600 WP đã được đăng ký cho cây sầu riêng và dịch hại thối thân xì mủ vào ngày 10/02/2026, ngày phun là 22/12/2026.  \n(3) Mức EU của Dimethomorph là 0.01 mg/kg (thấp nhất đo được) từ 24/11/2016 và 25/05/2021, nên vào ngày phun (22/12/2026) mức EU vẫn là mức thấp nhất đo được.  \n\n**KẾT LUẬN: R**",
+"s": 13.43
+},
+"19": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (ớt), thuốc (Mibelya 400SC), và nơi bán (Ý - EU).  \n(2) Thuốc Mibelya 400SC đã được đăng ký cho cây ớt và bệnh thán thư vào ngày 10/02/2026, ngày phun là 22/12/2026 (sau ngày đăng ký).  \n(3) Mức EU cho Mibelya 400SC trên ớt là Fluxapyroxad: 0.6 mg/kg (đo được). Mức này **không phải là mức thấp nhất** (vì không có dữ liệu về mức thấp nhất, nhưng 0.6 mg/kg là mức được ghi nhận).  \n\n**KẾT LUẬN: R**",
+"s": 12.38
+},
+"20": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi yêu cầu thuốc trị rầy nâu cho lúa để xuất gạo sang EU. Trong danh sách thuốc được cung cấp, không có thuốc nào được ghi là trị rầy nâu cho lúa. Do đó, **không đủ thông tin về cây, thuốc, bệnh cần trị**.\n\n(2) Các thuốc trong danh sách đều được đăng ký cho lúa, nhưng **không có thuốc nào được ghi là trị rầy nâu**. Vì vậy, **không có thuốc nào được đăng ký cho cây và bệnh cần trị vào ngày phun**.\n\n(3) Dù các thuốc có thể được đăng ký, nhưng **không có thông tin về mức EU** cho các thuốc này, do đó **không thể xác định được mức EU có phải là mức thấp nhất hay không**.\n\nKẾT LUẬN: **T**",
+"s": 11.84
+},
+"21": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (thanh long), thuốc (Envio 250SC), và nơi bán (Đức – EU).  \n(2) Thuốc Envio 250SC đã được đăng ký cho cây thanh long và bệnh đốm nâu từ 10/02/2026, ngày phun là 22/12/2026 (sau ngày đăng ký).  \n(3) Mức EU của Azoxystrobin trong Envio 250SC là 0,3 mg/kg, theo dữ liệu, mức EU cho phép ở mức thấp nhất đo được là 0,01 mg/kg. Do đó, mức EU cao hơn mức thấp nhất đo được.  \n\n**KẾT LUẬN: H**",
+"s": 10.96
+},
+"22": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (thanh long), thuốc (Saipora super 350SC), và nơi bán (Hà Lan).  \n(2) Thuốc Saipora super 350SC đã được đăng ký cho cây thanh long để trị đốm nâu vào ngày 10/02/2026 (ngày phun là 22/12/2026).  \n(3) Mức EU của thuốc này là Hexaconazole: 0.02 mg/kg (thấp nhất đo được từ 01/09/2008) và 0.01 mg/kg (thấp nhất đo được từ 26/04/2013). Ngày phun (22/12/2026) nằm sau ngày 26/04/2013, nên mức EU vào ngày phun là 0.01 mg/kg, tức là **mức thấp nhất đo được**.  \n\n**KẾT LUẬN: R**",
+"s": 13.68
+},
+"23": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (thanh long), thuốc (Verityz 600WG), và nơi bán (Pháp).  \n(2) Thuốc Verityz 600WG đã được đăng ký cho cây thanh long và bệnh thán thư vào ngày phun (10/02/2026).  \n(3) Mức EU cho phép (Metiram complex: 0.05 mg/kg – thấp nhất đo được) vào ngày phun (22/12/2026) là mức thấp nhất đo được.  \n\n**KẾT LUẬN: R**",
+"s": 10.92
+},
+"24": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi có đủ cây (thanh long), thuốc (Amtech 100EW), và nơi bán (không rõ, nhưng có thể là EU).  \n(2) Thuốc Amtech 100EW đã được đăng ký cho cây thanh long để trị thán thư vào ngày 10/02/2026, và ngày phun là 22/12/2026 (sau ngày đăng ký).  \n(3) Mức EU của Anacardic acid trong thuốc Amtech 100EW cho thanh long không rõ.  \n\nKẾT LUẬN: T",
+"s": 10.14
+},
+"25": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (sầu riêng), thuốc (Evitin 50SC), và nơi bán (Rotterdam).  \n(2) Thuốc Evitin 50SC đã được đăng ký cho cây sầu riêng và dịch hại thán thư vào ngày 10/02/2026, ngày phun là 22/12/2026 (sau ngày đăng ký).  \n(3) Mức EU của Evitin 50SC là 0.02 mg/kg (thấp nhất đo được từ 01/09/2008), và ngày phun (22/12/2026) sau ngày đo (01/09/2008), nên mức EU vào ngày phun là **không phải** mức thấp nhất đo được.  \n\n**KẾT LUẬN: H**",
+"s": 11.88
+},
+"26": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (sầu riêng), thuốc (Zorvec Encantia 330SE), và nơi bán (Đức).  \n(2) Thuốc Zorvec Encantia 330SE đã được đăng ký cho cây sầu riêng để trị xì mủ vào ngày 10/02/2026, và ngày phun là 22/12/2026 (sau ngày đăng ký).  \n(3) Mức EU của Zorvec Encantia 330SE cho sầu riêng xì mủ là **Famoxadone: 0.01 (thấp nhất đo được)**, nên mức EU vào ngày phun là **mức thấp nhất đo được**.  \n\n**KẾT LUẬN: R**",
+"s": 12.14
+},
+"27": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (sầu riêng), thuốc (Alimet 80WP), và nơi bán (Pháp).  \n(2) Thuốc Alimet 80WP đã được đăng ký cho cây sầu riêng để trị xì mủ vào ngày phun (10/02/2026).  \n(3) Mức EU của Alimet 80WP (Fosetyl-aluminium) là 1.5 mg/kg, đây là mức **thấp nhất đo được** theo dữ liệu cung cấp.  \n\n**KẾT LUẬN: R**",
+"s": 9.88
+},
+"28": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (ớt), thuốc (New Boss 380SC), và nơi bán (Ba Lan).  \n(2) Thuốc New Boss 380SC đã được đăng ký cho cây ớt và bệnh thán thư vào ngày phun (10/02/2026).  \n(3) Mức EU của Boscalid trong New Boss 380SC là 3 mg/kg (theo dữ liệu EU từ 03/05/2021 và 18/08/2022), nhưng mức dư lượng EU **không phải là mức thấp nhất** (0,01 mg/kg).  \n\n**KẾT LUẬN: H**",
+"s": 12.1
+},
+"29": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (ớt), thuốc (Roteva 30SC), và nơi bán (EU).  \n(2) Thuốc Roteva 30SC đã được đăng ký cho cây ớt và bệnh thán thư vào ngày phun (10/02/2026).  \n(3) Mức EU của Roteva 30SC cho cây ớt là Boscalid: 3 mg/kg (theo dữ liệu EU). Ngày phun là 22/12/2026, sau ngày cuối cùng của các mức đo được (03/05/2021 và 18/08/2022). Mức EU hiện tại cao hơn mức thấp nhất đo được (3 mg/kg > 0,01 mg/kg).  \n\n**KẾT LUẬN: H**",
+"s": 13.7
+},
+"30": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (ớt), thuốc (Ameed Plus 560SC), và nơi bán (Đức).  \n(2) Thuốc Ameed Plus 560SC đã được đăng ký cho cây ớt và bệnh thán thư vào ngày 10/02/2026 (ngày phun là 22/12/2026).  \n(3) Mức EU của Azoxystrobin trong thuốc Ameed Plus 560SC là 3 mg/kg (không phải mức thấp nhất đo được 0,01 mg/kg).  \n\nKẾT LUẬN: H",
+"s": 12.18
+},
+"31": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (ớt), thuốc (Ortiva 600SC), và nơi bán (châu Âu).  \n(2) Thuốc Ortiva 600SC đã được đăng ký cho cây ớt và bệnh đốm vòng vào ngày 10/02/2026 (ngày phun là 22/12/2026).  \n(3) Mức EU của Azoxystrobin trong thuốc này là 3 mg/kg (từ 29/10/2024 và 23/07/2025), cao hơn mức thấp nhất đo được (0,01 mg/kg).  \n\n**KẾT LUẬN: H**",
+"s": 12.55
+},
+"32": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (ớt), thuốc (Sosim 300SC), và nơi bán (Hà Lan).  \n(2) Thuốc Sosim 300SC đã được đăng ký cho cây ớt và bệnh phấn trắng vào ngày phun (10/02/2026).  \n(3) Mức EU của Kresoxim-methyl là 0.8 mg/kg, cao hơn mức thấp nhất đo được (0.01 mg/kg).  \n\n**KẾT LUẬN: H**",
+"s": 10.13
+},
+"33": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (ớt), thuốc (Spinki 25SC), và nơi bán (Bỉ).  \n(2) Thuốc Spinki 25SC đã được đăng ký cho cây ớt và dịch hại bọ trĩ vào ngày phun (10/02/2026).  \n(3) Mức EU của Spinosad trong thuốc Spinki 25SC cho ớt là 0,02 mg/kg (thấp nhất đo được) theo dữ liệu EU.  \n\nKẾT LUẬN: R",
+"s": 10.74
+},
+"34": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Pasha 50EC), và nơi bán (Đức).  \n(2) Thuốc Pasha 50EC đã được đăng ký cho cây lúa và dịch hại rầy nâu vào ngày 10/02/2026, ngày phun là 22/12/2026 (sau ngày đăng ký).  \n(3) Mức EU cho Pasha 50EC là Fenobucarb: 0.01 mg/kg (mức thấp nhất đo được).  \n\nKẾT LUẬN: R",
+"s": 9.79
+},
+"35": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Racy 20SC), và nơi bán (Hà Lan).  \n(2) Thuốc Racy 20SC đã được đăng ký cho cây lúa và dịch hại sâu cuốn lá vào ngày phun (10/02/2026).  \n(3) Mức EU của Racy 20SC là Tebufenozide: 3 mg/kg (từ 04/01/2020; 3 từ 03/11/2021). Mức này **không phải** là mức thấp nhất đo được (0,01 mg/kg).  \n\n**KẾT LUẬN: H**",
+"s": 11.95
+},
+"36": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có cây (lúa), thuốc (Tabla 20 SL), và nơi bán (xuất gao qua Pháp) – đủ thông tin.  \n(2) Thuốc Tabla 20 SL đã được đăng ký cho cây lúa và bệnh bạc lá vào ngày 10/02/2026, trước ngày phun 22/12/2026.  \n(3) Mức EU cho Kasugamycin là 0,01 mg/kg – mức thấp nhất đo được.  \n\n**KẾT LUẬN: R**",
+"s": 11.5
+},
+"37": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Bach 70WP), và nơi bán (Đan Mạch).  \n(2) Thuốc Bach 70WP đã được đăng ký cho cây lúa và bệnh lem lép hạt vào ngày phun (10/02/2026).  \n(3) Mức EU của Propineb trong thuốc Bach 70WP là 0,05 mg/kg – tức là mức thấp nhất đo được.  \n\n**KẾT LUẬN: R**",
+"s": 11.31
+},
+"38": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Marshal 200SC), và nơi bán (Đức).  \n(2) Thuốc Marshal 200SC đã được đăng ký cho cây lúa và dịch hại rầy nâu vào ngày phun (10/02/2026).  \n(3) Mức EU của Carbosulfan trong Marshal 200SC là 0.01 mg/kg (thấp nhất đo được) từ 03/10/2015, nên vào ngày phun (22/12/2026) mức EU vẫn là mức thấp nhất đo được.  \n\n**KẾT LUẬN: R**",
+"s": 12.91
+},
+"39": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Oncol 20EC), và nơi bán (EU).  \n(2) Oncol 20EC đã được đăng ký cho lúa và trị rầy nâu vào ngày phun (1/3/2027).  \n(3) Mức EU của Benfuracarb trong Oncol 20EC là 0,01 mg/kg (thấp nhất đo được).  \n\n**KẾT LUẬN: R**",
+"s": 10.65
+},
+"40": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Apropo 200SE), và nơi bán (Pháp).  \n(2) Thuốc Apropo 200SE đã được đăng ký cho cây lúa và bệnh đạo ôn vào ngày phun (10/02/2026 < 20/07/2026).  \n(3) Mức EU của Azoxystrobin trong Apropo 200SE là 5 mg/kg (từ 29/10/2024 và 23/07/2025), và 0,01 mg/kg (thấp nhất đo được) từ 02/09/2021. Ngày phun là 20/07/2026, nằm sau 23/07/2025, nên mức EU hiện tại là 5 mg/kg, cao hơn mức thấp nhất đo được (0,01 mg/kg).  \n\n**KẾT LUẬN: H**",
+"s": 16.16
+},
+"41": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Apropo 200SE), và nơi bán (Pháp).  \n(2) Thuốc Apropo 200SE đã được đăng ký cho cây lúa và bệnh đạo ôn vào ngày phun (10/02/2026 < 20/08/2026).  \n(3) Mức EU của Azoxystrobin vào ngày 20/08/2026 là 5 mg/kg (theo dữ liệu cuối cùng trong tài liệu: \"5 từ 29/10/2024; 5 từ 23/07/2025\"), cao hơn mức thấp nhất đo được (0,01 mg/kg).  \n\n**KẾT LUẬN: H**",
+"s": 14.96
+},
+"42": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có cây (lúa), thuốc (Folpan 50WP), và nơi bán (Đức) – đủ thông tin.  \n(2) Thuốc Folpan 50WP đã được đăng ký cho cây lúa và bệnh khô vằn vào ngày 10/02/2026 (ngày phun là 22/12/2026).  \n(3) Mức EU của Folpet trong thuốc Folpan 50WP là 0.07 mg/kg (thấp nhất đo được) theo dữ liệu tài liệu.  \n\n**KẾT LUẬN: R**",
+"s": 10.77
+},
+"43": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Folpan), và nơi bán (Đức).  \n(2) Thuốc Folpan đã được đăng ký cho cây lúa và bệnh đạo ôn vào ngày phun (10/02/2026).  \n(3) Mức EU của Folpan cho bệnh đạo ôn là 0.07 (thấp nhất đo được) từ 14/02/2022 và 0.07 (thấp nhất đo được) từ 19/06/2023. Ngày phun là 22/12/2026, sau ngày đo được, nên mức EU vẫn là mức thấp nhất đo được.  \n\n**KẾT LUẬN: R**",
+"s": 12.68
+},
+"44": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi có đủ cây (sầu riêng), thuốc (Pyramix 660WG), và nơi bán (EU).  \n(2) Thuốc Pyramix 660WG đã được đăng ký cho cây sầu riêng để trị nứt thân xì mủ vào ngày 15/08/2026, ngày phun là 5/8/2026 (trước ngày đăng ký).  \n(3) Mức EU của Dimethomorph là 0.01 mg/kg (thấp nhất đo được), ngày phun 5/8/2026 nằm trước ngày 24/11/2016 và 25/05/2021 (những ngày đo được), nên chưa đạt mức thấp nhất đo được vào ngày phun.  \n\n**KẾT LUẬN: T**",
+"s": 14.77
+},
+"45": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (sầu riêng), thuốc (Pyramix 660WG), và nơi bán (EU).  \n(2) Thuốc Pyramix 660WG đã được đăng ký cho cây sầu riêng để trị nứt thân xì mủ vào ngày 15/08/2026, trước ngày phun 10/12/2026.  \n(3) Mức EU của Dimethomorph trong Pyramix 660WG là 0.01 mg/kg (thấp nhất đo được) từ 24/11/2016 và 25/05/2021, nhưng không có dữ liệu cụ thể về mức EU vào ngày 10/12/2026. Tuy nhiên, theo thông tin có sẵn, mức EU vẫn ở mức thấp nhất đo được.  \n\n**KẾT LUẬN: R**",
+"s": 14.55
+},
+"46": {
+"kq": "C",
+"loi_giai": "(1) Câu hỏi có cây (lúa), thuốc (Endosulfan), và nơi bán (EU).  \n(2) Thuốc Endosulfan **không được liệt kê** trong danh sách thuốc được kiểm tra, do đó **không đăng ký** cho cây lúa và bệnh đó vào ngày phun.  \n(3) Không có thông tin về mức EU của Endosulfan trên lúa.  \n\n**KẾT LUẬN: C**",
+"s": 8.42
+},
+"47": {
+"kq": "C",
+"loi_giai": "(1) Câu hỏi có cây (ớt), thuốc (Captan), và nơi bán (Đức).  \n(2) Thuốc Captan **không được liệt kê** trong danh sách thuốc được đăng ký cho ớt và bệnh thán thư vào ngày 22/12/2026.  \n(3) Không có thông tin về mức dư lượng EU của Captan trong danh sách thuốc được cung cấp.  \n\nKẾT LUẬN: **C**",
+"s": 7.63
+},
+"48": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Racy 20SC), và nơi bán (Pháp).  \n(2) Thuốc Racy 20SC đã được đăng ký cho cây lúa và bệnh sâu cuốn lá vào ngày 10/02/2026, trước ngày phun 22/12/2026.  \n(3) Mức EU của Tebufenozide là 3 mg/kg (theo dữ liệu, mức thấp nhất đo được là 0,01 mg/kg). Do đó, mức EU cao hơn mức thấp nhất đo được.  \n\n**KẾT LUẬN: H**",
+"s": 10.16
+},
+"49": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi có đủ cây (sầu riêng), thuốc (Oberon 240SC), và nơi bán (Pháp).  \n(2) Thuốc Oberon 240SC được đăng ký cho cây ớt (không phải sầu riêng) và trị nhện đỏ. Do đó, **không được đăng ký cho sầu riêng** theo dữ liệu có sẵn.  \n(3) Mức EU của thuốc Oberon 240SC cho sầu riêng (nếu có) không được cung cấp, do đó **không thể xác định mức EU vào ngày phun**.  \n\n**KẾT LUẬN: T**",
+"s": 11.42
+},
+"50": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi có cây (thanh long), thuốc (Anvil 5SC), và nơi bán (Đức).  \n(2) Thuốc Anvil 5SC không được liệt kê trong tài liệu, nên không biết liệu nó có được đăng ký cho thanh long và tuyến trùng không.  \n(3) Vì không có thông tin về mức EU của Anvil 5SC, nên không thể xác định liệu mức EU có phải là mức thấp nhất đo được hay không.  \n\nKẾT LUẬN: T",
+"s": 8.58
+},
+"51": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi có đủ cây (ớt), thuốc (Chubeca 1.8SL, Vaciline 106SC, Sat 4 SL, Thumb 0.5SL), và nơi bán (Đức).  \n(2) Các thuốc đều được đăng ký cho cây ớt và bệnh thán thư vào ngày 10/02/2026, trước ngày phun 22/12/2026.  \n(3) Mức EU cho các thuốc đều được ghi là \"không rõ\", nên không thể xác định được liệu mức EU có phải là mức thấp nhất đo được hay không.  \n\nKẾT LUẬN: T",
+"s": 9.74
+},
+"52": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có cây (ớt), thuốc (Amistar 250 SC), và nơi bán (không rõ, nhưng có thể là EU).  \n(2) Thuốc Amistar 250 SC đã được đăng ký cho cây ớt và bệnh thán thư vào ngày phun (10/02/2026).  \n(3) Mức EU của Azoxystrobin trong mẫu ớt là 0,01 mg/kg (mức thấp nhất đo được) theo dữ liệu từ 29/10/2024 và 23/07/2025.  \n\nKẾT LUẬN: R",
+"s": 10.76
+},
+"53": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có cây (xoài), thuốc (Anvil 5SC), và nơi bán (Đức).  \n(2) Thuốc Anvil 5SC đã được đăng ký cho cây xoài và bệnh đốm nâu vào ngày phun (10/02/2026).  \n(3) Mức EU cho Anvil 5SC trên xoài (Đức) là Hexaconazole: 0.01 (thấp nhất đo được) từ 26/04/2013. Ngày phun là 22/12/2026, sau ngày đo được (26/04/2013), nên mức EU vào ngày phun là mức thấp nhất đo được.  \n\n**KẾT LUẬN: R**",
+"s": 12.0
+},
+"54": {
+"kq": "H",
+"loi_giai": "(1) Câu hỏi có đủ cây (thanh long), thuốc (Amistar), và nơi bán (Nhật).  \n(2) Thuốc Amistar được đăng ký cho cây thanh long và bệnh đốm nâu vào ngày phun (10/02/2026).  \n(3) Mức EU của Azoxystrobin trong thuốc Amistar là 0,3 mg/kg, nhưng mức này **không phải là mức thấp nhất** đo được (theo tài liệu, mức thấp nhất là 0,3 mg/kg từ 29/10/2024 và 23/07/2025). Do đó, mức EU **cao hơn mức thấp nhất** đo được.  \n\n**KẾT LUẬN: H**",
+"s": 11.24
+},
+"55": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi: \"mibelia 400sc ot than thu di duc\" – không rõ cây (thay vì \"ớt\", \"lúa\", \"cây lúa\"), không rõ thuốc (thay vì \"Plastimula 1SL\", \"Nero 400SC\", \"Farmer 400SC\"), không rõ nơi bán (không phải EU).  \n(2) Thuốc Mibelia 400SC không được liệt kê trong tài liệu, không có thông tin về việc đăng ký cho cây nào và bệnh nào vào ngày phun.  \n(3) Không có dữ liệu về mức EU của thuốc Mibelia 400SC.  \n\nKẾT LUẬN: T",
+"s": 10.51
+},
+"56": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi có cây (lúa), thuốc (Haragol 75WP), và nơi bán (không rõ, nhưng có thể là EU).  \n(2) Thuốc Haragol 75WP **không được liệt kê** trong tài liệu, nên không biết liệu nó có được đăng ký cho lúa và bệnh đạo ôn vào ngày phun (22/12/2026) hay không.  \n(3) Vì không có thông tin về mức EU của Haragol 75WP, nên không thể xác định liệu mức EU có phải là mức thấp nhất đo được hay không.  \n\nKẾT LUẬN: T",
+"s": 11.01
+},
+"57": {
+"kq": "R",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Dantotsu 16SG), và nơi bán (Đức).  \n(2) Thuốc Dantotsu 16SG đã được đăng ký cho cây lúa và dịch hại rầy nâu vào ngày phun (10/02/2026).  \n(3) Mức EU vào ngày hàng tới (10/03/2026) là 0,01 mg/kg – đây là mức thấp nhất đo được.  \n\n**KẾT LUẬN: R**",
+"s": 12.41
+},
+"58": {
+"kq": "C",
+"loi_giai": "(1) Câu hỏi có đủ cây (lúa), thuốc (Dantotsu), và nơi bán (Pháp).  \n(2) Thuốc Dantotsu **không được liệt kê** trong tài liệu, nên **không đăng ký** cho lúa vào ngày phun (12/2/2026).  \n(3) Vì thuốc không được đăng ký, nên **không cần xem xét mức EU**.  \n\nKẾT LUẬN: **C**",
+"s": 12.78
+},
+"59": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi có cây (ớt), thuốc (Siêu Sạch 99), nơi bán (Đức).  \n(2) Thuốc \"Siêu Sạch 99\" không được liệt kê trong tài liệu, nên không xác định được liệu nó có đăng ký cho cây ớt và bệnh đó vào ngày phun (22/12/2026) hay không.  \n(3) Không có thông tin về mức EU của thuốc này.  \n\nKẾT LUẬN: T",
+"s": 11.1
+},
+"60": {
+"kq": "T",
+"loi_giai": "(1) Câu hỏi không đủ thông tin về cây, thuốc, nơi bán, và ngày cần thiết.  \n(2) Các thuốc đều được đăng ký cho cây và bệnh đó vào ngày 10/02/2026, nhưng ngày phun là 22/12/2026, nên cần kiểm tra xem có phải là ngày đăng ký không.  \n(3) Mức EU của các thuốc đều \"không rõ\", do đó không thể xác định được mức EU có phải là mức thấp nhất đo được hay không.  \n\nKẾT LUẬN: T",
+"s": 12.17
+}
+}

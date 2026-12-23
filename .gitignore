@@ -1,0 +1,20 @@
+.venv/
+.cache/
+__pycache__/
+.DS_Store
+~$*
+cong_cu/bao_cao/x[0-9].png
+# Không đăng lại câu hỏi của người khác lên kho công khai
+data/eval/cau_hoi_that.csv
+data/eval/phieu_29_cau.csv
+data/eval/phan_xu.csv
+Phieu_50_cau*.xlsx
+# Kho này công khai: báo cáo và slide có tên, mã sinh viên; bài giảng là của giảng viên. Chép riêng bằng rieng_tu_cho_pc.zip
+BaoCao_Nhom9*
+CLAUDE.md
+cong_cu/
+sheet_nhom9_*.txt
+tailieumonhoc/
+rieng_tu_cho_pc.zip
+nguoi*.xlsx
+data/eval/nhan_nguoi.csv

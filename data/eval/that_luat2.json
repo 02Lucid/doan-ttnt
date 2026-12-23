@@ -1,0 +1,1568 @@
+{
+"0": {
+"cay": "sầu Riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"1": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"2": {
+"cay": "Lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"3": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"4": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"5": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.01
+},
+"6": {
+"cay": "lúa",
+"thuoc": "solito",
+"dich_hai": "bọ trĩ",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"7": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.19
+},
+"8": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"9": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.09
+},
+"10": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"11": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.08
+},
+"12": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"13": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"14": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "bạc lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"15": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "vàng lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.01
+},
+"16": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.18
+},
+"17": {
+"cay": "Lúa",
+"thuoc": "sifata",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"18": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "sau cuon la",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.07
+},
+"19": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.07
+},
+"20": {
+"cay": "ớt",
+"thuoc": "Dekamon",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.01
+},
+"21": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.13
+},
+"22": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "héo xanh",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"23": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "sâu đục thân",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"24": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "vàng lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.01
+},
+"25": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.16
+},
+"26": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"27": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "vàng lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.07
+},
+"28": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "sâu cuốn lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"29": {
+"cay": "Thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"30": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"31": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"32": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"33": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "vàng lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"34": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.01
+},
+"35": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": "hom nay",
+"ngay_eu": null,
+"s": 0.13
+},
+"36": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.14
+},
+"37": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.15
+},
+"38": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.09
+},
+"39": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.12
+},
+"40": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": "ngay 04/2/2015",
+"s": 0.07
+},
+"41": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"42": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.15
+},
+"43": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "rầy",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.11
+},
+"44": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"45": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": "thang 12",
+"ngay_eu": "thang 4",
+"s": 0.12
+},
+"46": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"47": {
+"cay": "lúa",
+"thuoc": "trichoderma",
+"dich_hai": "lúa cỏ",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"48": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "thối quả",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.08
+},
+"49": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.17
+},
+"50": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"51": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.01
+},
+"52": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"53": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"54": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"55": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.17
+},
+"56": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.07
+},
+"57": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.17
+},
+"58": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "đốm nâu",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.17
+},
+"59": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.16
+},
+"60": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"61": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": "ruồi đục quả",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"62": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.01
+},
+"63": {
+"cay": "Lúa",
+"thuoc": null,
+"dich_hai": "lúa cỏ",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"64": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.08
+},
+"65": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"66": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.07
+},
+"67": {
+"cay": "Ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.13
+},
+"68": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"69": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "vàng lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.08
+},
+"70": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": "tắc kè",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.16
+},
+"71": {
+"cay": "Ớt",
+"thuoc": null,
+"dich_hai": "vàng lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"72": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"73": {
+"cay": "ot",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"74": {
+"cay": "thanh long",
+"thuoc": "Ketomium",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"75": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.08
+},
+"76": {
+"cay": "Thanh Long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"77": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"78": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"79": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"80": {
+"cay": "ơt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"81": {
+"cay": "Lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"82": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"83": {
+"cay": "lúa",
+"thuoc": "sunfat",
+"dich_hai": "ốc bươu vàng",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.11
+},
+"84": {
+"cay": "Lúa",
+"thuoc": "Chees",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"85": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"86": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"87": {
+"cay": "ớt",
+"thuoc": "thảo mộc",
+"dich_hai": "thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.16
+},
+"88": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.23
+},
+"89": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"90": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"91": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"92": {
+"cay": "ớt",
+"thuoc": "actara",
+"dich_hai": "thối trái",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"93": {
+"cay": "thanh long",
+"thuoc": "mango97",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"94": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"95": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "vàng lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"96": {
+"cay": "Thanh Long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"97": {
+"cay": "ớt",
+"thuoc": "Chitosan",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.12
+},
+"98": {
+"cay": "Thanh Long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"99": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": "điều hòa sinh trưởng",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.08
+},
+"100": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.01
+},
+"101": {
+"cay": "ỚT",
+"thuoc": null,
+"dich_hai": "sương mai",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"102": {
+"cay": "ớt",
+"thuoc": "score",
+"dich_hai": "sương mai",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"103": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.01
+},
+"104": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"105": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"106": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.15
+},
+"107": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"108": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"109": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.12
+},
+"110": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"111": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"112": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.2
+},
+"113": {
+"cay": "ỚT",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.07
+},
+"114": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.08
+},
+"115": {
+"cay": "Thanh Long",
+"thuoc": "Sulful",
+"dich_hai": "ruồi đục quả",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.19
+},
+"116": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"117": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.12
+},
+"118": {
+"cay": "Sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.21
+},
+"119": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"120": {
+"cay": "ỚT",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.09
+},
+"121": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.17
+},
+"122": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.08
+},
+"123": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "ốc Bươu",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"124": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.01
+},
+"125": {
+"cay": "sầu riêng",
+"thuoc": "google",
+"dich_hai": "sâu đục quả",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.07
+},
+"126": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.07
+},
+"127": {
+"cay": "ớt",
+"thuoc": "Trichoderma",
+"dich_hai": "thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.13
+},
+"128": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"129": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.14
+},
+"130": {
+"cay": "ớt",
+"thuoc": "Exin",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.09
+},
+"131": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "bọ phấn",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.08
+},
+"132": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"133": {
+"cay": "THANH LONG",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"134": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "cháy lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"135": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": "hom nay",
+"ngay_eu": null,
+"s": 0.07
+},
+"136": {
+"cay": "Thanh Long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.17
+},
+"137": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.1
+},
+"138": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.08
+},
+"139": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.17
+},
+"140": {
+"cay": "ớt",
+"thuoc": "Copper",
+"dich_hai": "héo rũ",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.11
+},
+"141": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.2
+},
+"142": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "héo rũ",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.12
+},
+"143": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.18
+},
+"144": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "đốm sọc vi khuẩn",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.02
+},
+"145": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.14
+},
+"146": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.15
+},
+"147": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"148": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "đóm nâu",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"149": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.07
+},
+"150": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"151": {
+"cay": "thanh long",
+"thuoc": "thanks",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.12
+},
+"152": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "bọ trĩ",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.11
+},
+"153": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.09
+},
+"154": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "lem lép hạt",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"155": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.07
+},
+"156": {
+"cay": "Sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.1
+},
+"157": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"158": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.05
+},
+"159": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.14
+},
+"160": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "rầy",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.19
+},
+"161": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "phấn trắng",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.12
+},
+"162": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.03
+},
+"163": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "nhen",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.11
+},
+"164": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "đạo ôn lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.04
+},
+"165": {
+"cay": "ớt",
+"thuoc": "mail",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.11
+},
+"166": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.16
+},
+"167": {
+"cay": "lúa",
+"thuoc": "Tinsuper",
+"dich_hai": "đen lep hạt",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.18
+},
+"168": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.08
+},
+"169": {
+"cay": "lúa",
+"thuoc": "khng",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.06
+},
+"170": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": "thang 11/2009",
+"ngay_eu": null,
+"s": 0.15
+},
+"171": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.17
+},
+"172": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.16
+},
+"173": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 0.07
+}
+}

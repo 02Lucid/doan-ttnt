@@ -1,0 +1,260 @@
+{
+ "mo_ta": "K = (C, R, Rules) + (Keyphrases, Rela). (C, R, Rules) ở file này; (Keyphrases, Rela) là đồ thị trong data/processed/kg_edges.csv.",
+ "C": [
+  {
+   "Name": "Thuốc",
+   "Meaning": "tên thương phẩm trong danh mục được phép sử dụng",
+   "Attrs": {
+    "dạng": "5SC, 50WP...",
+    "văn bản": "TT75 | TT28",
+    "trang": "trang PDF",
+    "hiệu lực từ": "ngày",
+    "hiệu lực đến": "ngày"
+   },
+   "Keyphrases": [
+    "thuốc",
+    "chai",
+    "gói",
+    "tên thương phẩm"
+   ],
+   "Similar": "thuốc"
+  },
+  {
+   "Name": "Hoạt chất",
+   "Meaning": "chất có tác dụng trong thuốc",
+   "Attrs": {
+    "tên EU": "tên chất phía EU",
+    "nhóm dư lượng": "mã định nghĩa dư lượng EU"
+   },
+   "Keyphrases": [
+    "hoạt chất",
+    "gốc"
+   ],
+   "Similar": "hoạt chất"
+  },
+  {
+   "Name": "Cây trồng",
+   "Meaning": "cây được phun",
+   "Attrs": {
+    "nhóm hàng EU": "mã nông sản EU"
+   },
+   "Keyphrases": [
+    "thanh long",
+    "sầu riêng",
+    "ớt",
+    "lúa",
+    "gạo"
+   ],
+   "Similar": "cây"
+  },
+  {
+   "Name": "Dịch hại",
+   "Meaning": "bệnh, sâu, cỏ cần trị",
+   "Attrs": {
+    "tên gọi khác": "cháy lá = đạo ôn"
+   },
+   "Keyphrases": [
+    "bệnh",
+    "sâu",
+    "rầy",
+    "nấm"
+   ],
+   "Similar": "bệnh"
+  },
+  {
+   "Name": "Mức dư lượng EU",
+   "Meaning": "MRL có phiên bản theo thời gian",
+   "Attrs": {
+    "giá trị": "mg/kg",
+    "loại": "riêng | ngưỡng | miễn | chưa rõ",
+    "quy định": "số hiệu",
+    "áp dụng từ": "ngày"
+   },
+   "Keyphrases": [
+    "MRL",
+    "dư lượng",
+    "ngưỡng"
+   ],
+   "Similar": "MRL"
+  },
+  {
+   "Name": "Thị trường",
+   "Meaning": "nơi hàng được bán",
+   "Attrs": {
+    "thuộc EU": "có/không"
+   },
+   "Keyphrases": [
+    "xuất",
+    "bán",
+    "đi"
+   ],
+   "Similar": "thị trường"
+  }
+ ],
+ "R": [
+  {
+   "Name": "chứa",
+   "Meaning": "thuốc có thành phần là hoạt chất",
+   "ConckeyS": [
+    "Thuốc"
+   ],
+   "ConckeyO": [
+    "Hoạt chất"
+   ],
+   "Prop": {
+    "symmetric": 0,
+    "transitive": 0
+   },
+   "Keywords": [
+    "chứa",
+    "thành phần"
+   ]
+  },
+  {
+   "Name": "đăng ký trị",
+   "Meaning": "thuốc được phép dùng trên cây để trị dịch hại, trong khoảng ngày hiệu lực",
+   "ConckeyS": [
+    "Thuốc"
+   ],
+   "ConckeyO": [
+    "Dịch hại",
+    "Cây trồng"
+   ],
+   "Prop": {
+    "symmetric": 0,
+    "transitive": 0
+   },
+   "Keywords": [
+    "trị",
+    "phòng",
+    "đăng ký"
+   ]
+  },
+  {
+   "Name": "bị cấm",
+   "Meaning": "hoạt chất nằm trong danh mục cấm",
+   "ConckeyS": [
+    "Hoạt chất"
+   ],
+   "ConckeyO": [
+    "Danh mục cấm"
+   ],
+   "Prop": {
+    "symmetric": 0,
+    "transitive": 0
+   },
+   "Keywords": [
+    "cấm"
+   ]
+  },
+  {
+   "Name": "có MRL",
+   "Meaning": "hoạt chất có mức dư lượng trên cây, từ một ngày",
+   "ConckeyS": [
+    "Hoạt chất"
+   ],
+   "ConckeyO": [
+    "Mức dư lượng EU"
+   ],
+   "Prop": {
+    "symmetric": 0,
+    "transitive": 0
+   },
+   "Keywords": [
+    "dư lượng",
+    "MRL"
+   ]
+  },
+  {
+   "Name": "tương đương",
+   "Meaning": "hai tên gọi của cùng một dịch hại hoặc hoạt chất",
+   "ConckeyS": [
+    "Dịch hại",
+    "Hoạt chất"
+   ],
+   "ConckeyO": [
+    "Dịch hại",
+    "Hoạt chất"
+   ],
+   "Prop": {
+    "symmetric": 1,
+    "transitive": 1
+   },
+   "Keywords": [
+    "còn gọi là"
+   ]
+  }
+ ],
+ "Rules": [
+  {
+   "id": "L1",
+   "Name": "Hoạt chất cấm",
+   "Neu": "hoạt chất bị cấm",
+   "Thi": "CẤM / KHÔNG ĐĂNG KÝ",
+   "CanCu": "Phụ lục II, Thông tư 75/2025"
+  },
+  {
+   "id": "L2",
+   "Name": "Không đăng ký cho cây",
+   "Neu": "không có cạnh 'đăng ký trị' giữa thuốc và cây còn hiệu lực tại NGÀY PHUN",
+   "Thi": "CẤM / KHÔNG ĐĂNG KÝ",
+   "CanCu": "Phụ lục I, Thông tư 75/2025 và Thông tư 28/2026"
+  },
+  {
+   "id": "L3",
+   "Name": "Đã bị rút hoặc hết hạn",
+   "Neu": "cạnh 'đăng ký trị' từng có nhưng NGÀY PHUN nằm sau ngày kết thúc",
+   "Thi": "CẤM / KHÔNG ĐĂNG KÝ",
+   "CanCu": "Phụ lục I mục 3, Thông tư 28/2026; Điều 2, Thông tư 75/2025"
+  },
+  {
+   "id": "L4",
+   "Name": "Sai dịch hại",
+   "Neu": "thuốc đăng ký cho cây nhưng không trị dịch hại được hỏi",
+   "Thi": "CẤM / KHÔNG ĐĂNG KÝ",
+   "CanCu": "Phụ lục I, Thông tư 75/2025"
+  },
+  {
+   "id": "L5",
+   "Name": "MRL ở ngưỡng",
+   "Neu": "có hoạt chất mà MRL tại NGÀY VÀO EU bằng ngưỡng định lượng hoặc mặc định 0,01",
+   "Thi": "HỢP LỆ TRONG NƯỚC, RỦI RO XUẤT KHẨU",
+   "CanCu": "Quy định 396/2005, Điều 18(1)"
+  },
+  {
+   "id": "L6",
+   "Name": "Thuốc phối trộn",
+   "Neu": "thuốc chứa nhiều hoạt chất",
+   "Thi": "lấy hoạt chất rủi ro nhất",
+   "CanCu": "suy ra từ L5: vượt một chất là lô hàng không đạt"
+  },
+  {
+   "id": "L7",
+   "Name": "MRL cao hơn ngưỡng",
+   "Neu": "mọi hoạt chất có MRL riêng hoặc được EU miễn MRL",
+   "Thi": "HỢP LỆ, MRL CAO HƠN NGƯỠNG",
+   "CanCu": "Quy định 396/2005, Phụ lục II, III, IV"
+  },
+  {
+   "id": "L8",
+   "Name": "Thiếu thông tin",
+   "Neu": "thiếu cây, thuốc, thị trường, dạng thuốc hoặc mức EU",
+   "Thi": "KHÔNG ĐỦ THÔNG TIN, hỏi lại đúng thứ còn thiếu",
+   "CanCu": "nguyên tắc của hệ thống"
+  },
+  {
+   "id": "L9",
+   "Name": "Kết luận đổi theo ngày",
+   "Neu": "thiếu NGÀY VÀO EU và MRL đổi trong 365 ngày sau khi phun làm đổi nhãn",
+   "Thi": "KHÔNG ĐỦ THÔNG TIN, hỏi ngày hàng vào EU",
+   "CanCu": "ví dụ Điều 2, Quy định 2023/334: xét theo ngày nhập khẩu"
+  },
+  {
+   "id": "L10",
+   "Name": "Gợi ý thuốc",
+   "Neu": "biết cây và dịch hại, thuốc rủi ro hoặc chưa có thuốc",
+   "Thi": "liệt kê thuốc cùng 'đăng ký trị', xếp theo mức EU",
+   "CanCu": "suy diễn trên đồ thị"
+  }
+ ]
+}

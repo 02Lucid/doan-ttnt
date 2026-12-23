@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "1",
+  "tap": "dev",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "thanh long",
+   "thuoc": "anvil 5sc",
+   "dich_hai": "dom nau",
+   "thi_truong": "ha lan",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.07041215896606445
+ },
+ {
+  "id": "2",
+  "tap": "dev",
+  "vang": "H",
+  "C": "H",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "amistar 250sc xai",
+   "dich_hai": "than thu",
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.028314828872680664
+ },
+ {
+  "id": "3",
+  "tap": "dev",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "haragold 75wp roi",
+   "dich_hai": "dao on",
+   "thi_truong": "phap",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.6731588840484619
+ },
+ {
+  "id": "4",
+  "tap": "dev",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "sau rieng",
+   "thuoc": "movento 150od tri",
+   "dich_hai": "rep sap",
+   "thi_truong": "tay ban nha",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.025486230850219727
+ },
+ {
+  "id": "5",
+  "tap": "dev",
+  "vang": "H",
+  "C": "H",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "oberon 240sc duoc",
+   "dich_hai": "nhen do",
+   "thi_truong": "eu",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.019150972366333008
+ },
+ {
+  "id": "6",
+  "tap": "dev",
+  "vang": "C",
+  "C": "C",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "carbofuran",
+   "dich_hai": null,
+   "thi_truong": null,
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.025014877319335938
+ },
+ {
+  "id": "7",
+  "tap": "dev",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": "Bạn dùng thuốc tên gì, hoặc hoạt chất gì trên nhãn?",
+  "D_khung": {
+   "cay": "thanh long",
+   "thuoc": null,
+   "dich_hai": null,
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.010113000869750977
+ },
+ {
+  "id": "8",
+  "tap": "dev",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": "Bạn phun cho cây gì? (thanh long, sầu riêng, ớt hoặc lúa)",
+  "D_khung": {
+   "cay": null,
+   "thuoc": "anvil",
+   "dich_hai": null,
+   "thi_truong": null,
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.0051152706146240234
+ },
+ {
+  "id": "9",
+  "tap": "dev",
+  "vang": "R",
+  "C": "R",
+  "D": "T",
+  "D_hoi": "Tên \"anvin 5sc\" chưa rõ. Ý bạn là: Anvil, Anhvinh, Tanwin, Awin?",
+  "D_khung": {
+   "cay": "thanh long",
+   "thuoc": "anvin 5sc",
+   "dich_hai": "dom nau",
+   "thi_truong": "ha lan",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.04073524475097656
+ },
+ {
+  "id": "10",
+  "tap": "dev",
+  "vang": "C",
+  "C": "C",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "chlorfenapyr",
+   "dich_hai": "bo tri",
+   "thi_truong": "ha lan",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.014872074127197266
+ },
+ {
+  "id": "11",
+  "tap": "dev",
+  "vang": "H",
+  "C": "R",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "dantotsu 16sg ngay",
+   "dich_hai": null,
+   "thi_truong": "hamburg",
+   "ngay_phun": "ngay 15/2/2026",
+   "ngay_eu": "ngay 1/3/2026"
+  },
+  "D_s": 0.04716920852661133
+ },
+ {
+  "id": "12",
+  "tap": "dev",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "dantotsu 16sg ngay",
+   "dich_hai": null,
+   "thi_truong": "hamburg",
+   "ngay_phun": "ngay 15/2/2026",
+   "ngay_eu": "thang 4/2026"
+  },
+  "D_s": 0.0426943302154541
+ },
+ {
+  "id": "13",
+  "tap": "dev",
+  "vang": "T",
+  "C": "R",
+  "D": "T",
+  "D_hoi": "Hàng vào EU trước hay từ ngày 07/03/2026?",
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "dantotsu 16sg ngay",
+   "dich_hai": null,
+   "thi_truong": "duc",
+   "ngay_phun": "ngay 15/2/2026",
+   "ngay_eu": null
+  },
+  "D_s": 0.028162002563476562
+ },
+ {
+  "id": "14",
+  "tap": "dev",
+  "vang": "R",
+  "C": "C",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "prize 700wp ngay",
+   "dich_hai": "oc buou vang",
+   "thi_truong": "eu",
+   "ngay_phun": "ngay 1/7/2026",
+   "ngay_eu": null
+  },
+  "D_s": 0.12770295143127441
+ },
+ {
+  "id": "15",
+  "tap": "dev",
+  "vang": "C",
+  "C": "C",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "prize 700wp ngay",
+   "dich_hai": "oc buou vang",
+   "thi_truong": "eu",
+   "ngay_phun": "ngay 1/9/2026",
+   "ngay_eu": null
+  },
+  "D_s": 0.02909994125366211
+ },
+ {
+  "id": "16",
+  "tap": "dev",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "thanh long",
+   "thuoc": "amistar",
+   "dich_hai": "dom nau",
+   "thi_truong": "trung quoc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.011688947677612305
+ },
+ {
+  "id": "17",
+  "tap": "dev",
+  "vang": "H",
+  "C": "H",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "thumb 0.5sl phun",
+   "dich_hai": "than thu",
+   "thi_truong": "bi",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.017105817794799805
+ },
+ {
+  "id": "18",
+  "tap": "dev",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "sau rieng",
+   "thuoc": "acrobat mz",
+   "dich_hai": "thoi than xi mu",
+   "thi_truong": "phap",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.030487060546875
+ },
+ {
+  "id": "19",
+  "tap": "dev",
+  "vang": "H",
+  "C": "H",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "mibelya 400sc cho",
+   "dich_hai": "than thu",
+   "thi_truong": "y",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.015204191207885742
+ },
+ {
+  "id": "20",
+  "tap": "dev",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": null,
+   "dich_hai": "ray nau",
+   "thi_truong": "eu",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 1.3596980571746826
+ },
+ {
+  "id": "21",
+  "tap": "test",
+  "vang": "H",
+  "C": "H",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "thanh long",
+   "thuoc": "envio 250sc",
+   "dich_hai": "dom nau",
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.01868891716003418
+ },
+ {
+  "id": "22",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "thanh long",
+   "thuoc": "saipora super 350sc",
+   "dich_hai": "dom nau",
+   "thi_truong": "ha lan",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.05524015426635742
+ },
+ {
+  "id": "23",
+  "tap": "test",
+  "vang": "R",
+  "C": "T",
+  "D": "T",
+  "D_hoi": "Hàng này bán trong nước hay xuất đi EU?",
+  "D_khung": {
+   "cay": "thanh long",
+   "thuoc": "verityz 600wg phun",
+   "dich_hai": "than thu",
+   "thi_truong": null,
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.012481927871704102
+ },
+ {
+  "id": "24",
+  "tap": "test",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "thanh long",
+   "thuoc": "amtech 100ew xuat",
+   "dich_hai": "than thu",
+   "thi_truong": "bi",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.03528022766113281
+ },
+ {
+  "id": "25",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "sau rieng",
+   "thuoc": "evitin 50sc tri",
+   "dich_hai": "than thu",
+   "thi_truong": "rotterdam",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.04110288619995117
+ },
+ {
+  "id": "26",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "sau rieng",
+   "thuoc": "zorvec encantia 330se",
+   "dich_hai": "xi mu",
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.03584885597229004
+ },
+ {
+  "id": "27",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "sau rieng",
+   "thuoc": "alimet 80wp xuat",
+   "dich_hai": "xi mu",
+   "thi_truong": "phap",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.04268217086791992
+ },
+ {
+  "id": "28",
+  "tap": "test",
+  "vang": "H",
+  "C": "H",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "new boss 380sc",
+   "dich_hai": "than thu",
+   "thi_truong": "ba lan",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.015649795532226562
+ },
+ {
+  "id": "29",
+  "tap": "test",
+  "vang": "H",
+  "C": "H",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "roteva 30sc xuat",
+   "dich_hai": "than thu",
+   "thi_truong": "y",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.014731884002685547
+ },
+ {
+  "id": "30",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "ameed plus 560sc",
+   "dich_hai": "than thu",
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.12868618965148926
+ },
+ {
+  "id": "31",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "ortiva 600sc tri",
+   "dich_hai": "dom vong",
+   "thi_truong": "chau au",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.020637035369873047
+ },
+ {
+  "id": "32",
+  "tap": "test",
+  "vang": "H",
+  "C": "H",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "sosim 300sc tri",
+   "dich_hai": "phan trang",
+   "thi_truong": "ha lan",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.015009880065917969
+ },
+ {
+  "id": "33",
+  "tap": "test",
+  "vang": "H",
+  "C": "H",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "spinki 25sc tri",
+   "dich_hai": "bo tri",
+   "thi_truong": "bi",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.014649152755737305
+ },
+ {
+  "id": "34",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "pasha 50ec",
+   "dich_hai": "ray nau",
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.6194300651550293
+ },
+ {
+  "id": "35",
+  "tap": "test",
+  "vang": "H",
+  "C": "H",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "racy 20sc",
+   "dich_hai": "sau cuon la",
+   "thi_truong": "ha lan",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.016819000244140625
+ },
+ {
+  "id": "36",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "tabla 20 sl",
+   "dich_hai": "bac la",
+   "thi_truong": "phap",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.21111607551574707
+ },
+ {
+  "id": "37",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "bach 70wp roi",
+   "dich_hai": "lem lep hat",
+   "thi_truong": "dan mach",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.4702167510986328
+ },
+ {
+  "id": "38",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "marshal 200sc phun",
+   "dich_hai": "ray nau",
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.5506870746612549
+ },
+ {
+  "id": "39",
+  "tap": "test",
+  "vang": "C",
+  "C": "R",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "oncol 20ec xit",
+   "dich_hai": "ray nau",
+   "thi_truong": "eu",
+   "ngay_phun": "ngay 1/3/2027",
+   "ngay_eu": null
+  },
+  "D_s": 0.3259899616241455
+ },
+ {
+  "id": "40",
+  "tap": "test",
+  "vang": "R",
+  "C": "C",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "apropo 200se tri",
+   "dich_hai": "dao on",
+   "thi_truong": "phap",
+   "ngay_phun": "ngay 20/7/2026",
+   "ngay_eu": null
+  },
+  "D_s": 0.25229787826538086
+ },
+ {
+  "id": "41",
+  "tap": "test",
+  "vang": "C",
+  "C": "C",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "apropo 200se tri",
+   "dich_hai": "dao on",
+   "thi_truong": "phap",
+   "ngay_phun": "ngay 20/8/2026",
+   "ngay_eu": null
+  },
+  "D_s": 0.01616215705871582
+ },
+ {
+  "id": "42",
+  "tap": "test",
+  "vang": "C",
+  "C": "C",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "folpan 50wp tri",
+   "dich_hai": "kho van",
+   "thi_truong": "duc",
+   "ngay_phun": "hom nay",
+   "ngay_eu": null
+  },
+  "D_s": 0.012649297714233398
+ },
+ {
+  "id": "43",
+  "tap": "test",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": "Trên nhãn ghi 50WP hay dạng khác?",
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "folpan",
+   "dich_hai": "dao on",
+   "thi_truong": "duc",
+   "ngay_phun": "hom nay",
+   "ngay_eu": null
+  },
+  "D_s": 0.015321969985961914
+ },
+ {
+  "id": "44",
+  "tap": "test",
+  "vang": "C",
+  "C": "R",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "sau rieng",
+   "thuoc": "pyramix 660wg cho",
+   "dich_hai": "nut than xi mu",
+   "thi_truong": "eu",
+   "ngay_phun": "ngay 5/8/2026",
+   "ngay_eu": null
+  },
+  "D_s": 0.016627073287963867
+ },
+ {
+  "id": "45",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "sau rieng",
+   "thuoc": "pyramix 660wg cho",
+   "dich_hai": "nut than xi mu",
+   "thi_truong": "eu",
+   "ngay_phun": "thang 10/2026",
+   "ngay_eu": null
+  },
+  "D_s": 0.04245114326477051
+ },
+ {
+  "id": "46",
+  "tap": "test",
+  "vang": "C",
+  "C": "C",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "endosulfan",
+   "dich_hai": null,
+   "thi_truong": "eu",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.011703014373779297
+ },
+ {
+  "id": "47",
+  "tap": "test",
+  "vang": "C",
+  "C": "C",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "captan",
+   "dich_hai": "than thu",
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.008301973342895508
+ },
+ {
+  "id": "48",
+  "tap": "test",
+  "vang": "C",
+  "C": "C",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "thanh long",
+   "thuoc": "racy 20sc xit",
+   "dich_hai": null,
+   "thi_truong": "phap",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.010922908782958984
+ },
+ {
+  "id": "49",
+  "tap": "test",
+  "vang": "C",
+  "C": "C",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "sau rieng",
+   "thuoc": "oberon 240sc xit",
+   "dich_hai": "nhen do",
+   "thi_truong": "phap",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.009768962860107422
+ },
+ {
+  "id": "50",
+  "tap": "test",
+  "vang": "C",
+  "C": "C",
+  "D": "C",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "thanh long",
+   "thuoc": "anvil 5sc tri",
+   "dich_hai": "tuyen trung",
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.008607864379882812
+ },
+ {
+  "id": "51",
+  "tap": "test",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": null,
+   "dich_hai": "than thu",
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.11926817893981934
+ },
+ {
+  "id": "52",
+  "tap": "test",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": "Hàng này bán trong nước hay xuất đi EU?",
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "amistar",
+   "dich_hai": null,
+   "thi_truong": null,
+   "ngay_phun": "hom nay",
+   "ngay_eu": null
+  },
+  "D_s": 0.011497020721435547
+ },
+ {
+  "id": "53",
+  "tap": "test",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "xoai",
+   "thuoc": "anvil 5sc cho",
+   "dich_hai": null,
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.004845142364501953
+ },
+ {
+  "id": "54",
+  "tap": "test",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "thanh long",
+   "thuoc": "amistar",
+   "dich_hai": "dom nau",
+   "thi_truong": "nhat",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.010117053985595703
+ },
+ {
+  "id": "55",
+  "tap": "test",
+  "vang": "H",
+  "C": "H",
+  "D": "H",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": "mibelia 400sc",
+   "dich_hai": "than thu",
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.01706409454345703
+ },
+ {
+  "id": "56",
+  "tap": "test",
+  "vang": "R",
+  "C": "R",
+  "D": "R",
+  "D_hoi": null,
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "haragol 75wp",
+   "dich_hai": "dao on",
+   "thi_truong": "phap",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.5306119918823242
+ },
+ {
+  "id": "57",
+  "tap": "test",
+  "vang": "R",
+  "C": "T",
+  "D": "T",
+  "D_hoi": "Bạn dùng thuốc tên gì, hoặc hoạt chất gì trên nhãn?",
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": null,
+   "dich_hai": null,
+   "thi_truong": null,
+   "ngay_phun": "ngay 20/2/2026",
+   "ngay_eu": "ngay 10/3/2026"
+  },
+  "D_s": 0.012846231460571289
+ },
+ {
+  "id": "58",
+  "tap": "test",
+  "vang": "H",
+  "C": "T",
+  "D": "T",
+  "D_hoi": "Hàng này bán trong nước hay xuất đi EU?",
+  "D_khung": {
+   "cay": "lua",
+   "thuoc": "dantotsu",
+   "dich_hai": null,
+   "thi_truong": null,
+   "ngay_phun": "ngay 12/2/2026",
+   "ngay_eu": "ngay 28/2/2026"
+  },
+  "D_s": 0.019867897033691406
+ },
+ {
+  "id": "59",
+  "tap": "test",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": "Bạn dùng thuốc tên gì, hoặc hoạt chất gì trên nhãn?",
+  "D_khung": {
+   "cay": "ot",
+   "thuoc": null,
+   "dich_hai": null,
+   "thi_truong": "duc",
+   "ngay_phun": null,
+   "ngay_eu": null
+  },
+  "D_s": 0.005785703659057617
+ },
+ {
+  "id": "60",
+  "tap": "test",
+  "vang": "T",
+  "C": "T",
+  "D": "T",
+  "D_hoi": "Bạn dùng thuốc tên gì, hoặc hoạt chất gì trên nhãn?",
+  "D_khung": {
+   "cay": null,
+   "thuoc": null,
+   "dich_hai": null,
+   "thi_truong": null,
+   "ngay_phun": "hom nay",
+   "ngay_eu": null
+  },
+  "D_s": 0.007233858108520508
+ }
+]

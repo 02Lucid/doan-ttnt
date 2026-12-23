@@ -1,0 +1,2 @@
+# Chạy LLM trên PC có card NVIDIA. Cài torch trước bằng lệnh trong HUONG_DAN_PC.md, rồi cài file này.
+transformers==5.27.1

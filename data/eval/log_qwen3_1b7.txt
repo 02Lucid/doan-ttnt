@@ -1,0 +1,9 @@
+dev A: đúng 7/20 | cho qua nhầm 0/9 | kết luận sai 1 | hỏi/từ chối thừa 12 | 0.5s/câu
+dev B: đúng 2/20 | cho qua nhầm 0/9 | kết luận sai 17 | hỏi/từ chối thừa 1 | 1.2s/câu
+dev E: đúng 18/20 | cho qua nhầm 0/9 | kết luận sai 0 | hỏi/từ chối thừa 2 | 1.6s/câu | khung đúng {'cay': 0.85, 'thuoc': 0.9, 'dich_hai': 0.85, 'thi_truong': 0.95, 'ngay_phun': 1.0, 'ngay_eu': 1.0}
+test A: đúng 10/40 | cho qua nhầm 0/23 | kết luận sai 1 | hỏi/từ chối thừa 29 | 0.5s/câu
+test B: đúng 9/40 | cho qua nhầm 0/23 | kết luận sai 23 | hỏi/từ chối thừa 8 | 1.2s/câu
+test E: đúng 35/40 | cho qua nhầm 0/23 | kết luận sai 0 | hỏi/từ chối thừa 5 | 1.6s/câu | khung đúng {'cay': 0.92, 'thuoc': 0.85, 'dich_hai': 0.9, 'thi_truong': 0.92, 'ngay_phun': 0.98, 'ngay_eu': 0.98}
+JSON hỏng: 1 | cụm bị loại vì không có trong câu hỏi: 29
+  [dev 9 E] vàng R ra T | anvin 5sc xit thanh long dom nau di ha lan duoc ko | {'thuoc': 'Anvin 5sc', 'dich_hai': 'ha lan'} | hỏi: Bạn phun cho cây gì? (thanh long, sầu riêng, ớt hoặc lúa)
+  [dev 18 E] vàng R ra T | sau rieng bi thoi than xi mu xai Acrobat MZ 90/600 WP ban qua phap | {'thuoc': 'Acrobat MZ 90/600 WP', 'thi_truong': 'pháp', 'ngay_phun': 'sau rieng bi thoi than', 'ngay_eu': 'ban qua'} | hỏi: Bạn phun cho cây gì? (thanh long, sầu riêng, ớt hoặc lúa)

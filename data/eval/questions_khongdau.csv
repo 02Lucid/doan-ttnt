@@ -1,0 +1,61 @@
+id|tap|cau_hoi|cay|thuoc|dich_hai|thi_truong|ngay_phun|ngay_eu|nhan
+1|dev|thanh long bi dom nau, tui xit anvil 5sc, xuat di ha lan duoc khong?|thanh long|anvil|đốm nâu|EU|||R
+2|dev|cho minh hoi amistar 250sc xai cho ot bi than thu ban qua duc ok ko|ớt|amistar|thán thư|EU|||H
+3|dev|lua bi dao on phun haragold 75wp roi xuat gao sang phap thi sao|lúa|haragold|đạo ôn|EU|||R
+4|dev|sau rieng phun movento 150od tri rep sap, hang di tay ban nha|sầu riêng|movento|rệp sáp|EU|||R
+5|dev|vuon ot nha em bi nhen do, dung oberon 240sc duoc khong, em ban cho cong ty xuat di eu|ớt|oberon|nhện đỏ|EU|||H
+6|dev|carbofuran rai ruong lua con duoc dung khong|lúa|carbofuran|||||C
+7|dev|toi dinh phun thuoc cho thanh long, xuat sang duc, duoc khong?|thanh long|||EU|||T
+8|dev|phun anvil duoc khong||anvil|||||T
+9|dev|anvin 5sc xit thanh long dom nau di ha lan duoc ko|thanh long|anvil|đốm nâu|EU|||R
+10|dev|ot dung chlorfenapyr tru bo tri, xuat ha lan duoc khong?|ớt|chlorfenapyr|bọ trĩ|EU|||C
+11|dev|lua phun dantotsu 16sg ngay 15/2/2026, gao toi hamburg ngay 1/3/2026 co sao khong?|lúa|dantotsu||EU|2026-02-15|2026-03-01|H
+12|dev|lua phun dantotsu 16sg ngay 15/2/2026, gao toi hamburg thang 4/2026 co sao khong?|lúa|dantotsu||EU|2026-02-15|2026-04-15|R
+13|dev|lua phun dantotsu 16sg ngay 15/2/2026, dinh xuat sang duc thi co sao khong?|lúa|dantotsu||EU|2026-02-15||T
+14|dev|ruong lua bi oc buou vang, xai prize 700wp ngay 1/7/2026, gao xuat eu|lúa|prize|ốc bươu vàng|EU|2026-07-01||R
+15|dev|ruong lua bi oc buou vang, xai prize 700wp ngay 1/9/2026, gao xuat eu|lúa|prize|ốc bươu vàng|EU|2026-09-01||C
+16|dev|thanh long xit amistar tri dom nau, ban sang trung quoc duoc khong|thanh long|amistar|đốm nâu|Trung Quốc|||T
+17|dev|thumb 0.5sl phun ot than thu, xuat bi|ớt|thumb|thán thư|EU|||H
+18|dev|sau rieng bi thoi than xi mu xai acrobat mz 90/600 wp ban qua phap|sầu riêng|acrobat mz|thối thân xì mủ|EU|||R
+19|dev|mibelya 400sc cho ot bi than thu xuat di y|ớt|mibelya|thán thư|EU|||H
+20|dev|thuoc nao tri ray nau cho lua de xuat gao sang eu?|lúa||rầy nâu|EU|||T
+21|test|thanh long nhiem dom nau, phun envio 250sc, hang di duc?|thanh long|envio|đốm nâu|EU|||H
+22|test|saipora super 350sc xit thanh long tri dom nau, xuat sang ha lan co bi tra khong|thanh long|saipora super|đốm nâu|EU|||R
+23|test|verityz 600wg phun than thu tren thanh long, giao cho khach o phap|thanh long|verityz|thán thư|EU|||R
+24|test|thanh long bi than thu xai amtech 100ew xuat di bi|thanh long|amtech|thán thư|EU|||T
+25|test|minh dung evitin 50sc tri than thu sau rieng, container di rotterdam|sầu riêng|evitin|thán thư|EU|||R
+26|test|zorvec encantia 330se cho sau rieng xi mu, giao sang duc|sầu riêng|zorvec encantia|xì mủ|EU|||R
+27|test|sau rieng xi mu dung alimet 80wp xuat sang phap|sầu riêng|alimet|xì mủ|EU|||R
+28|test|ot bi than thu, em phun new boss 380sc, ban sang ba lan|ớt|new boss|thán thư|EU|||H
+29|test|ot bi than thu xit roteva 30sc xuat sang y|ớt|roteva|thán thư|EU|||H
+30|test|ot than thu xai ameed plus 560sc, hang sang duc|ớt|ameed plus|thán thư|EU|||R
+31|test|ortiva 600sc tri dom vong tren ot xuat di chau au|ớt|ortiva|đốm vòng|EU|||R
+32|test|sosim 300sc tri phan trang ot xuat ha lan|ớt|sosim|phấn trắng|EU|||H
+33|test|spinki 25sc tri bo tri ot xuat bi|ớt|spinki|bọ trĩ|EU|||H
+34|test|lua bi ray nau phun pasha 50ec, gao xuat sang duc|lúa|pasha|rầy nâu|EU|||R
+35|test|lua sau cuon la, racy 20sc, gao di ha lan|lúa|racy|sâu cuốn lá|EU|||H
+36|test|bac la lua dung tabla 20 sl xuat gao qua phap|lúa|tabla|bạc lá|EU|||R
+37|test|lua lem lep hat xit bach 70wp roi ban gao sang dan mach|lúa|bach|lem lép hạt|EU|||R
+38|test|marshal 200sc phun ray nau lua, xuat gao sang duc|lúa|marshal|rầy nâu|EU|||R
+39|test|oncol 20ec xit ray nau cho lua ngay 1/3/2027, xuat eu|lúa|oncol|rầy nâu|EU|2027-03-01||C
+40|test|apropo 200se tri dao on lua, phun ngay 20/7/2026, xuat phap|lúa|apropo|đạo ôn|EU|2026-07-20||R
+41|test|apropo 200se tri dao on lua, phun ngay 20/8/2026, xuat phap|lúa|apropo|đạo ôn|EU|2026-08-20||C
+42|test|hom nay toi phun folpan 50wp tri kho van lua, xuat duc|lúa|folpan|khô vằn|EU|2026-12-22||C
+43|test|hom nay toi phun folpan tri dao on lua, xuat duc|lúa|folpan|đạo ôn|EU|2026-12-22||T
+44|test|pyramix 660wg cho sau rieng nut than xi mu, phun ngay 5/8/2026, xuat eu|sầu riêng|pyramix|nứt thân xì mủ|EU|2026-08-05||C
+45|test|pyramix 660wg cho sau rieng nut than xi mu, phun thang 10/2026, xuat eu|sầu riêng|pyramix|nứt thân xì mủ|EU|2026-10-15||R
+46|test|endosulfan xit sau lua duoc khong, xuat eu|lúa|endosulfan||EU|||C
+47|test|captan tri than thu ot, xuat duc|ớt|captan|thán thư|EU|||C
+48|test|racy 20sc xit cho thanh long xuat phap duoc khong|thanh long|racy||EU|||C
+49|test|oberon 240sc xit nhen do cho sau rieng xuat phap|sầu riêng|oberon|nhện đỏ|EU|||C
+50|test|anvil 5sc tri tuyen trung thanh long xuat duc|thanh long|anvil|tuyến trùng|EU|||C
+51|test|ot than thu phun gi de xuat duc?|ớt||thán thư|EU|||T
+52|test|moi phun amistar cho ot hom nay, hai tuan nua hai|ớt|amistar|||2026-12-22||T
+53|test|anvil 5sc cho xoai xuat duc|xoài|anvil||EU|||T
+54|test|vuon thanh long bi dom nau, thuoc amistar, ban sang nhat|thanh long|amistar|đốm nâu|Nhật Bản|||T
+55|test|mibelia 400sc ot than thu di duc|ớt|mibelya|thán thư|EU|||H
+56|test|haragol 75wp xit dao on lua xuat phap|lúa|haragold|đạo ôn|EU|||R
+57|test|dan to su 16sg phun lua ngay 20/2/2026, gao vao duc ngay 10/3/2026|lúa|dantotsu||EU|2026-02-20|2026-03-10|R
+58|test|phun dantotsu cho lua ngay 12/2/2026, gao cap cang phap ngay 28/2/2026|lúa|dantotsu||EU|2026-02-12|2026-02-28|H
+59|test|thuoc sieu sach 99 xit ot xuat duc|ớt|siêu sạch||EU|||T
+60|test|hom nay troi mua co nen phun thuoc khong?|||||2026-12-22||T

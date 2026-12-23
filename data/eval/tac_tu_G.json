@@ -1,0 +1,785 @@
+{
+"1": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": "bệnh",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.78
+},
+"3": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "nggoj độc",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.54
+},
+"5": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": "Quảng Trị",
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.27
+},
+"7": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.78
+},
+"9": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": "đăc lăc",
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.63
+},
+"11": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "đốm bệnh",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.54
+},
+"13": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.39
+},
+"15": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "vàng lá đen rễ",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.34
+},
+"17": {
+"cay": "lúa",
+"thuoc": "sifata",
+"dich_hai": "cỏ",
+"thi_truong": null,
+"ngay_phun": "20 ngày",
+"ngay_eu": null,
+"s": 3.82
+},
+"19": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": "đốm đen và mốc mốc",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.78
+},
+"21": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.55
+},
+"23": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "sâu đục thân, cháy lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.61
+},
+"25": {
+"cay": null,
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.26
+},
+"27": {
+"cay": "lúa",
+"thuoc": "thuoc trừ đạo ôn và vàng lá",
+"dich_hai": "vàng lá",
+"thi_truong": null,
+"ngay_phun": "5 ngày nay",
+"ngay_eu": null,
+"s": 4.0
+},
+"29": {
+"cay": "Thanh long",
+"thuoc": null,
+"dich_hai": "vẹo và thâm, khi ăn có mùi bị hỏng",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.67
+},
+"31": {
+"cay": "bò",
+"thuoc": null,
+"dich_hai": "viêm tử cung",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.35
+},
+"33": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "vàng lá, khô lá",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.89
+},
+"35": {
+"cay": null,
+"thuoc": "vitamin K",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.12
+},
+"37": {
+"cay": "heo",
+"thuoc": "vitamin ADE",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.87
+},
+"39": {
+"cay": "heo",
+"thuoc": "Catosal bencomlex",
+"dich_hai": "nái vẫn ăn kém",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.04
+},
+"41": {
+"cay": null,
+"thuoc": null,
+"dich_hai": "sâu",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.36
+},
+"43": {
+"cay": "lúa",
+"thuoc": "phun thuốc rầy và vãi nhiều loại phan",
+"dich_hai": "rầy",
+"thi_truong": null,
+"ngay_phun": "khi sạ khoản 1 tuần",
+"ngay_eu": null,
+"s": 4.58
+},
+"45": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.78
+},
+"47": {
+"cay": "nấm rơm",
+"thuoc": "nấm trichoderma",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.99
+},
+"49": {
+"cay": "thanh long ruột đỏ",
+"thuoc": "thuoc diệt mối",
+"dich_hai": "mối",
+"thi_truong": null,
+"ngay_phun": "7ngày",
+"ngay_eu": null,
+"s": 4.5
+},
+"51": {
+"cay": "ớt",
+"thuoc": "thuốc ngừa bệnh thán thư",
+"dich_hai": "thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.82
+},
+"53": {
+"cay": "ớt",
+"thuoc": "2,4D",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.64
+},
+"55": {
+"cay": "rau cải (ngọt, củ, bẹ xanh)",
+"thuoc": null,
+"dich_hai": "hạt màu trắng dưới gốc và lá cây bị cháy từng đám",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.91
+},
+"57": {
+"cay": "thanh long",
+"thuoc": "cycloheximide (CHX)",
+"dich_hai": "nấm trắng",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.45
+},
+"59": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.94
+},
+"61": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": "ruồi đục quả",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.77
+},
+"63": {
+"cay": "lúa",
+"thuoc": "2,4D",
+"dich_hai": "lúa cỏ",
+"thi_truong": null,
+"ngay_phun": "hôm sau",
+"ngay_eu": "khai nước ra",
+"s": 4.31
+},
+"65": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.5
+},
+"67": {
+"cay": "ớt",
+"thuoc": "thuốc ra hoa đậu quả của super(arrow)",
+"dich_hai": "rụng bông",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.37
+},
+"69": {
+"cay": "ớt",
+"thuoc": "thuoc dưỡng",
+"dich_hai": "vàng lá",
+"thi_truong": null,
+"ngay_phun": "được một tháng",
+"ngay_eu": null,
+"s": 4.06
+},
+"71": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "vàng lá, rụng bông, rụng lá, rụng trái non",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.25
+},
+"73": {
+"cay": "toi",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.47
+},
+"75": {
+"cay": "giun quế",
+"thuoc": "thuốc diệt kiến",
+"dich_hai": "kiến lửa",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.02
+},
+"77": {
+"cay": "ớt chỉ thiên",
+"thuoc": null,
+"dich_hai": "lủng lỗ thối",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.8
+},
+"79": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.4
+},
+"81": {
+"cay": "lúa",
+"thuoc": "2,4D",
+"dich_hai": "cứng cây và ra rể nhiều",
+"thi_truong": "Dức Linh tỉnh Bình Thuận",
+"ngay_phun": "vị Hè Thu",
+"ngay_eu": null,
+"s": 4.66
+},
+"83": {
+"cay": "lúa",
+"thuoc": "đồng sunfat và vôi bột",
+"dich_hai": "ốc bươu vàng",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.38
+},
+"85": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "thối",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.62
+},
+"87": {
+"cay": "ớt",
+"thuoc": "thuốc hữu cơ",
+"dich_hai": "thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.27
+},
+"89": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": "bình thuận",
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.07
+},
+"91": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": "bệnh cây thanh long",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 3.95
+},
+"93": {
+"cay": "thanh long",
+"thuoc": "mango97+thiên nông +canxi bo+tai voi",
+"dich_hai": null,
+"thi_truong": "ace bình thuận",
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.79
+},
+"95": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "vàng lá gân xanh",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.56
+},
+"97": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.24
+},
+"99": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": "thối rễ",
+"thi_truong": "Bình Thuận",
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.42
+},
+"101": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "sương mai",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.77
+},
+"103": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": "bệnh",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.79
+},
+"105": {
+"cay": "lúa",
+"thuoc": "thuoc trừ cỏ",
+"dich_hai": "cỏ",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.18
+},
+"107": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "bệnh hại cây ớt",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.56
+},
+"109": {
+"cay": "thanh long đỏ",
+"thuoc": null,
+"dich_hai": "nấm thân rụng hoa",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.74
+},
+"111": {
+"cay": "thanh long",
+"thuoc": "thuoc vuốt trắng vuốt tai thanh long",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.59
+},
+"113": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "ỚT quéo đọt",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 6.32
+},
+"115": {
+"cay": "Thanh Long",
+"thuoc": "Sulful",
+"dich_hai": "ruồi đục quả",
+"thi_truong": null,
+"ngay_phun": "Hôm trước",
+"ngay_eu": null,
+"s": 6.75
+},
+"117": {
+"cay": "sầu riêng",
+"thuoc": "3.8",
+"dich_hai": "con gì mà ăn lủn lổ quá trời",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 6.88
+},
+"119": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "bệnh",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.87
+},
+"121": {
+"cay": "xương rồng",
+"thuoc": "thuoc kích rễ",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 7.11
+},
+"123": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": "ốc Bươu",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.82
+},
+"125": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": "lổ nhỏ",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.59
+},
+"127": {
+"cay": "ớt",
+"thuoc": "Trichoderma",
+"dich_hai": "bệnh thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.73
+},
+"129": {
+"cay": "ớt sừng xanh",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.31
+},
+"131": {
+"cay": "lúa",
+"thuoc": "thuốc trừ cỏ",
+"dich_hai": "cỏ",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.29
+},
+"133": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.9
+},
+"135": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.9
+},
+"137": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.22
+},
+"139": {
+"cay": "rau",
+"thuoc": "ớt, tỏi, hành, gừng",
+"dich_hai": "sâu bọ hại rau",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.68
+},
+"141": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.96
+},
+"143": {
+"cay": "lúa",
+"thuoc": "thuốc trừ sâu",
+"dich_hai": "sâu hại lúa",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 6.46
+},
+"145": {
+"cay": "sầu riêng",
+"thuoc": null,
+"dich_hai": "sâu bệnh",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.6
+},
+"147": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "bệnh",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.68
+},
+"149": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.67
+},
+"151": {
+"cay": "thanh long",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.82
+},
+"153": {
+"cay": null,
+"thuoc": "thuoc",
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.58
+},
+"155": {
+"cay": "ớt sừng",
+"thuoc": null,
+"dich_hai": "thán thư",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.48
+},
+"157": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "bệnh lá đốm trắng",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.42
+},
+"159": {
+"cay": "lúa nước",
+"thuoc": null,
+"dich_hai": "bệnh học cây trồng",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.74
+},
+"161": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "con muỗi màu trắng đục",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.48
+},
+"163": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "thui",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 5.25
+},
+"165": {
+"cay": "ớt",
+"thuoc": null,
+"dich_hai": "đốm lá trắng",
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.91
+},
+"167": {
+"cay": "lúa",
+"thuoc": "Tinsuper",
+"dich_hai": "đen lep hạt",
+"thi_truong": null,
+"ngay_phun": "những ngày vừa qua",
+"ngay_eu": "kéo dài từ ngày 23-28/8",
+"s": 5.73
+},
+"169": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.64
+},
+"171": {
+"cay": "lúa",
+"thuoc": "thuoc trừ cỏ",
+"dich_hai": "cỏ",
+"thi_truong": null,
+"ngay_phun": "trước nảy mầm hoặc sau nảy mầm sớm",
+"ngay_eu": null,
+"s": 5.71
+},
+"173": {
+"cay": "lúa",
+"thuoc": null,
+"dich_hai": null,
+"thi_truong": null,
+"ngay_phun": null,
+"ngay_eu": null,
+"s": 4.47
+}
+}

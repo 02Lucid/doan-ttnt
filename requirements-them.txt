@@ -1,0 +1,9 @@
+# Chỉ cần khi làm lại dữ liệu từ PDF (src/02, src/09)
+pdfplumber==0.11.11
+pypdfium2==5.16.0
+# Chỉ cần khi đo lại các mô hình nhúng (src/04)
+scikit-learn==1.10.0
+sentence-transformers==6.3.0
+sentencepiece==0.2.3
+torch==2.16.0
+transformers==5.27.1

@@ -1,0 +1,140 @@
+ma,cay,hoat_chat,dang_ky_VN,mrl,nhan
+2021.0872,ớt,propiconazole,False,0.01,ngưỡng
+2022.242,thanh long,dithiocarbamates,True,0.05,ngưỡng
+2022.0402,lúa,tricyclazole,True,0.01,ngưỡng
+2023.896,thanh long,acetamiprid,False,0.01,ngưỡng
+2023.896,thanh long,pyraclostrobin,True,0.02,ngưỡng
+2023.896,thanh long,thiamethoxam,False,0.01,ngưỡng
+2023.8728,ớt,chlorfenapyr,False,0.01,ngưỡng
+2023.8728,ớt,dinotefuran,False,,"không có trong bảng (mặc định 0,01)"
+2023.8728,ớt,hexaconazole,False,0.01,ngưỡng
+2023.8728,ớt,permethrin,False,0.05,ngưỡng
+2023.7231,thanh long,carbendazim,False,,"không có trong bảng (mặc định 0,01)"
+2023.7231,thanh long,lambdacyhalothrin,False,0.01,ngưỡng
+2023.6773,thanh long,cypermethrin,False,0.05,ngưỡng
+2023.6773,thanh long,lambdacyhalothrin,False,0.01,ngưỡng
+2023.6773,thanh long,thiamethoxam,False,0.01,ngưỡng
+2023.6468,ớt,chlorfenapyr,False,0.01,ngưỡng
+2023.6468,ớt,hexaconazole,False,0.01,ngưỡng
+2023.6242,thanh long,forchlorfenuron,False,0.01,ngưỡng
+2023.4912,ớt,dimethoate,False,0.01,ngưỡng
+2023.4912,ớt,dinotefuran,False,,"không có trong bảng (mặc định 0,01)"
+2023.4912,ớt,flusilazole,False,0.01,ngưỡng
+2023.4912,ớt,hexaconazole,False,0.01,ngưỡng
+2023.4912,ớt,omethoate,False,0.01,ngưỡng
+2023.4912,ớt,permethrin,False,0.05,ngưỡng
+2023.4912,ớt,phenthoate,False,,"không có trong bảng (mặc định 0,01)"
+2023.4912,ớt,tricyclazole,False,0.01,ngưỡng
+2023.4908,ớt,chlorfenapyr,False,0.01,ngưỡng
+2023.4908,ớt,hexaconazole,False,0.01,ngưỡng
+2023.4908,ớt,prochloraz,False,0.03,ngưỡng
+2023.4908,ớt,propiconazole,False,0.01,ngưỡng
+2023.4908,ớt,tricyclazole,False,0.01,ngưỡng
+2023.4004,sầu riêng,procymidone,False,0.01,ngưỡng
+2023.4004,sầu riêng,carbendazim,False,,"không có trong bảng (mặc định 0,01)"
+2023.4004,sầu riêng,metalaxyl,False,,"không có trong bảng (mặc định 0,01)"
+2023.4004,sầu riêng,permethrin,False,0.05,ngưỡng
+2023.4004,sầu riêng,profenofos,False,0.01,ngưỡng
+2023.3885,thanh long,acetamiprid,False,0.01,ngưỡng
+2023.3885,thanh long,chlorothalonil,True,0.01,ngưỡng
+2023.3424,ớt,chlorfenapyr,False,0.01,ngưỡng
+2023.3424,ớt,hexaconazole,False,0.01,ngưỡng
+2023.1975,thanh long,forchlorfenuron,False,0.01,ngưỡng
+2023.1727,thanh long,dithiocarbamates,True,0.05,ngưỡng
+2023.0982,ớt,chlorfenapyr,False,0.01,ngưỡng
+2024.9255,ớt,chlorothalonil,True,0.01,ngưỡng
+2024.9248,ớt,chlorothalonil,True,0.01,ngưỡng
+2024.9244,ớt,chlorothalonil,True,0.01,ngưỡng
+2024.924,ớt,chlorothalonil,True,0.01,ngưỡng
+2024.9222,ớt,propiconazole,False,0.01,ngưỡng
+2024.9214,thanh long,chlorfenapyr,False,0.01,ngưỡng
+2024.7013,thanh long,dimethomorph,True,0.01,ngưỡng
+2024.7013,thanh long,dithiocarbamates,True,0.05,ngưỡng
+2024.5408,ớt,propiconazole,False,0.01,ngưỡng
+2024.5407,ớt,propiconazole,False,0.01,ngưỡng
+2024.5403,ớt,propiconazole,False,0.01,ngưỡng
+2024.5365,ớt,propiconazole,False,0.01,ngưỡng
+2024.531,ớt,chlorfenapyr,False,0.01,ngưỡng
+2024.5271,sầu riêng,acetamiprid,False,0.01,ngưỡng
+2024.5271,sầu riêng,dimethomorph,True,0.01,ngưỡng
+2024.5271,sầu riêng,lambdacyhalothrin,False,0.01,ngưỡng
+2024.5016,ớt,permethrin,False,0.05,ngưỡng
+2024.5016,ớt,tolfenpyrad,False,,"không có trong bảng (mặc định 0,01)"
+2024.5014,ớt,permethrin,False,0.05,ngưỡng
+2024.4643,sầu riêng,acetamiprid,False,0.01,ngưỡng
+2024.4643,sầu riêng,dimethomorph,True,0.01,ngưỡng
+2024.4643,sầu riêng,lambdacyhalothrin,False,0.01,ngưỡng
+2024.4632,sầu riêng,azoxystrobin,True,0.01,ngưỡng
+2024.4632,sầu riêng,carbendazim,False,,"không có trong bảng (mặc định 0,01)"
+2024.4632,sầu riêng,dimethomorph,True,0.01,ngưỡng
+2024.4632,sầu riêng,fipronil,False,0.005,ngưỡng
+2024.4632,sầu riêng,metalaxyl,False,,"không có trong bảng (mặc định 0,01)"
+2024.4205,ớt,chlorfenapyr,False,0.01,ngưỡng
+2024.4185,sầu riêng,azoxystrobin,True,0.01,ngưỡng
+2024.4185,sầu riêng,procymidone,False,0.01,ngưỡng
+2024.4185,sầu riêng,acephate,False,0.01,ngưỡng
+2024.4185,sầu riêng,acetamiprid,False,0.01,ngưỡng
+2024.4185,sầu riêng,buprofezin,False,0.01,ngưỡng
+2024.4185,sầu riêng,carbendazim,False,,"không có trong bảng (mặc định 0,01)"
+2024.4185,sầu riêng,chlorantraniliprole,True,0.01,ngưỡng
+2024.4185,sầu riêng,chlorfluazuron,False,,"không có trong bảng (mặc định 0,01)"
+2024.4185,sầu riêng,dimethomorph,True,0.01,ngưỡng
+2024.4185,sầu riêng,dinotefuran,True,,"không có trong bảng (mặc định 0,01)"
+2024.4185,sầu riêng,fenitrothion,False,0.01,ngưỡng
+2024.4185,sầu riêng,fenpropathrin,False,0.01,ngưỡng
+2024.4185,sầu riêng,fenvalerate,False,0.02,ngưỡng
+2024.4185,sầu riêng,hexaconazole,True,0.01,ngưỡng
+2024.4185,sầu riêng,imidacloprid,False,0.01,ngưỡng
+2024.4185,sầu riêng,lambdacyhalothrin,False,0.01,ngưỡng
+2024.4185,sầu riêng,methamidophos,False,0.01,ngưỡng
+2024.3731,sầu riêng,acephate,False,0.01,ngưỡng
+2024.3731,sầu riêng,methamidophos,False,0.01,ngưỡng
+2024.3562,ớt,diafenthiuron,True,,"không có trong bảng (mặc định 0,01)"
+2024.3562,ớt,permethrin,False,0.05,ngưỡng
+2024.3562,ớt,profenofos,False,0.01,ngưỡng
+2024.2543,thanh long,chlorothalonil,True,0.01,ngưỡng
+2024.2543,thanh long,iprodione,True,0.01,ngưỡng
+2024.1404,sầu riêng,azoxystrobin,True,0.01,ngưỡng
+2024.1404,sầu riêng,acetamiprid,False,0.01,ngưỡng
+2024.1404,sầu riêng,dimethomorph,True,0.01,ngưỡng
+2024.1404,sầu riêng,dinotefuran,True,,"không có trong bảng (mặc định 0,01)"
+2024.1404,sầu riêng,fipronil,False,0.005,ngưỡng
+2024.1404,sầu riêng,flubendiamide,True,0.01,ngưỡng
+2024.1404,sầu riêng,imidacloprid,False,0.01,ngưỡng
+2024.1404,sầu riêng,metalaxyl,False,,"không có trong bảng (mặc định 0,01)"
+2024.1404,sầu riêng,prochloraz,False,0.03,ngưỡng
+2024.1404,sầu riêng,profenofos,False,0.01,ngưỡng
+2024.1404,sầu riêng,propiconazole,False,0.01,ngưỡng
+2024.1404,sầu riêng,pyraclostrobin,True,0.02,ngưỡng
+2024.1404,sầu riêng,thiamethoxam,False,0.01,ngưỡng
+2024.1404,sầu riêng,tricyclazole,False,0.01,ngưỡng
+2024.1366,ớt,chlorfenapyr,False,0.01,ngưỡng
+2024.1327,ớt,chlorfenapyr,False,0.01,ngưỡng
+2024.1185,ớt,permethrin,False,0.05,ngưỡng
+2024.1184,thanh long,forchlorfenuron,False,0.01,ngưỡng
+2024.0271,thanh long,forchlorfenuron,False,0.01,ngưỡng
+2024.0171,ớt,carbofuran,False,0.002,ngưỡng
+2024.0171,ớt,chlorfenapyr,False,0.01,ngưỡng
+2024.0171,ớt,famoxadone,False,0.01,ngưỡng
+2024.0171,ớt,hexaconazole,False,0.01,ngưỡng
+2024.0171,ớt,tricyclazole,False,0.01,ngưỡng
+2024.0123,thanh long,forchlorfenuron,False,0.01,ngưỡng
+2024.0123,thanh long,chlorfenapyr,False,0.01,ngưỡng
+2024.0057,thanh long,propamocarb,False,0.01,ngưỡng
+2025.10439,thanh long,chlorfenapyr,False,0.01,ngưỡng
+2025.10439,thanh long,iprodione,True,0.01,ngưỡng
+2025.10041,thanh long,carbendazim,False,,"không có trong bảng (mặc định 0,01)"
+2025.7844,thanh long,dithiocarbamates,True,0.05,ngưỡng
+2025.7715,ớt,chlorfenapyr,False,0.01,ngưỡng
+2025.6921,thanh long,dithiocarbamates,True,0.05,ngưỡng
+2025.3474,thanh long,permethrin,False,0.05,ngưỡng
+2025.3152,thanh long,dithiocarbamates,True,0.05,ngưỡng
+2025.0767,thanh long,forchlorfenuron,False,0.01,ngưỡng
+2025.0767,thanh long,dithiocarbamates,True,0.05,ngưỡng
+2025.0767,thanh long,propiconazole,False,0.01,ngưỡng
+2025.0767,thanh long,thiamethoxam,False,0.01,ngưỡng
+2025.063,thanh long,dithiocarbamates,True,0.05,ngưỡng
+2025.054,thanh long,pyraclostrobin,True,0.02,ngưỡng
+2026.5882,lúa,tricyclazole,True,0.01,ngưỡng
+2026.4044,thanh long,iprodione,True,0.01,ngưỡng
+2026.2534,ớt,chlorfenapyr,False,0.01,ngưỡng

@@ -1,0 +1,182 @@
+cay,dich_hai,so_thuoc,tot,chua_ro,rui_ro
+lúa,(exin r) đạo ôn,1,0,1,0
+lúa,bạc lá,212,27,67,118
+lúa,bạc lá do vi khuẩn,2,1,1,0
+lúa,bạc lá vi khuẩn,1,0,0,1
+lúa,bệnh lúa von,1,0,0,1
+lúa,bọ phấn,2,0,0,2
+lúa,bọ phấn trắng,5,0,0,5
+lúa,bọ trĩ,234,34,1,199
+lúa,bọ xít,57,17,2,38
+lúa,bọ xít dài,8,2,1,5
+lúa,bọ xít hôi,17,4,0,13
+lúa,chuột,5,0,0,5
+lúa,cháy bìa lá,2,1,1,0
+lúa,châu chấu,1,0,0,1
+lúa,cuốn lá,2,1,0,1
+lúa,cào cào,1,0,0,1
+lúa,cỏ,448,35,2,411
+lúa,cổ bông,1,0,0,1
+lúa,fenclorim 0.2%: cỏ,1,0,0,1
+lúa,hoa cúc,1,0,1,0
+lúa,khô văn,1,0,0,1
+lúa,khô vắn,1,0,0,1
+lúa,khô vằn,246,39,19,188
+lúa,khô đầu lá,1,0,1,0
+lúa,kích thích sinh trưởng,115,47,28,40
+lúa,kích thích sinh tưởng,1,0,0,1
+lúa,lem lép hạt,423,83,30,310
+lúa,lem lép hạt do vi khuẩn,3,1,0,2
+lúa,lem lép hạt lúa,1,0,1,0
+lúa,lép vàng,1,0,0,1
+lúa,lép vàng vi khuẩn,2,0,1,1
+lúa,lúa cỏ,4,0,0,4
+lúa,lúa von,11,0,6,5
+lúa,muỗi hành,1,0,0,1
+lúa,mọt bột đỏ,1,1,0,0
+lúa,mọt đục hạt nhỏ,1,1,0,0
+lúa,nhện,1,0,0,1
+lúa,nhện gié,207,12,2,193
+lúa,nấm fusarium sp. gây bệnh thối rễ,1,0,1,0
+lúa,ruồi,1,0,0,1
+lúa,ruồi hại lá,1,0,0,1
+lúa,rầy,7,1,1,5
+lúa,rầy lưng trắng,38,2,0,36
+lúa,rầy nâu,582,39,10,533
+lúa,rầy nâu nhỏ,4,1,0,3
+lúa,rầy phấn trắng,1,0,0,1
+lúa,rầy xanh,8,2,0,6
+lúa,sân năn,1,0,0,1
+lúa,sâu cuôn lá,1,0,0,1
+lúa,sâu cuốn lá,628,80,26,522
+lúa,sâu cuốn lá nhỏ,21,2,2,17
+lúa,sâu cắn gié,1,0,0,1
+lúa,sâu gai,1,0,0,1
+lúa,sâu keo,22,9,0,13
+lúa,sâu năn,8,1,0,7
+lúa,sâu phao,24,9,0,15
+lúa,sâu phao sâu đục bẹ,1,0,0,1
+lúa,sâu phao đục bẹ,26,3,0,23
+lúa,sâu trong đất,1,0,0,1
+lúa,sâu đục bẹ,83,6,0,77
+lúa,sâu đục thân,185,18,25,142
+lúa,thối bẹ,4,0,1,3
+lúa,thối gốc do vi khuẩn,1,0,0,1
+lúa,thối gốc vi khuẩn,2,0,1,1
+lúa,thối hạt,1,0,0,1
+lúa,thối hạt vi khuẩn,2,1,1,0
+lúa,thối mạ,2,0,2,0
+lúa,thối thân,8,0,3,5
+lúa,thối thân lúa,1,0,0,1
+lúa,thối thân vi khuẩn,1,0,1,0
+lúa,tiêm lửa,1,1,0,0
+lúa,tuyến trùng,5,1,3,1
+lúa,tăng hiệu quả của nhóm thuốc trừ cỏ chọn lọc sau nảy mầm,1,0,1,0
+lúa,vàng lá,2,0,0,2
+lúa,vàng lá vi khuẩn,1,0,0,1
+lúa,xử lý hạt,1,0,0,1
+lúa,xử lý hạt giống bệnh lúa von,1,0,1,0
+lúa,xử lý hạt giống trừ bệnh lúa von,19,7,1,11
+lúa,xử lý hạt giống trừ bệnh đạo ôn,1,1,0,0
+lúa,xử lý hạt giống trừ bọ trĩ,12,0,0,12
+lúa,xử lý hạt giống trừ lúa von,1,0,0,1
+lúa,xử lý hạt giống trừ rầy nâu,7,0,0,7
+lúa,xử lý hạt giống trừ sâu đục thân,1,0,0,1
+lúa,xử lý hạt giống trừ đạo ôn,1,0,0,1
+lúa,xử lý hạt giống để kích thích sinh trưởng,1,0,0,1
+lúa,xử lý hạt giống để trừ bọ trĩ,1,0,0,1
+lúa,xử lý hạt giống để điều hoà sinh trưởng,1,0,1,0
+lúa,đen lép hạt,1,0,1,0
+lúa,đen lép hạt do vi khuẩn,1,0,0,1
+lúa,điều hoà sinh trưởng,8,2,0,6
+lúa,điều hòa sinh trưởng,4,0,0,4
+lúa,đạo ôn,496,84,40,372
+lúa,đạo ôn cổ bông,2,1,0,1
+lúa,đạo ôn lá,2,1,0,1
+lúa,đốm gạch,1,0,1,0
+lúa,đốm nâu,10,2,1,7
+lúa,đốm sọc,4,0,1,3
+lúa,đốm sọc vi khuẩn,14,0,7,7
+lúa,đốm vằn,2,0,0,2
+lúa,ốc bươu vàng,154,0,28,126
+sầu riêng,bệnh do nấm phythophthora,1,0,0,1
+sầu riêng,chảy gôm,1,0,0,1
+sầu riêng,chảy mủ,1,0,0,1
+sầu riêng,cỏ,1,0,0,1
+sầu riêng,ghẻ loét,2,0,2,0
+sầu riêng,kích thích sinh trưởng,3,2,0,1
+sầu riêng,nhện đỏ,2,0,0,2
+sầu riêng,nấm hồng,1,0,1,0
+sầu riêng,nứt thân chảy nhựa,1,0,0,1
+sầu riêng,nứt thân xì mủ,5,0,0,5
+sầu riêng,phấn trắng,2,0,2,0
+sầu riêng,rầy nhảy,2,0,0,2
+sầu riêng,rầy phấn,1,0,0,1
+sầu riêng,rầy xanh,2,0,1,1
+sầu riêng,rệp sáp,5,0,0,5
+sầu riêng,sâu ăn lá,1,0,0,1
+sầu riêng,sâu đục quả,1,0,0,1
+sầu riêng,thán thư,16,1,4,11
+sầu riêng,thối gốc,1,0,0,1
+sầu riêng,thối quả,6,0,0,6
+sầu riêng,thối rễ,3,0,3,0
+sầu riêng,thối thân xì mủ,2,0,0,2
+sầu riêng,thối trái,2,0,2,0
+sầu riêng,tuyến trùng,2,0,0,2
+sầu riêng,vàng lá,2,0,2,0
+sầu riêng,xì mủ,19,0,3,16
+sầu riêng,xì mủ thân,2,0,2,0
+sầu riêng,điều hòa sinh trưởng,1,1,0,0
+thanh long,bọ trĩ,3,0,0,3
+thanh long,bọ xít,1,0,0,1
+thanh long,cỏ,2,0,0,2
+thanh long,kiến,1,0,0,1
+thanh long,kích thích sinh trưởng,24,19,4,1
+thanh long,ruồi hại quả,1,0,1,0
+thanh long,ruồi đục quả,1,0,0,1
+thanh long,rệp sáp,6,0,0,6
+thanh long,thán thư,19,0,6,13
+thanh long,thối cành,1,0,0,1
+thanh long,thối quả,1,0,0,1
+thanh long,thối quả vi khuẩn,1,0,0,1
+thanh long,thối thân,1,0,0,1
+thanh long,tuyến trùng,7,1,3,3
+thanh long,điều hoà sinh trưởng,2,2,0,0
+thanh long,điều hòa sinh trưởng,1,1,0,0
+thanh long,đốm cành,1,0,0,1
+thanh long,đốm nâu,34,3,6,25
+thanh long,ốc sên nhỏ,1,0,0,1
+ớt,bệnh hoa lá,1,0,1,0
+ớt,bọ phấn trắng,1,1,0,0
+ớt,bọ trĩ,7,5,0,2
+ớt,chết cây con,1,0,0,1
+ớt,chết rạp cây con,2,0,1,1
+ớt,chết ẻo cây con,1,0,0,1
+ớt,cỏ,1,0,0,1
+ớt,dòi đục lá,1,1,0,0
+ớt,hoa lá,1,0,1,0
+ớt,héo rũ,1,0,1,0
+ớt,héo rũ do vi khuẩn,2,0,2,0
+ớt,héo xanh,3,0,3,0
+ớt,héo xanh vi khuẩn,4,0,3,1
+ớt,kích thích sinh trưởng,5,1,3,1
+ớt,lở cổ rễ,2,0,1,1
+ớt,mốc xám,3,3,0,0
+ớt,nhện đỏ,9,3,1,5
+ớt,phấn trắng,5,1,1,3
+ớt,ruồi hại quả,1,0,1,0
+ớt,rệp,2,1,0,1
+ớt,rệp muội,1,0,1,0
+ớt,sâu khoang,1,0,0,1
+ớt,sâu vẽ bùa,1,1,0,0
+ớt,sâu đục quả,7,4,1,2
+ớt,sương mai,1,0,0,1
+ớt,thán thư,63,35,11,17
+ớt,thối rễ,1,0,1,0
+ớt,thối trái,2,0,2,0
+ớt,tuyến trùng,1,1,0,0
+ớt,xoăn lá,5,0,5,0
+ớt,đốm lá vi khuẩn,2,0,2,0
+ớt,đốm mắt cua,4,2,1,1
+ớt,đốm vòng,1,0,0,1
+ớt,đổ ngã cây con,1,0,0,1

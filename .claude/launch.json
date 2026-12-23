@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "demo",
+      "runtimeExecutable": ".venv/bin/python",
+      "runtimeArgs": [
+        "src/server.py"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "demo-pc",
+      "runtimeExecutable": ".venv\\Scripts\\python.exe",
+      "runtimeArgs": [
+        "-X",
+        "utf8",
+        "src/server.py"
+      ],
+      "port": 8765
+    }
+  ]
+}

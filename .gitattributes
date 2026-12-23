@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.docx binary
+*.xlsx binary
+*.pdf binary
+*.png binary
+*.npz binary

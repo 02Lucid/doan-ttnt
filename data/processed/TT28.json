@@ -1,0 +1,5097 @@
+{
+"entries": [
+{
+"id": 0,
+"section": "",
+"num": 1,
+"active": "Các thuốc bảo vệ thực vật thay đổi thông Hoạt chất/Thuốc bảo vệ thực vật kỹ thuật (Common name)",
+"page": 3
+},
+{
+"id": 1,
+"section": "",
+"num": 1,
+"active": "Abamectin (min 90%)",
+"page": 3
+},
+{
+"id": 2,
+"section": "",
+"num": 2,
+"active": "Abamectin 1.8% + Matrine 0.2%",
+"page": 3
+},
+{
+"id": 3,
+"section": "",
+"num": 3,
+"active": "Acetamiprid 186g/l + Pyriproxyfen 124g/l",
+"page": 3
+},
+{
+"id": 4,
+"section": "",
+"num": 4,
+"active": "Boscalid (min 96%)",
+"page": 3
+},
+{
+"id": 5,
+"section": "",
+"num": 5,
+"active": "Bromadiolone (min 97%)",
+"page": 3
+},
+{
+"id": 6,
+"section": "",
+"num": 6,
+"active": "Copper Oxychloride (min Cu 55%)",
+"page": 3
+},
+{
+"id": 7,
+"section": "",
+"num": 7,
+"active": "Copper sulfate pentahydrate (min 98%)",
+"page": 3
+},
+{
+"id": 8,
+"section": "",
+"num": 8,
+"active": "Cyazofamid (min 93.5%)",
+"page": 3
+},
+{
+"id": 9,
+"section": "",
+"num": 9,
+"active": "Cyhalofop-butyl (min 97%)",
+"page": 3
+},
+{
+"id": 10,
+"section": "",
+"num": 10,
+"active": "Cyhalofop-butyl 50g/l + Penoxsulam 10g/l",
+"page": 3
+},
+{
+"id": 11,
+"section": "",
+"num": 11,
+"active": "Dimethomorph 200 g/l + Fluazinam 200 g/l",
+"page": 3
+},
+{
+"id": 12,
+"section": "",
+"num": 12,
+"active": "Emamectin benzoate (Avermectin B1a 90% + Avermectin B1b 10%) (min 70%)",
+"page": 3
+},
+{
+"id": 13,
+"section": "",
+"num": 13,
+"active": "Ethylicin (min 90%)",
+"page": 3
+},
+{
+"id": 14,
+"section": "",
+"num": 14,
+"active": "Folpet (min 90%)",
+"page": 3
+},
+{
+"id": 15,
+"section": "",
+"num": 15,
+"active": "Glufosinate ammonium (min 95%)",
+"page": 3
+},
+{
+"id": 16,
+"section": "",
+"num": 16,
+"active": "Hexaconazole 8% + Prochloraz 20%",
+"page": 3
+},
+{
+"id": 17,
+"section": "",
+"num": 17,
+"active": "Imidacloprid (min 96%)",
+"page": 3
+},
+{
+"id": 18,
+"section": "",
+"num": 18,
+"active": "Paclobutrazol (min 95%)",
+"page": 4
+},
+{
+"id": 19,
+"section": "",
+"num": 19,
+"active": "Saponin",
+"page": 4
+},
+{
+"id": 20,
+"section": "",
+"num": 20,
+"active": "Validamycin (Validamycin A (Jingangmycin) (min 40%)",
+"page": 4
+},
+{
+"id": 21,
+"section": "",
+"num": 2,
+"active": "Các thuốc bảo vệ thực vật thay đổi thông Tổ chức đề nghị đăng ký (applicant)",
+"page": 4
+},
+{
+"id": 22,
+"section": "",
+"num": 1,
+"active": "Công ty CP ENASA Việt Nam",
+"page": 4
+},
+{
+"id": 23,
+"section": "",
+"num": 2,
+"active": "Công ty CP Giải pháp NN Tiên Tiến",
+"page": 4
+},
+{
+"id": 24,
+"section": "",
+"num": 3,
+"active": "Các thuốc bảo vệ thực của các tổ chức, cá Hoạt chất/ Thuốc bảo vệ thực vật kỹ thuật (common name)",
+"page": 4
+},
+{
+"id": 25,
+"section": "",
+"num": null,
+"active": "Acetamiprid 80 g/l + Novaluron",
+"page": 4
+},
+{
+"id": 26,
+"section": "",
+"num": 1,
+"active": "100 g/l",
+"page": 4
+},
+{
+"id": 27,
+"section": "",
+"num": null,
+"active": "Azoxystrobin 75g/l +",
+"page": 4
+},
+{
+"id": 28,
+"section": "",
+"num": 2,
+"active": "Propiconazole 125g/l",
+"page": 4
+},
+{
+"id": 29,
+"section": "",
+"num": null,
+"active": "Folpet (min 90%)",
+"page": 4
+},
+{
+"id": 30,
+"section": "",
+"num": 3,
+"active": "Niclosamide (min 96%)",
+"page": 4
+},
+{
+"id": 31,
+"section": "",
+"num": 4,
+"active": "Prochloraz (min 97%)",
+"page": 4
+},
+{
+"id": 32,
+"section": "",
+"num": 5,
+"active": "LOẠI THUỐC BẢO VỆ THỰC (Ban hành kèm theo Thông tư HOẠT CHẤT/ THUỐC BẢO VỆ THỰC VẬT KỸ THUẬT (COMMON NAME)",
+"page": 4
+},
+{
+"id": 33,
+"section": "Thuốc trừ sâu",
+"num": 1,
+"active": "Ab amectin 0.7% + Cyromazine 30.3%",
+"page": 5
+},
+{
+"id": 34,
+"section": "Thuốc trừ sâu",
+"num": 2,
+"active": "Ab amectin 2% + Chlorantraniliprole 8%",
+"page": 5
+},
+{
+"id": 35,
+"section": "Thuốc trừ sâu",
+"num": 3,
+"active": "Ab amectin 4% + Chlorfenapyr 10%",
+"page": 5
+},
+{
+"id": 36,
+"section": "Thuốc trừ sâu",
+"num": 4,
+"active": "Ab amectin 0.45% + Fosthiazate 4.55%",
+"page": 5
+},
+{
+"id": 37,
+"section": "Thuốc trừ sâu",
+"num": 5,
+"active": "Ac equinocyl (min 96%)",
+"page": 5
+},
+{
+"id": 38,
+"section": "Thuốc trừ sâu",
+"num": 6,
+"active": "Ac etamiprid (min 97%)",
+"page": 5
+},
+{
+"id": 39,
+"section": "Thuốc trừ sâu",
+"num": 7,
+"active": "Ac etamiprid 2.5% + Beta-cypermethrin 5%",
+"page": 5
+},
+{
+"id": 40,
+"section": "Thuốc trừ sâu",
+"num": 8,
+"active": "Ac etamiprid 100g/kg + Buprofezin 150g/kg",
+"page": 5
+},
+{
+"id": 41,
+"section": "Thuốc trừ sâu",
+"num": 9,
+"active": "Ac etamiprid 106g/l + Flonicamid 133g/l",
+"page": 5
+},
+{
+"id": 42,
+"section": "Thuốc trừ sâu",
+"num": 10,
+"active": "Ac etamiprid 10% + Flonicamid 15%",
+"page": 5
+},
+{
+"id": 43,
+"section": "Thuốc trừ sâu",
+"num": 11,
+"active": "Ac etamiprid 30% + Lambda-cyhalothrin 10%",
+"page": 5
+},
+{
+"id": 44,
+"section": "Thuốc trừ sâu",
+"num": 12,
+"active": "Ac etamiprid 23.5% + Lambda-cyhalothrin 2.5%",
+"page": 5
+},
+{
+"id": 45,
+"section": "Thuốc trừ sâu",
+"num": 13,
+"active": "Ac etamiprid 24% + Spiropidion 30%",
+"page": 5
+},
+{
+"id": 46,
+"section": "Thuốc trừ sâu",
+"num": 14,
+"active": "Al pha-cypermethrin 20% + Chlorpyrifos-methyl 30%",
+"page": 6
+},
+{
+"id": 47,
+"section": "Thuốc trừ sâu",
+"num": 15,
+"active": "Ba cillus thuringiensis",
+"page": 6
+},
+{
+"id": 48,
+"section": "Thuốc trừ sâu",
+"num": 16,
+"active": "Ba cillus thuringiensis subsp 108 aizawai 10.4% (4 x CFU/ml) + Bacillus thuringiensis subsp 108 kurstaki 15.6% (6 x CFU/ml)",
+"page": 6
+},
+{
+"id": 49,
+"section": "Thuốc trừ sâu",
+"num": 17,
+"active": "Be auveria bassiana",
+"page": 6
+},
+{
+"id": 50,
+"section": "Thuốc trừ sâu",
+"num": 18,
+"active": "Bi fenazate (min 95%)",
+"page": 6
+},
+{
+"id": 51,
+"section": "Thuốc trừ sâu",
+"num": 19,
+"active": "Bi fenazate 20% + Clofentezine 10%",
+"page": 6
+},
+{
+"id": 52,
+"section": "Thuốc trừ sâu",
+"num": 20,
+"active": "Bi fenazate 10% + Cyenopyrafen 20%",
+"page": 6
+},
+{
+"id": 53,
+"section": "Thuốc trừ sâu",
+"num": 21,
+"active": "Bi fenazate 25% + Etoxazole 15%",
+"page": 6
+},
+{
+"id": 54,
+"section": "Thuốc trừ sâu",
+"num": 22,
+"active": "Bi fenazate 20% + Spirodiclofen 20%",
+"page": 6
+},
+{
+"id": 55,
+"section": "Thuốc trừ sâu",
+"num": 23,
+"active": "Bi fenthrin 9.4% + Diafenthiuron 47%",
+"page": 6
+},
+{
+"id": 56,
+"section": "Thuốc trừ sâu",
+"num": 24,
+"active": "Bi fenthrin 50g/l + Flonicamid 100g/l",
+"page": 6
+},
+{
+"id": 57,
+"section": "Thuốc trừ sâu",
+"num": 25,
+"active": "Bi fenthrin 10% + Flonicamid 10%",
+"page": 6
+},
+{
+"id": 58,
+"section": "Thuốc trừ sâu",
+"num": 26,
+"active": "Bi fenthrin 10% + Pyriproxyfen 10%",
+"page": 6
+},
+{
+"id": 59,
+"section": "Thuốc trừ sâu",
+"num": 27,
+"active": "Bu profezin 20% + Fenpyroximate 4%",
+"page": 6
+},
+{
+"id": 60,
+"section": "Thuốc trừ sâu",
+"num": 28,
+"active": "Bu profezin 100g/kg + Imidacloprid 200g/kg",
+"page": 6
+},
+{
+"id": 61,
+"section": "Thuốc trừ sâu",
+"num": 29,
+"active": "Ca rtap (min 97%)",
+"page": 6
+},
+{
+"id": 62,
+"section": "Thuốc trừ sâu",
+"num": 30,
+"active": "Cl othianidin (min 95%)",
+"page": 7
+},
+{
+"id": 63,
+"section": "Thuốc trừ sâu",
+"num": 31,
+"active": "Cl othianidin 20% + Flonicamid 50%",
+"page": 7
+},
+{
+"id": 64,
+"section": "Thuốc trừ sâu",
+"num": 32,
+"active": "Cl othianidin 0.08% + Monosultap 0.42%",
+"page": 7
+},
+{
+"id": 65,
+"section": "Thuốc trừ sâu",
+"num": 33,
+"active": "Cl othianidin 5% + Pymetrozine 25%",
+"page": 7
+},
+{
+"id": 66,
+"section": "Thuốc trừ sâu",
+"num": 34,
+"active": "Cy enopyrafen (min 93.5%)",
+"page": 7
+},
+{
+"id": 67,
+"section": "Thuốc trừ sâu",
+"num": 35,
+"active": "Cy flumetofen 212g/l + Etoxazole 106g/l",
+"page": 7
+},
+{
+"id": 68,
+"section": "Thuốc trừ sâu",
+"num": 36,
+"active": "Cy permethrin (min 90%)",
+"page": 7
+},
+{
+"id": 69,
+"section": "Thuốc trừ sâu",
+"num": 37,
+"active": "Cy permethrin 4% + Profenofos 40%",
+"page": 7
+},
+{
+"id": 70,
+"section": "Thuốc trừ sâu",
+"num": 38,
+"active": "Cy permethrin 40g/l + Profenofos 400g/l",
+"page": 7
+},
+{
+"id": 71,
+"section": "Thuốc trừ sâu",
+"num": 39,
+"active": "Cy permethrin 2% + Phoxim 38%",
+"page": 7
+},
+{
+"id": 72,
+"section": "Thuốc trừ sâu",
+"num": 40,
+"active": "Ch lorantraniliprole (min 93%)",
+"page": 7
+},
+{
+"id": 73,
+"section": "Thuốc trừ sâu",
+"num": 41,
+"active": "Ch lorantraniliprole 5% + Chlorfenapyr 10%",
+"page": 7
+},
+{
+"id": 74,
+"section": "Thuốc trừ sâu",
+"num": 42,
+"active": "Ch lorantraniliprole 100g/l + Chlorfenapyr 200g/l",
+"page": 7
+},
+{
+"id": 75,
+"section": "Thuốc trừ sâu",
+"num": 43,
+"active": "Ch lorantraniliprole 5% + Deltamethrin 2%",
+"page": 8
+},
+{
+"id": 76,
+"section": "Thuốc trừ sâu",
+"num": 44,
+"active": "Ch lorantraniliprole 4% + Emamectin benzoate 2%",
+"page": 8
+},
+{
+"id": 77,
+"section": "Thuốc trừ sâu",
+"num": 45,
+"active": "Ch lorantraniliprole 9% + Emamectin benzoate 3%",
+"page": 8
+},
+{
+"id": 78,
+"section": "Thuốc trừ sâu",
+"num": 46,
+"active": "Ch lorantraniliprole 10% + Methoxyfenozide 20%",
+"page": 8
+},
+{
+"id": 79,
+"section": "Thuốc trừ sâu",
+"num": 47,
+"active": "Ch lorantraniliprole 2% + Monosultap 32%",
+"page": 8
+},
+{
+"id": 80,
+"section": "Thuốc trừ sâu",
+"num": 48,
+"active": "Ch lorfenapyr 80g/l + Clothianidin 200g/l",
+"page": 8
+},
+{
+"id": 81,
+"section": "Thuốc trừ sâu",
+"num": 49,
+"active": "Ch lorfenapyr 10% + Diafenthiuron 25%",
+"page": 8
+},
+{
+"id": 82,
+"section": "Thuốc trừ sâu",
+"num": 50,
+"active": "Ch lorfenapyr 18% + Indoxacarb 12%",
+"page": 8
+},
+{
+"id": 83,
+"section": "Thuốc trừ sâu",
+"num": 51,
+"active": "Ch lorfenapyr 19% + Lufenuron 5%",
+"page": 8
+},
+{
+"id": 84,
+"section": "Thuốc trừ sâu",
+"num": 52,
+"active": "Ch lorfenapyr 9.5% + Lufenuron 2.5%",
+"page": 8
+},
+{
+"id": 85,
+"section": "Thuốc trừ sâu",
+"num": 53,
+"active": "Ch lorfluazuron (min 94%)",
+"page": 8
+},
+{
+"id": 86,
+"section": "Thuốc trừ sâu",
+"num": 54,
+"active": "Ch lorfluazuron 100g/l + Indoxacarb 150g/l",
+"page": 8
+},
+{
+"id": 87,
+"section": "Thuốc trừ sâu",
+"num": 55,
+"active": "De ltamethrin (min 98%)",
+"page": 8
+},
+{
+"id": 88,
+"section": "Thuốc trừ sâu",
+"num": 56,
+"active": "De ltamethrin 5.56% + Flubendiamide 8.33%",
+"page": 8
+},
+{
+"id": 89,
+"section": "Thuốc trừ sâu",
+"num": 57,
+"active": "Di afenthiuron (min 97%)",
+"page": 8
+},
+{
+"id": 90,
+"section": "Thuốc trừ sâu",
+"num": 58,
+"active": "Di notefuran (min 89%)",
+"page": 8
+},
+{
+"id": 91,
+"section": "Thuốc trừ sâu",
+"num": 59,
+"active": "Di notefuran 40g/l + Pymetrozine 100g/l",
+"page": 8
+},
+{
+"id": 92,
+"section": "Thuốc trừ sâu",
+"num": 60,
+"active": "Di notefuran 10% + Pymetrozine 40%",
+"page": 8
+},
+{
+"id": 93,
+"section": "Thuốc trừ sâu",
+"num": 61,
+"active": "Di notefuran 15% + Spirotetramat 15%",
+"page": 9
+},
+{
+"id": 94,
+"section": "Thuốc trừ sâu",
+"num": 62,
+"active": "Di notefuran 100g/l + Thiamethoxam 200g/l",
+"page": 9
+},
+{
+"id": 95,
+"section": "Thuốc trừ sâu",
+"num": 63,
+"active": "Em amectin benzoate (Avermectin B1a 90% + Avermectin B1b 10%) (min 70%)",
+"page": 9
+},
+{
+"id": 96,
+"section": "Thuốc trừ sâu",
+"num": 64,
+"active": "Em amectin benzoate 3% + Lufenuron 12%",
+"page": 9
+},
+{
+"id": 97,
+"section": "Thuốc trừ sâu",
+"num": 65,
+"active": "Et ofenprox (min 96%)",
+"page": 9
+},
+{
+"id": 98,
+"section": "Thuốc trừ sâu",
+"num": 66,
+"active": "Et oxazole (min 95%)",
+"page": 9
+},
+{
+"id": 99,
+"section": "Thuốc trừ sâu",
+"num": 67,
+"active": "Et oxazole 5% + Pyridaben 20%",
+"page": 9
+},
+{
+"id": 100,
+"section": "Thuốc trừ sâu",
+"num": 68,
+"active": "Et oxazole 8% + Spirodiclofen 32%",
+"page": 9
+},
+{
+"id": 101,
+"section": "Thuốc trừ sâu",
+"num": 69,
+"active": "Fe nbutatin oxide 20% + Spirodiclofen 5%",
+"page": 9
+},
+{
+"id": 102,
+"section": "Thuốc trừ sâu",
+"num": 70,
+"active": "Fe npropathrin 5% + Phoxim 20%",
+"page": 9
+},
+{
+"id": 103,
+"section": "Thuốc trừ sâu",
+"num": 71,
+"active": "Fe npyroximate (min 96%)",
+"page": 9
+},
+{
+"id": 104,
+"section": "Thuốc trừ sâu",
+"num": 72,
+"active": "Fe nvalerate 2.2% + Phoxim 22.8%",
+"page": 9
+},
+{
+"id": 105,
+"section": "Thuốc trừ sâu",
+"num": 73,
+"active": "Fl onicamid (min 96%)",
+"page": 9
+},
+{
+"id": 106,
+"section": "Thuốc trừ sâu",
+"num": 74,
+"active": "Fl ubendiamide (min 95%)",
+"page": 9
+},
+{
+"id": 107,
+"section": "Thuốc trừ sâu",
+"num": 75,
+"active": "Fo sthiazate (min 93%)",
+"page": 9
+},
+{
+"id": 108,
+"section": "Thuốc trừ sâu",
+"num": 76,
+"active": "Im idacloprid (min 96%)",
+"page": 9
+},
+{
+"id": 109,
+"section": "Thuốc trừ sâu",
+"num": 77,
+"active": "Im idacloprid 1.5% + Isoprocarb 22.5%",
+"page": 10
+},
+{
+"id": 110,
+"section": "Thuốc trừ sâu",
+"num": 78,
+"active": "Iso cycloseram (min 96%)",
+"page": 10
+},
+{
+"id": 111,
+"section": "Thuốc trừ sâu",
+"num": 79,
+"active": "Lu fenuron (min 96%)",
+"page": 10
+},
+{
+"id": 112,
+"section": "Thuốc trừ sâu",
+"num": 80,
+"active": "M etaflumizone (min 96%)",
+"page": 10
+},
+{
+"id": 113,
+"section": "Thuốc trừ sâu",
+"num": 81,
+"active": "M etarhizium anisopliae",
+"page": 10
+},
+{
+"id": 114,
+"section": "Thuốc trừ sâu",
+"num": 82,
+"active": "M ethoxyfenozide 150g/l + Pyridalyl 90g/l",
+"page": 10
+},
+{
+"id": 115,
+"section": "Thuốc trừ sâu",
+"num": 83,
+"active": "M ethoxyfenozide 300g/l + Spinetoram 60g/l",
+"page": 10
+},
+{
+"id": 116,
+"section": "Thuốc trừ sâu",
+"num": 84,
+"active": "Ni tenpyram 20% + Pymetrozine 60%",
+"page": 10
+},
+{
+"id": 117,
+"section": "Thuốc trừ sâu",
+"num": 85,
+"active": "No valuron (min 96%)",
+"page": 10
+},
+{
+"id": 118,
+"section": "Thuốc trừ sâu",
+"num": 86,
+"active": "Pe rmethrin (min 92%)",
+"page": 10
+},
+{
+"id": 119,
+"section": "Thuốc trừ sâu",
+"num": 87,
+"active": "Pr ofenofos (min 87%)",
+"page": 10
+},
+{
+"id": 120,
+"section": "Thuốc trừ sâu",
+"num": 88,
+"active": "Pr ofenofos 100g/l + Thiamethoxam 147g/l",
+"page": 10
+},
+{
+"id": 121,
+"section": "Thuốc trừ sâu",
+"num": 89,
+"active": "Pr opargite (min 85%)",
+"page": 10
+},
+{
+"id": 122,
+"section": "Thuốc trừ sâu",
+"num": 90,
+"active": "Py ridalyl (min 91%)",
+"page": 10
+},
+{
+"id": 123,
+"section": "Thuốc trừ sâu",
+"num": 91,
+"active": "Py riproxyfen (min 95%)",
+"page": 10
+},
+{
+"id": 124,
+"section": "Thuốc trừ sâu",
+"num": 92,
+"active": "Py riproxyfen 15% + Spirotetramat 10%",
+"page": 10
+},
+{
+"id": 125,
+"section": "Thuốc trừ sâu",
+"num": 93,
+"active": "Ph oxim (min 90%)",
+"page": 10
+},
+{
+"id": 126,
+"section": "Thuốc trừ sâu",
+"num": 94,
+"active": "Qu inalphos (min 70%)",
+"page": 10
+},
+{
+"id": 127,
+"section": "Thuốc trừ sâu",
+"num": 95,
+"active": "Sp inetoram (min 86.4%)",
+"page": 11
+},
+{
+"id": 128,
+"section": "Thuốc trừ sâu",
+"num": 96,
+"active": "Sp inosad (min 85%)",
+"page": 11
+},
+{
+"id": 129,
+"section": "Thuốc trừ sâu",
+"num": 97,
+"active": "Sp irodiclofen (min 98%)",
+"page": 11
+},
+{
+"id": 130,
+"section": "Thuốc trừ sâu",
+"num": 98,
+"active": "Sp iromesifen (min 97%)",
+"page": 11
+},
+{
+"id": 131,
+"section": "Thuốc trừ sâu",
+"num": 99,
+"active": "Sp irotetramat (min 96%)",
+"page": 11
+},
+{
+"id": 132,
+"section": "Thuốc trừ sâu",
+"num": 100,
+"active": "Sp irotetramat 10% + Tolfenpyrad 8%",
+"page": 11
+},
+{
+"id": 133,
+"section": "Thuốc trừ sâu",
+"num": 101,
+"active": "Sp irotetramat 11% + Thiacloprid 11%",
+"page": 11
+},
+{
+"id": 134,
+"section": "Thuốc trừ sâu",
+"num": 102,
+"active": "Sp odoptera exigua nucleopolyhedrovirus",
+"page": 11
+},
+{
+"id": 135,
+"section": "Thuốc trừ sâu",
+"num": 103,
+"active": "Su lfur (min 99%)",
+"page": 11
+},
+{
+"id": 136,
+"section": "Thuốc trừ sâu",
+"num": 104,
+"active": "Te bufenozide (min 98%)",
+"page": 11
+},
+{
+"id": 137,
+"section": "Thuốc trừ sâu",
+"num": 105,
+"active": "Th iamethoxam (min 95%)",
+"page": 11
+},
+{
+"id": 138,
+"section": "Thuốc trừ bệnh",
+"num": 1,
+"active": "A zoxystrobin 250g/kg + Boscalid 350g/kg",
+"page": 12
+},
+{
+"id": 139,
+"section": "Thuốc trừ bệnh",
+"num": 2,
+"active": "A zoxystrobin 30% + Difenoconazole 18%",
+"page": 12
+},
+{
+"id": 140,
+"section": "Thuốc trừ bệnh",
+"num": 3,
+"active": "A zoxystrobin 250g/l + Difenoconazole 250g/l",
+"page": 12
+},
+{
+"id": 141,
+"section": "Thuốc trừ bệnh",
+"num": 4,
+"active": "A zoxystrobin 20% + Difenoconazole 12.5%",
+"page": 12
+},
+{
+"id": 142,
+"section": "Thuốc trừ bệnh",
+"num": 5,
+"active": "A zoxystrobin 200g/l + Difenoconazole 125g/l",
+"page": 12
+},
+{
+"id": 143,
+"section": "Thuốc trừ bệnh",
+"num": 6,
+"active": "A zoxystrobin 20% + Dimethomorph 40%",
+"page": 12
+},
+{
+"id": 144,
+"section": "Thuốc trừ bệnh",
+"num": 7,
+"active": "A zoxystrobin 50g/l + Hexaconazole 100g/l",
+"page": 12
+},
+{
+"id": 145,
+"section": "Thuốc trừ bệnh",
+"num": 8,
+"active": "A zoxystrobin 200g/l + Isopyrazam 125g/l",
+"page": 12
+},
+{
+"id": 146,
+"section": "Thuốc trừ bệnh",
+"num": 9,
+"active": "A zoxystrobin 200g/l + Kasugamycin 50g/l",
+"page": 12
+},
+{
+"id": 147,
+"section": "Thuốc trừ bệnh",
+"num": 10,
+"active": "A zoxystrobin 11% + Tebuconazole 18.3%",
+"page": 12
+},
+{
+"id": 148,
+"section": "Thuốc trừ bệnh",
+"num": 11,
+"active": "A zoxystrobin 120g/l + Tebuconazole 160g/l",
+"page": 12
+},
+{
+"id": 149,
+"section": "Thuốc trừ bệnh",
+"num": 12,
+"active": "A zoxystrobin 20% + Zinc thiazole 30%",
+"page": 12
+},
+{
+"id": 150,
+"section": "Thuốc trừ bệnh",
+"num": 13,
+"active": "B acillus amyloliquefaciens H201",
+"page": 12
+},
+{
+"id": 151,
+"section": "Thuốc trừ bệnh",
+"num": 14,
+"active": "B acillus amyloliquefaciens (Bacillus subtilis) QST 713",
+"page": 12
+},
+{
+"id": 152,
+"section": "Thuốc trừ bệnh",
+"num": 15,
+"active": "B oscalid (min 96%)",
+"page": 12
+},
+{
+"id": 153,
+"section": "Thuốc trừ bệnh",
+"num": 16,
+"active": "B oscalid 30% + Pyraclostrobin 15%",
+"page": 12
+},
+{
+"id": 154,
+"section": "Thuốc trừ bệnh",
+"num": 17,
+"active": "B oscalid 20% + Pyraclostrobin 10%",
+"page": 12
+},
+{
+"id": 155,
+"section": "Thuốc trừ bệnh",
+"num": 18,
+"active": "B oscalid 22.5% + Pyrimethanil 27.5%",
+"page": 12
+},
+{
+"id": 156,
+"section": "Thuốc trừ bệnh",
+"num": 19,
+"active": "B oscalid 20% + Pyrimethanil 20%",
+"page": 13
+},
+{
+"id": 157,
+"section": "Thuốc trừ bệnh",
+"num": 20,
+"active": "B ronopol 450g/kg + Salicylic acid 250g/kg",
+"page": 13
+},
+{
+"id": 158,
+"section": "Thuốc trừ bệnh",
+"num": 21,
+"active": "C opper acetate 4% + Moroxydine hydrochloride 16%",
+"page": 13
+},
+{
+"id": 159,
+"section": "Thuốc trừ bệnh",
+"num": 22,
+"active": "C opper acetate 10% + Moroxydine hydrochloride 10%",
+"page": 13
+},
+{
+"id": 160,
+"section": "Thuốc trừ bệnh",
+"num": 23,
+"active": "C opper hydroxide (min Cu 57.3%)",
+"page": 13
+},
+{
+"id": 161,
+"section": "Thuốc trừ bệnh",
+"num": 24,
+"active": "C opper hydroxide 461g/kg + Cymoxanil (min 97%) 60g/kg",
+"page": 13
+},
+{
+"id": 162,
+"section": "Thuốc trừ bệnh",
+"num": 25,
+"active": "C opper oxychloride (min Cu 55%)",
+"page": 13
+},
+{
+"id": 163,
+"section": "Thuốc trừ bệnh",
+"num": 26,
+"active": "C opper oxychloride 45% + Kasugamycin 5%",
+"page": 13
+},
+{
+"id": 164,
+"section": "Thuốc trừ bệnh",
+"num": 27,
+"active": "C opper sulfate (min 98%)",
+"page": 13
+},
+{
+"id": 165,
+"section": "Thuốc trừ bệnh",
+"num": 28,
+"active": "C opper sulfate pentahydrate (min 98%)",
+"page": 13
+},
+{
+"id": 166,
+"section": "Thuốc trừ bệnh",
+"num": 29,
+"active": "C yazofamid (min 93.5%)",
+"page": 13
+},
+{
+"id": 167,
+"section": "Thuốc trừ bệnh",
+"num": 30,
+"active": "C yazofamid 8% + Dimethomorph 32%",
+"page": 13
+},
+{
+"id": 168,
+"section": "Thuốc trừ bệnh",
+"num": 31,
+"active": "C yazofamid 5% + Pyraclostrobin 20%",
+"page": 13
+},
+{
+"id": 169,
+"section": "Thuốc trừ bệnh",
+"num": 32,
+"active": "C yclobutrifluram (min 95%)",
+"page": 13
+},
+{
+"id": 170,
+"section": "Thuốc trừ bệnh",
+"num": 33,
+"active": "C ymoxanil 8% + Dimethomorph 40%",
+"page": 13
+},
+{
+"id": 171,
+"section": "Thuốc trừ bệnh",
+"num": 34,
+"active": "C ymoxanil 20% + Dimethomorph 50%",
+"page": 14
+},
+{
+"id": 172,
+"section": "Thuốc trừ bệnh",
+"num": 35,
+"active": "C yprodinil 25% + Picoxystrobin 25%",
+"page": 14
+},
+{
+"id": 173,
+"section": "Thuốc trừ bệnh",
+"num": 36,
+"active": "C yprodinil 17% + Pyrisoxazole 8%",
+"page": 14
+},
+{
+"id": 174,
+"section": "Thuốc trừ bệnh",
+"num": 37,
+"active": "D ifenoconazole 125g/l + Pydiflumetofen 75g/l",
+"page": 14
+},
+{
+"id": 175,
+"section": "Thuốc trừ bệnh",
+"num": 38,
+"active": "D ifenoconazole 10% + Pyraclostrobin 20%",
+"page": 14
+},
+{
+"id": 176,
+"section": "Thuốc trừ bệnh",
+"num": 39,
+"active": "D ifenoconazole 150g/l + Pyraclostrobin 250g/l",
+"page": 14
+},
+{
+"id": 177,
+"section": "Thuốc trừ bệnh",
+"num": 40,
+"active": "D ifenoconazole 15% + Pyraclostrobin 25%",
+"page": 14
+},
+{
+"id": 178,
+"section": "Thuốc trừ bệnh",
+"num": 41,
+"active": "D imethomorph (min 98%)",
+"page": 14
+},
+{
+"id": 179,
+"section": "Thuốc trừ bệnh",
+"num": 42,
+"active": "D imethomorph 240g/l + Fluazinam 240g/l",
+"page": 14
+},
+{
+"id": 180,
+"section": "Thuốc trừ bệnh",
+"num": 43,
+"active": "D imethomorph 200g/l + Fluazinam 200g/l",
+"page": 14
+},
+{
+"id": 181,
+"section": "Thuốc trừ bệnh",
+"num": 44,
+"active": "D imethomorph 30% + Fluopicolide 6%",
+"page": 14
+},
+{
+"id": 182,
+"section": "Thuốc trừ bệnh",
+"num": 45,
+"active": "D imethomorph 30% + Fluopicolide 10%",
+"page": 14
+},
+{
+"id": 183,
+"section": "Thuốc trừ bệnh",
+"num": 46,
+"active": "D imethomorph 9% + Mancozeb 60%",
+"page": 14
+},
+{
+"id": 184,
+"section": "Thuốc trừ bệnh",
+"num": 47,
+"active": "D imethomorph 380g/kg + Pyraclostrobin 100g/kg",
+"page": 14
+},
+{
+"id": 185,
+"section": "Thuốc trừ bệnh",
+"num": 48,
+"active": "D imethomorph 380g/l + Pyraclostrobin 100g/l",
+"page": 14
+},
+{
+"id": 186,
+"section": "Thuốc trừ bệnh",
+"num": 49,
+"active": "D imethomorph 600g/kg + Pyraclostrobin 60g/kg",
+"page": 15
+},
+{
+"id": 187,
+"section": "Thuốc trừ bệnh",
+"num": 50,
+"active": "D iniconazole (min 94%)",
+"page": 15
+},
+{
+"id": 188,
+"section": "Thuốc trừ bệnh",
+"num": 51,
+"active": "D -limonene (Orange oil) (min 94.5%)",
+"page": 15
+},
+{
+"id": 189,
+"section": "Thuốc trừ bệnh",
+"num": 52,
+"active": "F amoxadone 300g/l + Oxathiapiprolin 30g/l",
+"page": 15
+},
+{
+"id": 190,
+"section": "Thuốc trừ bệnh",
+"num": 53,
+"active": "F enoxanil (min 95%)",
+"page": 15
+},
+{
+"id": 191,
+"section": "Thuốc trừ bệnh",
+"num": 54,
+"active": "F enoxanil 60g/l + Isoprothiolane 300g/l",
+"page": 15
+},
+{
+"id": 192,
+"section": "Thuốc trừ bệnh",
+"num": 55,
+"active": "F enoxanil 20% + Propiconazole 10%",
+"page": 15
+},
+{
+"id": 193,
+"section": "Thuốc trừ bệnh",
+"num": 56,
+"active": "F enhexamid (min 97%) 350g/l + Tebuconazole 66.7g/l",
+"page": 15
+},
+{
+"id": 194,
+"section": "Thuốc trừ bệnh",
+"num": 57,
+"active": "F luazinam (min 96%)",
+"page": 15
+},
+{
+"id": 195,
+"section": "Thuốc trừ bệnh",
+"num": 58,
+"active": "F luopicolide 62.5g/l + Propamocarb hydrochloride 625g/l",
+"page": 15
+},
+{
+"id": 196,
+"section": "Thuốc trừ bệnh",
+"num": 59,
+"active": "F luopicolide 8% + Pyraclostrobin 24%",
+"page": 15
+},
+{
+"id": 197,
+"section": "Thuốc trừ bệnh",
+"num": 60,
+"active": "F lusilazole 250g/l + Pyraclostrobin 150g/l",
+"page": 15
+},
+{
+"id": 198,
+"section": "Thuốc trừ bệnh",
+"num": 61,
+"active": "F luxapyroxad 200g/l + Mefentrifluconazole 200g/l",
+"page": 15
+},
+{
+"id": 199,
+"section": "Thuốc trừ bệnh",
+"num": 62,
+"active": "F olpet (min 90%)",
+"page": 15
+},
+{
+"id": 200,
+"section": "Thuốc trừ bệnh",
+"num": 63,
+"active": "F osetyl-aluminium (min 95%)",
+"page": 15
+},
+{
+"id": 201,
+"section": "Thuốc trừ bệnh",
+"num": 64,
+"active": "F ungous Proteoglycan",
+"page": 15
+},
+{
+"id": 202,
+"section": "Thuốc trừ bệnh",
+"num": 65,
+"active": "H exaconazole (min 85%)",
+"page": 15
+},
+{
+"id": 203,
+"section": "Thuốc trừ bệnh",
+"num": 66,
+"active": "H exaconazole 50g/l + Sulfur 49.9g/l",
+"page": 16
+},
+{
+"id": 204,
+"section": "Thuốc trừ bệnh",
+"num": 67,
+"active": "H exaconazole 105g/l + Thifluzamide 25g/l",
+"page": 16
+},
+{
+"id": 205,
+"section": "Thuốc trừ bệnh",
+"num": 68,
+"active": "H exaconazole 13.9% + Thifluzamide 13.9%",
+"page": 16
+},
+{
+"id": 206,
+"section": "Thuốc trừ bệnh",
+"num": 69,
+"active": "H exaconazole 15% + Thifluzamide 15%",
+"page": 16
+},
+{
+"id": 207,
+"section": "Thuốc trừ bệnh",
+"num": 70,
+"active": "H ymexazol 24% + Metalaxyl 6%",
+"page": 16
+},
+{
+"id": 208,
+"section": "Thuốc trừ bệnh",
+"num": 71,
+"active": "I prodione 20% + Pyrimethanil 20%",
+"page": 16
+},
+{
+"id": 209,
+"section": "Thuốc trừ bệnh",
+"num": 72,
+"active": "I soprothiolane 390g/l + Prochloraz 130g/l",
+"page": 16
+},
+{
+"id": 210,
+"section": "Thuốc trừ bệnh",
+"num": 73,
+"active": "K asugamycin (min 70%)",
+"page": 16
+},
+{
+"id": 211,
+"section": "Thuốc trừ bệnh",
+"num": 74,
+"active": "K asugamycin 7% + Oligosaccharins 3%",
+"page": 16
+},
+{
+"id": 212,
+"section": "Thuốc trừ bệnh",
+"num": 75,
+"active": "K asugamycin 3% + Oxine copper 30%",
+"page": 16
+},
+{
+"id": 213,
+"section": "Thuốc trừ bệnh",
+"num": 76,
+"active": "K asugamycin 3% + Oxine copper 33%",
+"page": 16
+},
+{
+"id": 214,
+"section": "Thuốc trừ bệnh",
+"num": 77,
+"active": "K resoxim-methyl (min 95%)",
+"page": 16
+},
+{
+"id": 215,
+"section": "Thuốc trừ bệnh",
+"num": 78,
+"active": "M ancozeb (min 85%)",
+"page": 16
+},
+{
+"id": 216,
+"section": "Thuốc trừ bệnh",
+"num": 79,
+"active": "M ancozeb 48% + Metalaxyl 10%",
+"page": 16
+},
+{
+"id": 217,
+"section": "Thuốc trừ bệnh",
+"num": 80,
+"active": "M ancozeb 28% + Sulfur 42%",
+"page": 16
+},
+{
+"id": 218,
+"section": "Thuốc trừ bệnh",
+"num": 81,
+"active": "M andipropamid 250g/l + Oxathiapiprolin 30g/l",
+"page": 16
+},
+{
+"id": 219,
+"section": "Thuốc trừ bệnh",
+"num": 82,
+"active": "M efentrifluconazole (min 97%)",
+"page": 16
+},
+{
+"id": 220,
+"section": "Thuốc trừ bệnh",
+"num": 83,
+"active": "M etalaxyl (min 95%)",
+"page": 16
+},
+{
+"id": 221,
+"section": "Thuốc trừ bệnh",
+"num": 84,
+"active": "M etiram Complex (min 85%)",
+"page": 17
+},
+{
+"id": 222,
+"section": "Thuốc trừ bệnh",
+"num": 85,
+"active": "M etiram 55% + Pyraclostrobin 5%",
+"page": 17
+},
+{
+"id": 223,
+"section": "Thuốc trừ bệnh",
+"num": 86,
+"active": "O ligosaccharins",
+"page": 17
+},
+{
+"id": 224,
+"section": "Thuốc trừ bệnh",
+"num": 87,
+"active": "O xine copper (min 99%)",
+"page": 17
+},
+{
+"id": 225,
+"section": "Thuốc trừ bệnh",
+"num": 88,
+"active": "P apain",
+"page": 17
+},
+{
+"id": 226,
+"section": "Thuốc trừ bệnh",
+"num": 89,
+"active": "P icoxystrobin (min 98.5%)",
+"page": 17
+},
+{
+"id": 227,
+"section": "Thuốc trừ bệnh",
+"num": 90,
+"active": "P icoxystrobin 7.05% + Propiconazole 11.71%",
+"page": 17
+},
+{
+"id": 228,
+"section": "Thuốc trừ bệnh",
+"num": 91,
+"active": "P icoxystrobin 250g/l + Prothioconazole 50g/l",
+"page": 17
+},
+{
+"id": 229,
+"section": "Thuốc trừ bệnh",
+"num": 92,
+"active": "P olyoxin B",
+"page": 17
+},
+{
+"id": 230,
+"section": "Thuốc trừ bệnh",
+"num": 93,
+"active": "P rochloraz (min 97%)",
+"page": 17
+},
+{
+"id": 231,
+"section": "Thuốc trừ bệnh",
+"num": 94,
+"active": "P rochloraz 300g/kg + Tebuconazole 150g/kg",
+"page": 17
+},
+{
+"id": 232,
+"section": "Thuốc trừ bệnh",
+"num": 95,
+"active": "P rochloraz 267g/l + Tebuconazole 133g/l",
+"page": 17
+},
+{
+"id": 233,
+"section": "Thuốc trừ bệnh",
+"num": 96,
+"active": "P ropiconazole 125g/l + Tricyclazole 400g/l",
+"page": 17
+},
+{
+"id": 234,
+"section": "Thuốc trừ bệnh",
+"num": 97,
+"active": "P ydiflumetofen (min 98%)",
+"page": 17
+},
+{
+"id": 235,
+"section": "Thuốc trừ bệnh",
+"num": 98,
+"active": "P yraclostrobin (min 95%)",
+"page": 17
+},
+{
+"id": 236,
+"section": "Thuốc trừ bệnh",
+"num": 99,
+"active": "P yraclostrobin 8% + Tebuconazole 24%",
+"page": 18
+},
+{
+"id": 237,
+"section": "Thuốc trừ bệnh",
+"num": 100,
+"active": "P yraclostrobin 15% + Thifluzamide 20%",
+"page": 18
+},
+{
+"id": 238,
+"section": "Thuốc trừ bệnh",
+"num": 101,
+"active": "P yrimethanil (min 95%)",
+"page": 18
+},
+{
+"id": 239,
+"section": "Thuốc trừ bệnh",
+"num": 102,
+"active": "R esveratrol",
+"page": 18
+},
+{
+"id": 240,
+"section": "Thuốc trừ bệnh",
+"num": 103,
+"active": "S aisentong (min 95%)",
+"page": 18
+},
+{
+"id": 241,
+"section": "Thuốc trừ bệnh",
+"num": 104,
+"active": "S piroxamine (min 95%)",
+"page": 18
+},
+{
+"id": 242,
+"section": "Thuốc trừ bệnh",
+"num": 105,
+"active": "T ebuconazole 150g/l + Thiram 300g/l",
+"page": 18
+},
+{
+"id": 243,
+"section": "Thuốc trừ bệnh",
+"num": 106,
+"active": "T ebuconazole 20% + Trifloxystrobin 10%",
+"page": 18
+},
+{
+"id": 244,
+"section": "Thuốc trừ bệnh",
+"num": 107,
+"active": "T ebuconazole 500g/kg (50%) + Trifloxystrobin 250g/kg (25%)",
+"page": 18
+},
+{
+"id": 245,
+"section": "Thuốc trừ bệnh",
+"num": 108,
+"active": "T etraconazole (min 94%)",
+"page": 18
+},
+{
+"id": 246,
+"section": "Thuốc trừ bệnh",
+"num": 109,
+"active": "T hifluzamide (min 96%)",
+"page": 18
+},
+{
+"id": 247,
+"section": "Thuốc trừ bệnh",
+"num": 110,
+"active": "T hiodiazole Zinc (min 95%)",
+"page": 18
+},
+{
+"id": 248,
+"section": "Thuốc trừ bệnh",
+"num": 111,
+"active": "T hiram (TMTD) (min 96%)",
+"page": 18
+},
+{
+"id": 249,
+"section": "Thuốc trừ bệnh",
+"num": 112,
+"active": "T riadimefon (min 96%)",
+"page": 18
+},
+{
+"id": 250,
+"section": "Thuốc trừ bệnh",
+"num": 113,
+"active": "T ricyclazole (min 95%)",
+"page": 18
+},
+{
+"id": 251,
+"section": "Thuốc trừ bệnh",
+"num": 114,
+"active": "Z hongshengmycin (min 95%)",
+"page": 19
+},
+{
+"id": 252,
+"section": "Thuốc trừ cỏ",
+"num": 1,
+"active": "B enazolin-ethyl 12% + Quizalofop-p-ethyl 2%",
+"page": 19
+},
+{
+"id": 253,
+"section": "Thuốc trừ cỏ",
+"num": 2,
+"active": "B entazone (min 96%)",
+"page": 19
+},
+{
+"id": 254,
+"section": "Thuốc trừ cỏ",
+"num": 3,
+"active": "B entazone 40% + MCPA 9%",
+"page": 19
+},
+{
+"id": 255,
+"section": "Thuốc trừ cỏ",
+"num": 4,
+"active": "B entazone 33% + MCPA 5%",
+"page": 19
+},
+{
+"id": 256,
+"section": "Thuốc trừ cỏ",
+"num": 5,
+"active": "B entazone 40% + MCPA-sodium 10%",
+"page": 19
+},
+{
+"id": 257,
+"section": "Thuốc trừ cỏ",
+"num": 6,
+"active": "B utachlor (min 93%)",
+"page": 19
+},
+{
+"id": 258,
+"section": "Thuốc trừ cỏ",
+"num": 7,
+"active": "B utachlor 32% + Oxadiazon 10%",
+"page": 19
+},
+{
+"id": 259,
+"section": "Thuốc trừ cỏ",
+"num": 8,
+"active": "B utachlor 275g/l + Propanil 275g/l",
+"page": 19
+},
+{
+"id": 260,
+"section": "Thuốc trừ cỏ",
+"num": 9,
+"active": "C yhalofop-butyl 12% + Metamifop 8%",
+"page": 19
+},
+{
+"id": 261,
+"section": "Thuốc trừ cỏ",
+"num": 10,
+"active": "C yhalofop-butyl 150g/l + Metamifop 100g/l",
+"page": 19
+},
+{
+"id": 262,
+"section": "Thuốc trừ cỏ",
+"num": 11,
+"active": "C yhalofop-butyl 15% + Metamifop 10%",
+"page": 19
+},
+{
+"id": 263,
+"section": "Thuốc trừ cỏ",
+"num": 12,
+"active": "C yhalofop-butyl 100g/l + Propanil 300g/l",
+"page": 19
+},
+{
+"id": 264,
+"section": "Thuốc trừ cỏ",
+"num": 13,
+"active": "D iquat (min 95%)",
+"page": 19
+},
+{
+"id": 265,
+"section": "Thuốc trừ cỏ",
+"num": 14,
+"active": "D iuron (min 97%)",
+"page": 19
+},
+{
+"id": 266,
+"section": "Thuốc trừ cỏ",
+"num": 15,
+"active": "F lorpyrauxifen-benzyl 12.5g/l + Penoxsulam 20g/l",
+"page": 19
+},
+{
+"id": 267,
+"section": "Thuốc trừ cỏ",
+"num": 16,
+"active": "F lorpyrauxifen-benzyl 10g/l + Pretilachlor 300g/l (chất an toàn Fenclorim 75g/l)",
+"page": 19
+},
+{
+"id": 268,
+"section": "Thuốc trừ cỏ",
+"num": 17,
+"active": "F luazifop-p-butyl (min 90%)",
+"page": 19
+},
+{
+"id": 269,
+"section": "Thuốc trừ cỏ",
+"num": 18,
+"active": "F lumioxazin 15g/l + Glufosinate ammonium 185g/l",
+"page": 20
+},
+{
+"id": 270,
+"section": "Thuốc trừ cỏ",
+"num": 19,
+"active": "F luroxypyr-meptyl (min 95%)",
+"page": 20
+},
+{
+"id": 271,
+"section": "Thuốc trừ cỏ",
+"num": 20,
+"active": "F luroxypyr-meptyl 6.5% + MCPA-isooctyl 36.5%",
+"page": 20
+},
+{
+"id": 272,
+"section": "Thuốc trừ cỏ",
+"num": 21,
+"active": "G lufosinate ammonium (min 95%)",
+"page": 20
+},
+{
+"id": 273,
+"section": "Thuốc trừ cỏ",
+"num": 22,
+"active": "H alosulfuron-methyl (min 95%)",
+"page": 20
+},
+{
+"id": 274,
+"section": "Thuốc trừ cỏ",
+"num": 23,
+"active": "H aloxyfop-p-methyl (min 94%)",
+"page": 20
+},
+{
+"id": 275,
+"section": "Thuốc trừ cỏ",
+"num": 24,
+"active": "Im azethapyr 2% + Pendimethalin 30%",
+"page": 20
+},
+{
+"id": 276,
+"section": "Thuốc trừ cỏ",
+"num": 25,
+"active": "Is oxaflutole 5% + Terbuthylazine 50%",
+"page": 20
+},
+{
+"id": 277,
+"section": "Thuốc trừ cỏ",
+"num": 26,
+"active": "M esotrione (min 97%)",
+"page": 21
+},
+{
+"id": 278,
+"section": "Thuốc trừ cỏ",
+"num": 27,
+"active": "M etamifop (min 96%)",
+"page": 21
+},
+{
+"id": 279,
+"section": "Thuốc trừ cỏ",
+"num": 28,
+"active": "M etolachlor (min 96%)",
+"page": 21
+},
+{
+"id": 280,
+"section": "Thuốc trừ cỏ",
+"num": 29,
+"active": "M etsulfuron-methyl (min 93%)",
+"page": 21
+},
+{
+"id": 281,
+"section": "Thuốc trừ cỏ",
+"num": 30,
+"active": "P endimethalin (min 90%)",
+"page": 21
+},
+{
+"id": 282,
+"section": "Thuốc trừ cỏ",
+"num": 31,
+"active": "P enoxsulam 6% + Pyrazosulfuron-ethyl 4%",
+"page": 21
+},
+{
+"id": 283,
+"section": "Thuốc trừ cỏ",
+"num": 32,
+"active": "S ulfentrazone (min 95%)",
+"page": 21
+},
+{
+"id": 284,
+"section": "Thuốc trừ cỏ",
+"num": 33,
+"active": "T embotrione (min 94.5%)",
+"page": 21
+},
+{
+"id": 285,
+"section": "Thuốc trừ cỏ",
+"num": 34,
+"active": "T opramezone (min 96%)",
+"page": 21
+},
+{
+"id": 286,
+"section": "Thuốc điều hòa sinh trưởng",
+"num": 1,
+"active": "2 4-Epibrassinolide (min 90%)",
+"page": 21
+},
+{
+"id": 287,
+"section": "Thuốc điều hòa sinh trưởng",
+"num": 2,
+"active": "2 8-Homobrassinolide (min 95%)",
+"page": 21
+},
+{
+"id": 288,
+"section": "Thuốc điều hòa sinh trưởng",
+"num": 3,
+"active": "F lumetralin (min 98%)",
+"page": 21
+},
+{
+"id": 289,
+"section": "Thuốc điều hòa sinh trưởng",
+"num": 4,
+"active": "P aclobutrazol (min 95%)",
+"page": 21
+},
+{
+"id": 290,
+"section": "Thuốc trừ ốc",
+"num": 1,
+"active": "M etaldehyde (min 98.5%)",
+"page": 22
+},
+{
+"id": 291,
+"section": "Thuốc trừ mối",
+"num": 1,
+"active": "B ifenthrin (min 97%)",
+"page": 22
+},
+{
+"id": 292,
+"section": "Thuốc trừ mối",
+"num": 2,
+"active": "C hlorantraniliprole (min 93%)",
+"page": 22
+}
+],
+"products": [
+{
+"entry": 0,
+"section": "",
+"trade": "Tên thương phẩm (Trade name)",
+"use": "Nội dung đã quy định tại Thông tư số 75/2025/TT-BNNMT ngày 26/12/2025",
+"org": "Nội dung thay đổi lại",
+"page": 3
+},
+{
+"entry": 1,
+"section": "",
+"trade": "Miktin 3.6 EC",
+"use": "Công ty CP TM BVTV Minh Khai",
+"org": "Công ty CP Nông dược Minh Khai",
+"page": 3
+},
+{
+"entry": 2,
+"section": "",
+"trade": "Miktox 2.0EC",
+"use": "Công ty CP TM BVTV Minh Khai",
+"org": "Công ty CP Nông dược Minh Khai",
+"page": 3
+},
+{
+"entry": 3,
+"section": "",
+"trade": "Trivor 310DC",
+"use": "Công ty TNHH Adama Việt Nam",
+"org": "Công ty TNHH DVTM Witip",
+"page": 3
+},
+{
+"entry": 4,
+"section": "",
+"trade": "Wasaki 250SC",
+"use": "Công ty TNHH TCT Hà Nội",
+"org": "Công ty TNHH TM và SX ASVN",
+"page": 3
+},
+{
+"entry": 5,
+"section": "",
+"trade": "Pesmos 0.25WP, 0.005AB",
+"use": "Agria S.A.",
+"org": "Công ty CP ATD Việt Nam",
+"page": 3
+},
+{
+"entry": 6,
+"section": "",
+"trade": "Incopper 85WP",
+"use": "Công ty CP Khử trùng Nam Việt",
+"org": "Albaugh Asia Pacific Limited",
+"page": 3
+},
+{
+"entry": 7,
+"section": "",
+"trade": "Super mastercop 21SL",
+"use": "Công ty TNHH Adama Việt Nam",
+"org": "Công ty TNHH DVTM Witip",
+"page": 3
+},
+{
+"entry": 8,
+"section": "",
+"trade": "Ranman 10 SC",
+"use": "Sumitomo Corporation Vietnam LLC.",
+"org": "Công ty TNHH Nichino Việt Nam",
+"page": 3
+},
+{
+"entry": 9,
+"section": "",
+"trade": "Goldenfields 35EC",
+"use": "Công ty TNHH Hóa chất Phân bón, Thuốc BVTV Dubai",
+"org": "Anhui Baizhao Richland Co., Ltd.",
+"page": 3
+},
+{
+"entry": 10,
+"section": "",
+"trade": "Topmy 60 OD",
+"use": "Rotam Asia Pacific Limited",
+"org": "Albaugh Asia Pacific Limited",
+"page": 3
+},
+{
+"entry": 11,
+"section": "",
+"trade": "Banjo Forte 400SC",
+"use": "Công ty TNHH Adama Việt Nam",
+"org": "Công ty TNHH DVTM Witip",
+"page": 3
+},
+{
+"entry": 12,
+"section": "",
+"trade": "Mikmire 2.0EC, 14.5WG",
+"use": "Công ty CP TM BVTV Minh Khai",
+"org": "Công ty CP Nông dược Minh Khai",
+"page": 3
+},
+{
+"entry": 13,
+"section": "",
+"trade": "Galoa 80EC",
+"use": "Công ty CP Enasa Việt Nam",
+"org": "Công ty CP Orfama",
+"page": 3
+},
+{
+"entry": 14,
+"section": "",
+"trade": "Folpan 50 SC",
+"use": "Công ty TNHH Adama Việt Nam",
+"org": "Công ty TNHH DVTM Witip",
+"page": 3
+},
+{
+"entry": 15,
+"section": "",
+"trade": "Haglupho 10SL",
+"use": "Công ty TNHH XNK Hóa chất Công nghệ cao Việt Nam",
+"org": "Công ty TNHH Tập đoàn Nagasaki Việt Nam",
+"page": 3
+},
+{
+"entry": 16,
+"section": "",
+"trade": "Anproxa 28SC",
+"use": "Công ty TNHH Cửu Long MTV",
+"org": "Công ty CP TM SX - XNK Otuksa Nhật Bản",
+"page": 3
+},
+{
+"entry": 17,
+"section": "",
+"trade": "Mikhada 10WP, 45ME, 70WG",
+"use": "Công ty CP TM BVTV Minh Khai",
+"org": "Công ty CP Nông dược Minh Khai",
+"page": 3
+},
+{
+"entry": 18,
+"section": "",
+"trade": "Pacsai 25SC",
+"use": "Công ty CP Thuốc BVTV Việt Trung",
+"org": "Công ty CP Vagritex",
+"page": 4
+},
+{
+"entry": 19,
+"section": "",
+"trade": "Teapowder 150 BR",
+"use": "Công ty TNHH Hóa Nông Lúa Vàng",
+"org": "Công ty TNHH Hóa sinh Huykim Hàn Quốc",
+"page": 4
+},
+{
+"entry": 20,
+"section": "",
+"trade": "Vamylicin 5WP tin liên quan đến hoạt chất",
+"use": "Công ty TNHH Adama Việt Nam ",
+"org": "Công ty TNHH DVTM Witip",
+"page": 4
+},
+{
+"entry": 21,
+"section": "",
+"trade": "Tên thương phẩm (Trade name)",
+"use": "Nội dung đã quy định tại Thông tư số 75/2025/TT-BNNMT ngày 26/12/2025",
+"org": "Nội dung thay đổi lại",
+"page": 4
+},
+{
+"entry": 22,
+"section": "",
+"trade": "Enasin 32WP",
+"use": "Bacillus thuringiensis var. 99-1",
+"org": "Bacillus thuringiensis",
+"page": 4
+},
+{
+"entry": 23,
+"section": "",
+"trade": "Lambast 60EC",
+"use": "Butachlor (min 93%)",
+"org": "Butachlor 600g/l + chất an toàn Fenclorim 60g/l",
+"page": 4
+},
+{
+"entry": 24,
+"section": "",
+"trade": "nhân đăng ký tự nguyện rút khỏi",
+"use": "Danh mục thuốc bảo vệ thực vật được",
+"org": "phép sử dụng tại Việt Nam.",
+"page": 4
+},
+{
+"entry": 24,
+"section": "",
+"trade": "Tên thương phẩm (trade name)",
+"use": "Đối tượng phòng trừ (pest/crop)",
+"org": "Tổ chức đề nghị đăng ký (applicant)",
+"page": 4
+},
+{
+"entry": 26,
+"section": "",
+"trade": "Cormoran 180EC rệp",
+"use": "sáp/cà phê",
+"org": "Công ty TNHH Adama Việt Nam",
+"page": 4
+},
+{
+"entry": 28,
+"section": "",
+"trade": "Apropo 200SE lem",
+"use": "lép hạt, đạo ôn, khô vằn/ lúa",
+"org": "Công ty TNHH Adama Việt Nam",
+"page": 4
+},
+{
+"entry": 30,
+"section": "",
+"trade": "Folpan 50WP 50WP: sương",
+"use": "khô vằn, đạo ôn/ lúa, giả mai/dưa hấu",
+"org": "Công ty TNHH Adama Việt Nam",
+"page": 4
+},
+{
+"entry": 31,
+"section": "",
+"trade": "Prize 700WP ốc",
+"use": "bươu vàng/ lúa",
+"org": "Công ty TNHH Alfa (Sài gòn)",
+"page": 4
+},
+{
+"entry": 32,
+"section": "",
+"trade": "Mirage 50WP: 50WP, 450EC 450EC:",
+"use": "thán thư/ hồ tiêu lem lép hạt/lúa",
+"org": "Công ty TNHH Adama Việt Nam",
+"page": 4
+},
+{
+"entry": 32,
+"section": "",
+"trade": "VẬT ĐĂNG KÝ VÀO TẠI số 28/2026/TT-BNNMT ngày",
+"use": "Phụ lục II DANH MỤC THUỐC BẢO VỆ THỰC VIỆT NAM 30 tháng 6 năm 2026 của Bộ trưởng Bộ",
+"org": "VẬT ĐƯỢC PHÉP SỬ DỤNG Nông nghiệp và Môi trường)",
+"page": 5
+},
+{
+"entry": 33,
+"section": "Thuốc trừ sâu",
+"trade": "Cyromaz 31SC",
+"use": "dòi đục lá/khoai tây",
+"org": "Công ty CP Hóa chất SAM",
+"page": 5
+},
+{
+"entry": 34,
+"section": "Thuốc trừ sâu",
+"trade": "Hatathonplus 10SC",
+"use": "sâu khoang/lạc",
+"org": "Công ty TNHH BVTV Hoàng Anh",
+"page": 5
+},
+{
+"entry": 35,
+"section": "Thuốc trừ sâu",
+"trade": "Bigbang 14SC",
+"use": "sâu khoang/khoai lang",
+"org": "Công ty CP Green Mê Kông",
+"page": 5
+},
+{
+"entry": 36,
+"section": "Thuốc trừ sâu",
+"trade": "Itafost 5GR",
+"use": "tuyến trùng/hồ tiêu",
+"org": "Công ty CP Itagro Việt Nam",
+"page": 5
+},
+{
+"entry": 37,
+"section": "Thuốc trừ sâu",
+"trade": "Acquino 15SC",
+"use": "nhện đỏ/hoa hồng; nhện đỏ/đậu tương",
+"org": "Công ty CP Global Farm",
+"page": 5
+},
+{
+"entry": 38,
+"section": "Thuốc trừ sâu",
+"trade": "Tink 70WG",
+"use": "rệp muội/đậu tương",
+"org": "Ningbo Sunjoy Agroscience Co., Ltd.",
+"page": 5
+},
+{
+"entry": 39,
+"section": "Thuốc trừ sâu",
+"trade": "Rinride 7.5ME",
+"use": "rệp sáp/cà phê",
+"org": "Công ty TNHH Bio Delta",
+"page": 5
+},
+{
+"entry": 40,
+"section": "Thuốc trừ sâu",
+"trade": "New Miten 250WP",
+"use": "rệp sáp/cà phê",
+"org": "Công ty CP S New Rice",
+"page": 5
+},
+{
+"entry": 41,
+"section": "Thuốc trừ sâu",
+"trade": "Aphistar 239OD",
+"use": "rệp muội/ngô",
+"org": "Ningbo Sunjoy Agroscience Co., Ltd.",
+"page": 5
+},
+{
+"entry": 42,
+"section": "Thuốc trừ sâu",
+"trade": "NL Aceflo 25ME",
+"use": "sâu khoang/lạc",
+"org": "Công ty TNHH Nguyệt Liên",
+"page": 5
+},
+{
+"entry": 43,
+"section": "Thuốc trừ sâu",
+"trade": "Aceta Extra 40WG",
+"use": "bọ trĩ/hoa cúc",
+"org": "Công ty TNHH One Bee Việt Nam",
+"page": 5
+},
+{
+"entry": 44,
+"section": "Thuốc trừ sâu",
+"trade": "Fentakill 26WG",
+"use": "sâu xanh da láng/đậu tương",
+"org": "Công ty CP Cali Agritech USA",
+"page": 5
+},
+{
+"entry": 45,
+"section": "Thuốc trừ sâu",
+"trade": "Flocento® 54WG",
+"use": "bọ phấn trắng/lúa",
+"org": "Công ty TNHH Syngenta Việt Nam",
+"page": 5
+},
+{
+"entry": 46,
+"section": "Thuốc trừ sâu",
+"trade": "Alfos 50EC",
+"use": "sâu xanh da láng/đậu tương",
+"org": "Công ty CP Global Farm",
+"page": 6
+},
+{
+"entry": 47,
+"section": "Thuốc trừ sâu",
+"trade": "Finis 16WP",
+"use": "sâu xanh da láng/lạc",
+"org": "Công ty TNHH TM Hải Thụy",
+"page": 6
+},
+{
+"entry": 48,
+"section": "Thuốc trừ sâu",
+"trade": "Sympatico 26SE",
+"use": "sâu đục quả/ớt",
+"org": "Công ty TNHH Hóa chất Sumitomo Việt Nam",
+"page": 6
+},
+{
+"entry": 49,
+"section": "Thuốc trừ sâu",
+"trade": "Bassia 300WP",
+"use": "sâu xanh da láng/cà chua",
+"org": "Công ty TNHH BVTV Akita Việt Nam",
+"page": 6
+},
+{
+"entry": 50,
+"section": "Thuốc trừ sâu",
+"trade": "Bimite 480SC",
+"use": "nhện đỏ/sầu riêng",
+"org": "Công ty CP Hợp Trí Summit",
+"page": 6
+},
+{
+"entry": 50,
+"section": "Thuốc trừ sâu",
+"trade": "Mafente xtra 50WG",
+"use": "nhện đỏ/cam",
+"org": "Shandong Weifang Rainbow Chemical Co., Ltd.",
+"page": 6
+},
+{
+"entry": 50,
+"section": "Thuốc trừ sâu",
+"trade": "Redking 43SC",
+"use": "nhện đỏ/sắn",
+"org": "Công ty CP Green Mê Kông",
+"page": 6
+},
+{
+"entry": 51,
+"section": "Thuốc trừ sâu",
+"trade": "Mecomite 30SC",
+"use": "nhện đỏ/lạc",
+"org": "Công ty TNHH TM Hải Thụy",
+"page": 6
+},
+{
+"entry": 52,
+"section": "Thuốc trừ sâu",
+"trade": "Birafen 30SC",
+"use": "nhện đỏ/ớt",
+"org": "Công ty CP Global Farm",
+"page": 6
+},
+{
+"entry": 53,
+"section": "Thuốc trừ sâu",
+"trade": "Simon Extra 40SC",
+"use": "nhện đỏ hai chấm/hoa cúc",
+"org": "Công ty TNHH One Bee Science",
+"page": 6
+},
+{
+"entry": 54,
+"section": "Thuốc trừ sâu",
+"trade": "Anmite 40SC",
+"use": "rệp muội/cải bắp; bọ trĩ/dưa hấu",
+"org": "Công ty CP Tập đoàn Lộc Trời",
+"page": 6
+},
+{
+"entry": 55,
+"section": "Thuốc trừ sâu",
+"trade": "Extra-Spiderindia 56.4SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty CP Hóa chất SAM",
+"page": 6
+},
+{
+"entry": 56,
+"section": "Thuốc trừ sâu",
+"trade": "Bica Ggo 150SC",
+"use": "bọ trĩ/hoa hồng",
+"org": "Công ty TNHH TM Nam Hải Group",
+"page": 6
+},
+{
+"entry": 57,
+"section": "Thuốc trừ sâu",
+"trade": "NL Yijiete 20SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty TNHH Nguyệt Liên",
+"page": 6
+},
+{
+"entry": 58,
+"section": "Thuốc trừ sâu",
+"trade": "BH-Biroxy 20EC",
+"use": "sâu khoang/lạc",
+"org": "Công ty TNHH Radiant AG",
+"page": 6
+},
+{
+"entry": 58,
+"section": "Thuốc trừ sâu",
+"trade": "Xyfe Ggo 20EC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty TNHH Nông nghiệp Công nghệ xanh Bắc Giang",
+"page": 6
+},
+{
+"entry": 59,
+"section": "Thuốc trừ sâu",
+"trade": "Hosaku 24SC",
+"use": "rệp sáp/cà phê; nhện đỏ/đậu tương",
+"org": "Công ty TNHH Nichino Việt Nam",
+"page": 6
+},
+{
+"entry": 60,
+"section": "Thuốc trừ sâu",
+"trade": "Sun Datanal 300WP",
+"use": "bọ phấn trắng/sắn",
+"org": "Công ty TNHH Đầu tư và Phát triển Hagrochem",
+"page": 6
+},
+{
+"entry": 61,
+"section": "Thuốc trừ sâu",
+"trade": "Cotap Gold 50SP",
+"use": "sâu đục thân bốn vạch đầu vàng/mía",
+"org": "Công ty TNHH SX TM DV Hợp Thịnh",
+"page": 6
+},
+{
+"entry": 62,
+"section": "Thuốc trừ sâu",
+"trade": "Natosu 50WG",
+"use": "bọ phấn trắng/sắn; rệp muội/ngô",
+"org": "Nanjing Agrochemical Co., Ltd.",
+"page": 7
+},
+{
+"entry": 62,
+"section": "Thuốc trừ sâu",
+"trade": "SV-Stellar 30SC",
+"use": "rệp muội/ngô",
+"org": "Công ty TNHH Saturn Chemical Việt Nam",
+"page": 7
+},
+{
+"entry": 63,
+"section": "Thuốc trừ sâu",
+"trade": "Tpeki 70WG",
+"use": "bọ phấn trắng/sắn",
+"org": "Công ty TNHH Tenup",
+"page": 7
+},
+{
+"entry": 64,
+"section": "Thuốc trừ sâu",
+"trade": "Sumo Extra 0.5GR",
+"use": "bọ hà/khoai lang",
+"org": "Công ty TNHH A2T Việt Nam",
+"page": 7
+},
+{
+"entry": 65,
+"section": "Thuốc trừ sâu",
+"trade": "Vdifos 30SC",
+"use": "rệp muội/ngô",
+"org": "Công ty TNHH Hóa chất Nông nghiệp Long An",
+"page": 7
+},
+{
+"entry": 66,
+"section": "Thuốc trừ sâu",
+"trade": "Nopyra 30SC",
+"use": "nhện đỏ/cam, ớt",
+"org": "Công ty CP Global Farm",
+"page": 7
+},
+{
+"entry": 67,
+"section": "Thuốc trừ sâu",
+"trade": "NL-Cyeto 318SC",
+"use": "nhện đỏ/hoa hồng",
+"org": "Công ty TNHH Nguyệt Liên",
+"page": 7
+},
+{
+"entry": 68,
+"section": "Thuốc trừ sâu",
+"trade": "AT - Arin 500EC",
+"use": "sâu cuốn lá/lạc",
+"org": "Công ty TNHH TM Anh Thơ",
+"page": 7
+},
+{
+"entry": 69,
+"section": "Thuốc trừ sâu",
+"trade": "Gli-Phos 44EC",
+"use": "sâu xanh da láng/lạc",
+"org": "Công ty CP Gia Linh Agritech",
+"page": 7
+},
+{
+"entry": 69,
+"section": "Thuốc trừ sâu",
+"trade": "Prolindia 44EC",
+"use": "sâu xanh da láng/lạc",
+"org": "Công ty TNHH B.Helmer",
+"page": 7
+},
+{
+"entry": 69,
+"section": "Thuốc trừ sâu",
+"trade": "Tadopro 44EC",
+"use": "sâu khoang/lạc",
+"org": "Công ty CP Vật tư Tây Đô Long An",
+"page": 7
+},
+{
+"entry": 70,
+"section": "Thuốc trừ sâu",
+"trade": "Canathion 440EC",
+"use": "rệp bông xơ/mía",
+"org": "Công ty CP Nông dược Canada",
+"page": 7
+},
+{
+"entry": 71,
+"section": "Thuốc trừ sâu",
+"trade": "Dargon VIP 40EC",
+"use": "sâu khoang/lạc",
+"org": "Công ty TNHH Khoa học Kỹ thuật Pharma USA",
+"page": 7
+},
+{
+"entry": 72,
+"section": "Thuốc trừ sâu",
+"trade": "Agristar 200SC",
+"use": "sâu đục thân/ngô",
+"org": "Công ty TNHH Youdao (Việt Nam)",
+"page": 7
+},
+{
+"entry": 72,
+"section": "Thuốc trừ sâu",
+"trade": "Bestrole 400SC",
+"use": "sâu vẽ bùa/cam",
+"org": "Shandong Weifang Rainbow Chemical Co., Ltd.",
+"page": 7
+},
+{
+"entry": 72,
+"section": "Thuốc trừ sâu",
+"trade": "Centuri 18.5SC",
+"use": "sâu tơ/cải bắp",
+"org": "Công ty CP Nông dược HAI",
+"page": 7
+},
+{
+"entry": 72,
+"section": "Thuốc trừ sâu",
+"trade": "Gatobom 200SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Fuzhou Yousifu Import and Export Trade Co. Ltd.",
+"page": 7
+},
+{
+"entry": 72,
+"section": "Thuốc trừ sâu",
+"trade": "Prevathon® 200SC",
+"use": "sâu đục thân mình hồng lớn/mía",
+"org": "Công ty TNHH FMC Việt Nam",
+"page": 7
+},
+{
+"entry": 72,
+"section": "Thuốc trừ sâu",
+"trade": "Python super 18.5SC",
+"use": "sâu khoang/lạc",
+"org": "Công ty CP SX và TM Công nghệ Châu Âu",
+"page": 7
+},
+{
+"entry": 73,
+"section": "Thuốc trừ sâu",
+"trade": "Babylon 15SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty TNHH TM Gem Sky",
+"page": 7
+},
+{
+"entry": 74,
+"section": "Thuốc trừ sâu",
+"trade": "Bestrole Plus 300SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Shandong Weifang Rainbow Chemical Co., Ltd.",
+"page": 7
+},
+{
+"entry": 75,
+"section": "Thuốc trừ sâu",
+"trade": "Samart 7SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty CP Kỹ thuật công nghệ Klever",
+"page": 8
+},
+{
+"entry": 76,
+"section": "Thuốc trừ sâu",
+"trade": "Loran Extra 6SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty TNHH One Bee Science",
+"page": 8
+},
+{
+"entry": 77,
+"section": "Thuốc trừ sâu",
+"trade": "Rosettel 12SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty TNHH Bio Delta",
+"page": 8
+},
+{
+"entry": 78,
+"section": "Thuốc trừ sâu",
+"trade": "Midway 30SC",
+"use": "sâu khoang/lạc",
+"org": "Công ty TNHH TM và PT Phú Thịnh",
+"page": 8
+},
+{
+"entry": 79,
+"section": "Thuốc trừ sâu",
+"trade": "Rigen Ggo 34 SC",
+"use": "sâu đục thân/ngô",
+"org": "Công ty TNHH Nông nghiệp Công nghệ xanh Bắc Giang",
+"page": 8
+},
+{
+"entry": 80,
+"section": "Thuốc trừ sâu",
+"trade": "AKB Solar 280SC",
+"use": "sâu xanh da láng/đậu tương",
+"org": "Công ty CP Hóa sinh Akai Bara Việt Nam",
+"page": 8
+},
+{
+"entry": 81,
+"section": "Thuốc trừ sâu",
+"trade": "Mdan Kill 35SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty CP Mạnh Đan",
+"page": 8
+},
+{
+"entry": 82,
+"section": "Thuốc trừ sâu",
+"trade": "Dura Flex 30SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty CP KHNN Vinacoop",
+"page": 8
+},
+{
+"entry": 83,
+"section": "Thuốc trừ sâu",
+"trade": "Cotella 24SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Beijing Bioseen Crop Sciences Co., Ltd",
+"page": 8
+},
+{
+"entry": 83,
+"section": "Thuốc trừ sâu",
+"trade": "Maloch 24SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty CP US Farm Việt Nam",
+"page": 8
+},
+{
+"entry": 84,
+"section": "Thuốc trừ sâu",
+"trade": "Dra-Lupy 12SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty CP BVTV Long Khánh",
+"page": 8
+},
+{
+"entry": 84,
+"section": "Thuốc trừ sâu",
+"trade": "Estiz 12SC",
+"use": "sâu cuốn lá/lúa",
+"org": "Công ty TNHH TM Tân Thành",
+"page": 8
+},
+{
+"entry": 85,
+"section": "Thuốc trừ sâu",
+"trade": "Centaur 5EC",
+"use": "sâu xanh da láng/lạc",
+"org": "Công ty TNHH Alfa (Sài Gòn)",
+"page": 8
+},
+{
+"entry": 86,
+"section": "Thuốc trừ sâu",
+"trade": "Sinchi 250SC",
+"use": "sâu khoang/lạc",
+"org": "Agria S.A.",
+"page": 8
+},
+{
+"entry": 87,
+"section": "Thuốc trừ sâu",
+"trade": "Delthrin 1.8EC",
+"use": "sâu đục thân/ngô",
+"org": "Công ty TNHH Nam Bắc",
+"page": 8
+},
+{
+"entry": 88,
+"section": "Thuốc trừ sâu",
+"trade": "Fde Ggo 13.89 SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty TNHH Nông nghiệp Công nghệ xanh Bắc Giang",
+"page": 8
+},
+{
+"entry": 89,
+"section": "Thuốc trừ sâu",
+"trade": "Spiderindia 47.8SC",
+"use": "nhện đỏ hai chấm/hoa hồng",
+"org": "Công ty CP Hóa chất SAM",
+"page": 8
+},
+{
+"entry": 89,
+"section": "Thuốc trừ sâu",
+"trade": "TD-Bogia 50SC",
+"use": "nhện đỏ/hoa hồng",
+"org": "Công ty TNHH Nông Thái Dương",
+"page": 8
+},
+{
+"entry": 90,
+"section": "Thuốc trừ sâu",
+"trade": "Nema stop 0.1GR",
+"use": "rệp sáp/cà phê",
+"org": "Công ty TNHH VTNN Mia",
+"page": 8
+},
+{
+"entry": 91,
+"section": "Thuốc trừ sâu",
+"trade": "Lim-Win 140 OD",
+"use": "rệp sáp/cà phê",
+"org": "Công ty TNHH Nông nghiệp Limin",
+"page": 8
+},
+{
+"entry": 92,
+"section": "Thuốc trừ sâu",
+"trade": "Mdan Sam 50WG",
+"use": "rệp sáp/cà phê",
+"org": "Công ty CP Mạnh Đan",
+"page": 8
+},
+{
+"entry": 93,
+"section": "Thuốc trừ sâu",
+"trade": "LionMaxx 30SC",
+"use": "bọ trĩ/lạc",
+"org": "Công ty TNHH Brightmart Cropscience (Việt Nam)",
+"page": 9
+},
+{
+"entry": 94,
+"section": "Thuốc trừ sâu",
+"trade": "Centerosin 300SC",
+"use": "bọ trĩ/hoa cúc; bọ phấn trắng/sắn; rầy xanh/lạc",
+"org": "Công ty TNHH Hóa nông Mê Kông",
+"page": 9
+},
+{
+"entry": 95,
+"section": "Thuốc trừ sâu",
+"trade": "Jedi 9.1WG",
+"use": "sâu keo mùa thu/ngô",
+"org": "Ningbo Sunjoy Agroscience Co., Ltd.",
+"page": 9
+},
+{
+"entry": 95,
+"section": "Thuốc trừ sâu",
+"trade": "Mekotin plus 155WG, 80EC",
+"use": "155WG: sâu khoang/đậu tương 80EC: sâu xanh da láng/Lạc",
+"org": "Công ty TNHH USA Agro",
+"page": 9
+},
+{
+"entry": 96,
+"section": "Thuốc trừ sâu",
+"trade": "Luci Extra 15SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty TNHH One Bee Việt Nam",
+"page": 9
+},
+{
+"entry": 97,
+"section": "Thuốc trừ sâu",
+"trade": "M79 Gon 100EC",
+"use": "sâu cuốn lá/lạc",
+"org": "Công ty TNHH Tấn Hưng Việt Nam",
+"page": 9
+},
+{
+"entry": 97,
+"section": "Thuốc trừ sâu",
+"trade": "Urano 150SC",
+"use": "rệp muội xám/cải bắp",
+"org": "Công ty TNHH Được Mùa",
+"page": 9
+},
+{
+"entry": 98,
+"section": "Thuốc trừ sâu",
+"trade": "Thibizol 20SC",
+"use": "nhện đỏ/chè",
+"org": "Công ty TNHH Thuốc BVTV Thiên Bình",
+"page": 9
+},
+{
+"entry": 98,
+"section": "Thuốc trừ sâu",
+"trade": "Trigger 110SC",
+"use": "nhện đỏ/cam",
+"org": "Công ty TNHH Alfa (Sài Gòn)",
+"page": 9
+},
+{
+"entry": 99,
+"section": "Thuốc trừ sâu",
+"trade": "Spinner 25SC",
+"use": "bọ phấn trắng, bọ trĩ/lúa",
+"org": "Công ty CP Tập đoàn Lộc Trời",
+"page": 9
+},
+{
+"entry": 100,
+"section": "Thuốc trừ sâu",
+"trade": "Fosy 40SC",
+"use": "nhện đỏ/hoa hồng",
+"org": "Công ty TNHH Nông nghiệp Nhật Nguyệt",
+"page": 9
+},
+{
+"entry": 101,
+"section": "Thuốc trừ sâu",
+"trade": "DB-Sunshine 25SC",
+"use": "nhện đỏ/sắn, cam",
+"org": "Công ty TNHH Hóa chất Phân bón, Thuốc BVTV Dubai",
+"page": 9
+},
+{
+"entry": 102,
+"section": "Thuốc trừ sâu",
+"trade": "Gallup 25EC",
+"use": "sâu khoang/đậu tương; rệp sáp/hồ tiêu",
+"org": "Công ty CP Hóc Môn",
+"page": 9
+},
+{
+"entry": 103,
+"section": "Thuốc trừ sâu",
+"trade": "Waspred 20SC",
+"use": "nhện đỏ/hoa hồng",
+"org": "Công ty TNHH MTV Hóa sinh Cửu Long",
+"page": 9
+},
+{
+"entry": 104,
+"section": "Thuốc trừ sâu",
+"trade": "SV-Hamata 25EC",
+"use": "rệp sáp/mía",
+"org": "Công ty TNHH Saturn Chemical Việt Nam",
+"page": 9
+},
+{
+"entry": 105,
+"section": "Thuốc trừ sâu",
+"trade": "Alfamid 20SC",
+"use": "rầy nâu/lúa",
+"org": "Công ty TNHH TM Tân Thành",
+"page": 9
+},
+{
+"entry": 105,
+"section": "Thuốc trừ sâu",
+"trade": "ZQ-flourish 50WG",
+"use": "rệp muội/ngô",
+"org": "Công ty TNHH Bio Delta",
+"page": 9
+},
+{
+"entry": 106,
+"section": "Thuốc trừ sâu",
+"trade": "Adiamide 39.35SC",
+"use": "sâu cuốn lá/đậu xanh",
+"org": "Công ty TNHH Pesticide Nhật Bản",
+"page": 9
+},
+{
+"entry": 106,
+"section": "Thuốc trừ sâu",
+"trade": "Flurhone 39.35SC",
+"use": "sâu xanh/lạc",
+"org": "Công ty TNHH Rhone Việt Nam",
+"page": 9
+},
+{
+"entry": 107,
+"section": "Thuốc trừ sâu",
+"trade": "Tipho-si 10GR",
+"use": "tuyến trùng/cà phê",
+"org": "Công ty TNHH TM Thái Phong",
+"page": 9
+},
+{
+"entry": 108,
+"section": "Thuốc trừ sâu",
+"trade": "Imitado 350SC",
+"use": "bọ phấn trắng/sắn",
+"org": "Công ty CP Vật tư Tây Đô Long An",
+"page": 9
+},
+{
+"entry": 108,
+"section": "Thuốc trừ sâu",
+"trade": "Imitop 10WP",
+"use": "sâu cuốn lá/đậu tương",
+"org": "Công ty CP Hóa sinh Takashi Nhật Bản",
+"page": 10
+},
+{
+"entry": 108,
+"section": "Thuốc trừ sâu",
+"trade": "Netla 400SC",
+"use": "rệp muội/đậu tương",
+"org": "Công ty TNHH TM và PT Phú Thịnh",
+"page": 10
+},
+{
+"entry": 109,
+"section": "Thuốc trừ sâu",
+"trade": "Wealth 24WP",
+"use": "bọ phấn trắng/sắn",
+"org": "Công ty TNHH Anh Dẩu Tiền Giang",
+"page": 10
+},
+{
+"entry": 110,
+"section": "Thuốc trừ sâu",
+"trade": "Incipio® 100DC",
+"use": "rầy xanh/sầu riêng; sâu tơ/cải bắp",
+"org": "Công ty TNHH Syngenta Việt Nam",
+"page": 10
+},
+{
+"entry": 111,
+"section": "Thuốc trừ sâu",
+"trade": "T-P Owner 5EW",
+"use": "sâu tơ/cải bắp",
+"org": "Công ty TNHH TM Thái Phong",
+"page": 10
+},
+{
+"entry": 112,
+"section": "Thuốc trừ sâu",
+"trade": "Atmelyzo 22SC",
+"use": "sâu xanh/ngô",
+"org": "Công ty TNHH MTV XNK Quốc tế An Thành",
+"page": 10
+},
+{
+"entry": 113,
+"section": "Thuốc trừ sâu",
+"trade": "Metaran 108 CFU/g WP",
+"use": "sâu xanh bướm trắng/cải xanh",
+"org": "Công ty CP Tập đoàn Lộc Trời",
+"page": 10
+},
+{
+"entry": 114,
+"section": "Thuốc trừ sâu",
+"trade": "Melysau 240SC",
+"use": "sâu tơ/cải bắp; sâu keo mùa thu/ngô; sâu cuốn lá đầu đen/lạc",
+"org": "Công ty CP Kiên Nam",
+"page": 10
+},
+{
+"entry": 115,
+"section": "Thuốc trừ sâu",
+"trade": "VT. Zara 360SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty CP VT Chem",
+"page": 10
+},
+{
+"entry": 116,
+"section": "Thuốc trừ sâu",
+"trade": "Hostile 80WG",
+"use": "bọ phấn trắng/sắn",
+"org": "Công ty CP Hóc Môn",
+"page": 10
+},
+{
+"entry": 116,
+"section": "Thuốc trừ sâu",
+"trade": "Metro penxita 80WG",
+"use": "rệp muội/ngô",
+"org": "Công ty TNHH Pesticide Nhật Bản",
+"page": 10
+},
+{
+"entry": 117,
+"section": "Thuốc trừ sâu",
+"trade": "Aova 10EC",
+"use": "sâu cuốn lá/đậu xanh",
+"org": "Công ty TNHH Pesticide Nhật Bản",
+"page": 10
+},
+{
+"entry": 118,
+"section": "Thuốc trừ sâu",
+"trade": "Most Tox 25EC",
+"use": "sâu khoang/lạc",
+"org": "Công ty TNHH United Pesticides",
+"page": 10
+},
+{
+"entry": 119,
+"section": "Thuốc trừ sâu",
+"trade": "IKD-Rico 50EC",
+"use": "rệp sáp bột hồng/sắn",
+"org": "Công ty CP Nghiên cứu Ứng dụng Công nghệ sinh học IKD – Hoa Kỳ",
+"page": 10
+},
+{
+"entry": 119,
+"section": "Thuốc trừ sâu",
+"trade": "Profos gold 50EC",
+"use": "sâu khoang/khoai lang",
+"org": "Công ty TNHH Hóa sinh Mùa Vàng",
+"page": 10
+},
+{
+"entry": 120,
+"section": "Thuốc trừ sâu",
+"trade": "Tiwepusa 247EC, 247SC",
+"use": "sâu keo mùa thu/ngô",
+"org": "Công ty CP SAM",
+"page": 10
+},
+{
+"entry": 121,
+"section": "Thuốc trừ sâu",
+"trade": "Camikte 730EC",
+"use": "nhện đỏ/hoa hồng",
+"org": "Công ty CP Genta Thụy Sĩ",
+"page": 10
+},
+{
+"entry": 121,
+"section": "Thuốc trừ sâu",
+"trade": "Rapova 73EC",
+"use": "nhện đỏ/hoa cúc",
+"org": "Công ty TNHH TM SX Thôn Trang",
+"page": 10
+},
+{
+"entry": 122,
+"section": "Thuốc trừ sâu",
+"trade": "Xilanh 100EC",
+"use": "sâu khoang/lạc; sâu xanh da láng/đậu tương",
+"org": "Công ty TNHH TM SX Thôn Trang",
+"page": 10
+},
+{
+"entry": 123,
+"section": "Thuốc trừ sâu",
+"trade": "Cori 100EW",
+"use": "bọ phấn trắng/ớt",
+"org": "Công ty TNHH Hóa chất Sumitomo Việt Nam",
+"page": 10
+},
+{
+"entry": 124,
+"section": "Thuốc trừ sâu",
+"trade": "Gold Sun 25SC",
+"use": "rệp sáp/sầu riêng",
+"org": "Công ty CP Hóa sinh Takashi Nhật Bản",
+"page": 10
+},
+{
+"entry": 125,
+"section": "Thuốc trừ sâu",
+"trade": "Ximsur 40EC",
+"use": "rệp sáp bột/cà phê",
+"org": "Công ty TNHH Thuốc BVTV Nam Nông",
+"page": 10
+},
+{
+"entry": 126,
+"section": "Thuốc trừ sâu",
+"trade": "Hariphos 25EC",
+"use": "sâu khoang/lạc",
+"org": "Công ty TNHH BVTV Hoàng Anh",
+"page": 10
+},
+{
+"entry": 127,
+"section": "Thuốc trừ sâu",
+"trade": "Neweto 60SC",
+"use": "sâu xanh da láng/hành",
+"org": "Công ty CP S New Rice",
+"page": 11
+},
+{
+"entry": 127,
+"section": "Thuốc trừ sâu",
+"trade": "Radiant® 60SC",
+"use": "sâu đục cuống/vải",
+"org": "Công ty TNHH Corteva Agriscience Việt Nam",
+"page": 11
+},
+{
+"entry": 128,
+"section": "Thuốc trừ sâu",
+"trade": "Qiluspin Full 480SC",
+"use": "sâu tơ/cải bắp",
+"org": "Công ty TNHH SSA Cropcare",
+"page": 11
+},
+{
+"entry": 128,
+"section": "Thuốc trừ sâu",
+"trade": "Rollercide 20WG",
+"use": "bọ trĩ/dưa chuột",
+"org": "Beijing Bioseen Crop Sciences Co., Ltd",
+"page": 11
+},
+{
+"entry": 129,
+"section": "Thuốc trừ sâu",
+"trade": "Spiromax 300SC",
+"use": "nhện đỏ/hoa hồng",
+"org": "Công ty TNHH Tập đoàn An Nông",
+"page": 11
+},
+{
+"entry": 130,
+"section": "Thuốc trừ sâu",
+"trade": "Seprain 240SC",
+"use": "nhện đỏ/cam",
+"org": "Shandong Weifang Rainbow Chemical Co., Ltd.",
+"page": 11
+},
+{
+"entry": 130,
+"section": "Thuốc trừ sâu",
+"trade": "Vdimex 22.9SC",
+"use": "nhện đỏ/hoa hồng",
+"org": "Công ty CP Quốc tế Việt Đức",
+"page": 11
+},
+{
+"entry": 131,
+"section": "Thuốc trừ sâu",
+"trade": "Dotramat 150OD",
+"use": "rầy xanh/sầu riêng",
+"org": "Công ty CP Đồng Xanh",
+"page": 11
+},
+{
+"entry": 131,
+"section": "Thuốc trừ sâu",
+"trade": "Oomoo 150 OD",
+"use": "rệp sáp/thanh long",
+"org": "Công ty TNHH Tấn Hưng Việt Nam",
+"page": 11
+},
+{
+"entry": 132,
+"section": "Thuốc trừ sâu",
+"trade": "Tamatra S 18SC",
+"use": "rệp sáp/cà phê",
+"org": "Công ty CP BMC Việt Nam",
+"page": 11
+},
+{
+"entry": 133,
+"section": "Thuốc trừ sâu",
+"trade": "Avento Gold 22SC",
+"use": "rệp sáp/cà phê",
+"org": "Công ty TNHH Thuốc BVTV Thiên Bình",
+"page": 11
+},
+{
+"entry": 134,
+"section": "Thuốc trừ sâu",
+"trade": "Poly-virus 500 million PIB/ml SC",
+"use": "sâu xanh da láng/dưa hấu",
+"org": "Công ty TNHH Spring Development",
+"page": 11
+},
+{
+"entry": 135,
+"section": "Thuốc trừ sâu",
+"trade": "Sunfusa 80WG",
+"use": "nhện đỏ/hoa hồng",
+"org": "Công ty CP SAM",
+"page": 11
+},
+{
+"entry": 136,
+"section": "Thuốc trừ sâu",
+"trade": "Tezide 200SC",
+"use": "sâu tơ/cải bắp",
+"org": "Công ty CP Hitaka",
+"page": 11
+},
+{
+"entry": 137,
+"section": "Thuốc trừ sâu",
+"trade": "Actime 350SC",
+"use": "rệp bông xơ/mía",
+"org": "Công ty TNHH Asia Agro",
+"page": 11
+},
+{
+"entry": 137,
+"section": "Thuốc trừ sâu",
+"trade": "Bastara 25WG",
+"use": "rầy xanh/đậu tương",
+"org": "Công ty CP Vision Chemical",
+"page": 11
+},
+{
+"entry": 137,
+"section": "Thuốc trừ sâu",
+"trade": "Lanomethoxam 25WG",
+"use": "sâu khoang/lạc",
+"org": "Công ty CP Hóa nông Lâm Ngọc",
+"page": 11
+},
+{
+"entry": 137,
+"section": "Thuốc trừ sâu",
+"trade": "Thiagold 111WP, 500SC, 680WG",
+"use": "111WP: rệp muội/ngô 500SC: bọ phấn trắng/sắn 680WG: bọ trĩ/lạc",
+"org": "Công ty CP Bigfive Việt Nam",
+"page": 11
+},
+{
+"entry": 138,
+"section": "Thuốc trừ bệnh",
+"trade": "Anorka Axo 600WG",
+"use": "giả sương mai/dưa hấu",
+"org": "Công ty TNHH UPL Việt Nam",
+"page": 12
+},
+{
+"entry": 139,
+"section": "Thuốc trừ bệnh",
+"trade": "ADU-Azomax 48SC",
+"use": "đốm nâu/lạc",
+"org": "Công ty TNHH ADU Việt Nam",
+"page": 12
+},
+{
+"entry": 140,
+"section": "Thuốc trừ bệnh",
+"trade": "Armytatopusa 500SC",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty TNHH Agritech Sài Gòn",
+"page": 12
+},
+{
+"entry": 140,
+"section": "Thuốc trừ bệnh",
+"trade": "Newone 500SC",
+"use": "chết nhanh/hồ tiêu",
+"org": "Công ty CP S New Rice",
+"page": 12
+},
+{
+"entry": 141,
+"section": "Thuốc trừ bệnh",
+"trade": "Azobin gold 32.5SC",
+"use": "thán thư/cà phê; khô vằn/ngô",
+"org": "Công ty TNHH Thuốc BVTV Thiên Bình",
+"page": 12
+},
+{
+"entry": 142,
+"section": "Thuốc trừ bệnh",
+"trade": "Damanso 325SC",
+"use": "rỉ sắt/cà phê",
+"org": "Sinon Corporation",
+"page": 12
+},
+{
+"entry": 142,
+"section": "Thuốc trừ bệnh",
+"trade": "Linkstar 325SC",
+"use": "thán thư/cà phê",
+"org": "Limin Group Co., Ltd.",
+"page": 12
+},
+{
+"entry": 143,
+"section": "Thuốc trừ bệnh",
+"trade": "Avatop 60WG",
+"use": "mốc sương/cà chua",
+"org": "Beijing Bioseen Crop Sciences Co., Ltd",
+"page": 12
+},
+{
+"entry": 144,
+"section": "Thuốc trừ bệnh",
+"trade": "Sun Cotrobil 150SC",
+"use": "đốm nâu/lạc",
+"org": "Công ty TNHH Đầu tư và Phát triển Hagrochem",
+"page": 12
+},
+{
+"entry": 145,
+"section": "Thuốc trừ bệnh",
+"trade": "Reflect® Xtra 325 SC",
+"use": "lem lép hạt/lúa",
+"org": "Công ty TNHH Syngenta Việt Nam",
+"page": 12
+},
+{
+"entry": 146,
+"section": "Thuốc trừ bệnh",
+"trade": "Hottawa 250SC",
+"use": "lở cổ rễ/lạc",
+"org": "Công ty CP Kiên Nam",
+"page": 12
+},
+{
+"entry": 147,
+"section": "Thuốc trừ bệnh",
+"trade": "Azota 29.3SC",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty CP Gia Linh Agritech",
+"page": 12
+},
+{
+"entry": 148,
+"section": "Thuốc trừ bệnh",
+"trade": "Tamiz 280SE",
+"use": "thán thư/cà phê; rỉ sắt/hoa cúc; đốm nâu/lạc",
+"org": "Công ty TNHH Nufarm Việt Nam",
+"page": 12
+},
+{
+"entry": 149,
+"section": "Thuốc trừ bệnh",
+"trade": "Begold 50SC",
+"use": "giả sương mai/dưa chuột",
+"org": "Zhejiang Xinnong Chemical Co., Ltd.",
+"page": 12
+},
+{
+"entry": 150,
+"section": "Thuốc trừ bệnh",
+"trade": "Hataka WP",
+"use": "đốm vòng/cà chua; phấn trắng/dưa chuột",
+"org": "Công ty TNHH B.Helmer",
+"page": 12
+},
+{
+"entry": 151,
+"section": "Thuốc trừ bệnh",
+"trade": "Serenade SC",
+"use": "thối rễ/bưởi",
+"org": "Bayer Vietnam Ltd (BVL)",
+"page": 12
+},
+{
+"entry": 152,
+"section": "Thuốc trừ bệnh",
+"trade": "Wasaki 500WG",
+"use": "thán thư/hồ tiêu",
+"org": "Công ty TNHH TM và SX ASVN",
+"page": 12
+},
+{
+"entry": 153,
+"section": "Thuốc trừ bệnh",
+"trade": "Becket 45SC",
+"use": "mốc sương/cà chua",
+"org": "Công ty TNHH Vestaron",
+"page": 12
+},
+{
+"entry": 154,
+"section": "Thuốc trừ bệnh",
+"trade": "Fujiboss 30SC",
+"use": "phấn trắng/hoa hồng",
+"org": "Công ty CP BMC Vĩnh Phúc",
+"page": 12
+},
+{
+"entry": 155,
+"section": "Thuốc trừ bệnh",
+"trade": "Boyka 50WG",
+"use": "chết nhanh/hồ tiêu",
+"org": "Công ty TNHH ADU Việt Nam",
+"page": 12
+},
+{
+"entry": 156,
+"section": "Thuốc trừ bệnh",
+"trade": "ET-Pymelid 40SC",
+"use": "thán thư/ớt",
+"org": "Shanghai E-tong Chemical Co., Ltd.",
+"page": 13
+},
+{
+"entry": 157,
+"section": "Thuốc trừ bệnh",
+"trade": "New Salic 700WP",
+"use": "héo xanh/lạc",
+"org": "Công ty CP S New Rice",
+"page": 13
+},
+{
+"entry": 158,
+"section": "Thuốc trừ bệnh",
+"trade": "Moroxy 20WP",
+"use": "đốm lá/ngô",
+"org": "Công ty CP BMC Việt Nam",
+"page": 13
+},
+{
+"entry": 159,
+"section": "Thuốc trừ bệnh",
+"trade": "Vadavir 20WP",
+"use": "héo xanh/lạc",
+"org": "Công ty TNHH TM-DV VAD",
+"page": 13
+},
+{
+"entry": 160,
+"section": "Thuốc trừ bệnh",
+"trade": "Babo 77WP",
+"use": "đốm nâu/lạc",
+"org": "Công ty CP Hóc Môn",
+"page": 13
+},
+{
+"entry": 160,
+"section": "Thuốc trừ bệnh",
+"trade": "Copperindiavb 77WP",
+"use": "thán thư/cà phê",
+"org": "Công ty TNHH Vbook Hoa Kỳ",
+"page": 13
+},
+{
+"entry": 160,
+"section": "Thuốc trừ bệnh",
+"trade": "Champigold 77WP",
+"use": "thán thư/cà phê",
+"org": "Công ty CP ADN Châu Á",
+"page": 13
+},
+{
+"entry": 161,
+"section": "Thuốc trừ bệnh",
+"trade": "Cipi 521WG",
+"use": "chết nhanh/hồ tiêu; thán thư/cà phê",
+"org": "Agria S.A.",
+"page": 13
+},
+{
+"entry": 162,
+"section": "Thuốc trừ bệnh",
+"trade": "Cocide super 880WP",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty TNHH Hóa chất Phân bón, Thuốc BVTV Dubai",
+"page": 13
+},
+{
+"entry": 162,
+"section": "Thuốc trừ bệnh",
+"trade": "Mocopindiatv 50WP",
+"use": "thán thư/cà phê",
+"org": "Công ty TNHH Hóa chất và TM Trần Vũ",
+"page": 13
+},
+{
+"entry": 163,
+"section": "Thuốc trừ bệnh",
+"trade": "Kacop 50WP",
+"use": "mốc sương/khoai tây",
+"org": "Công ty TNHH Nông nghiệp New Season",
+"page": 13
+},
+{
+"entry": 164,
+"section": "Thuốc trừ bệnh",
+"trade": "Cophatevbindia 20WP",
+"use": "thán thư/cà phê",
+"org": "Công ty TNHH Vbook Hoa Kỳ",
+"page": 13
+},
+{
+"entry": 165,
+"section": "Thuốc trừ bệnh",
+"trade": "Super Mastercop 21SC",
+"use": "héo xanh vi khuẩn/khoai tây",
+"org": "Công ty TNHH DVTM Witip",
+"page": 13
+},
+{
+"entry": 166,
+"section": "Thuốc trừ bệnh",
+"trade": "Cyfarost 100SC",
+"use": "mốc sương/cà chua",
+"org": "Công ty CP Kiên Nam",
+"page": 13
+},
+{
+"entry": 166,
+"section": "Thuốc trừ bệnh",
+"trade": "Zucanew 100SC",
+"use": "giả sương mai/dưa hấu",
+"org": "Công ty TNHH TM SX Thôn Trang",
+"page": 13
+},
+{
+"entry": 167,
+"section": "Thuốc trừ bệnh",
+"trade": "Akita-Konho 40SC",
+"use": "chết nhanh/hồ tiêu",
+"org": "Công ty TNHH BVTV Akita Việt Nam",
+"page": 13
+},
+{
+"entry": 168,
+"section": "Thuốc trừ bệnh",
+"trade": "ET-Isac 25SC",
+"use": "phấn trắng/nho; mốc sương/cà chua; sẹo/cam",
+"org": "Shanghai E-tong Chemical Co., Ltd.",
+"page": 13
+},
+{
+"entry": 169,
+"section": "Thuốc trừ bệnh",
+"trade": "Vaniva® 450SC",
+"use": "héo vàng/chuối",
+"org": "Công ty TNHH Syngenta Việt Nam",
+"page": 13
+},
+{
+"entry": 170,
+"section": "Thuốc trừ bệnh",
+"trade": "Dimexil 48SC",
+"use": "chết nhanh/hồ tiêu; mốc sương/khoai tây",
+"org": "Shandong Runke Chemical Co., Ltd.",
+"page": 13
+},
+{
+"entry": 171,
+"section": "Thuốc trừ bệnh",
+"trade": "Sala 70WG",
+"use": "chết nhanh/hồ tiêu",
+"org": "Công ty CP Hóc Môn",
+"page": 14
+},
+{
+"entry": 172,
+"section": "Thuốc trừ bệnh",
+"trade": "Cypico 50WG",
+"use": "đốm lá/đậu tương; thán thư/xoài",
+"org": "Công ty TNHH Hóa sinh Á Châu",
+"page": 14
+},
+{
+"entry": 173,
+"section": "Thuốc trừ bệnh",
+"trade": "Dinil-Pro 25SC",
+"use": "đốm lá/đậu tương",
+"org": "Công ty TNHH MTV BVTV Omega",
+"page": 14
+},
+{
+"entry": 174,
+"section": "Thuốc trừ bệnh",
+"trade": "Lorito 200SC",
+"use": "đốm vòng/khoai tây",
+"org": "Công ty TNHH Syngenta Việt Nam",
+"page": 14
+},
+{
+"entry": 175,
+"section": "Thuốc trừ bệnh",
+"trade": "Opertop 30EC",
+"use": "rỉ sắt/đậu tương",
+"org": "Công ty CP Genta Thụy Sĩ",
+"page": 14
+},
+{
+"entry": 176,
+"section": "Thuốc trừ bệnh",
+"trade": "Defender 400SC",
+"use": "thán thư/hoa hồng",
+"org": "Công ty TNHH thuốc BVTV NCC",
+"page": 14
+},
+{
+"entry": 177,
+"section": "Thuốc trừ bệnh",
+"trade": "TGreen 40SC",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty CP Nông dược Nhật Thành",
+"page": 14
+},
+{
+"entry": 178,
+"section": "Thuốc trừ bệnh",
+"trade": "DB-Goat 40SC",
+"use": "xì mủ/cam, sầu riêng; giả sương mai/dưa chuột",
+"org": "Công ty TNHH Hóa chất Phân bón, Thuốc BVTV Dubai",
+"page": 14
+},
+{
+"entry": 178,
+"section": "Thuốc trừ bệnh",
+"trade": "Dime Super 50WP",
+"use": "chết nhanh/hồ tiêu",
+"org": "Công ty TNHH Khoa học Kỹ thuật Pharma USA",
+"page": 14
+},
+{
+"entry": 178,
+"section": "Thuốc trừ bệnh",
+"trade": "Hafking 40SC",
+"use": "mốc sương/khoai tây",
+"org": "Công ty TNHH TM Haflife Việt Nam",
+"page": 14
+},
+{
+"entry": 178,
+"section": "Thuốc trừ bệnh",
+"trade": "Halminton 40SC",
+"use": "chết nhanh/hồ tiêu",
+"org": "Công ty CP Hóa chất SAM",
+"page": 14
+},
+{
+"entry": 178,
+"section": "Thuốc trừ bệnh",
+"trade": "Promode 40SC",
+"use": "mốc sương/khoai tây",
+"org": "Công ty TNHH Kona Crop Science",
+"page": 14
+},
+{
+"entry": 179,
+"section": "Thuốc trừ bệnh",
+"trade": "Aphytop 480SC",
+"use": "mốc sương/khoai tây",
+"org": "Công ty CP US Farm Việt Nam",
+"page": 14
+},
+{
+"entry": 180,
+"section": "Thuốc trừ bệnh",
+"trade": "Banjo Forte 400SC",
+"use": "sương mai/khoai tây",
+"org": "Công ty TNHH DVTM Witip",
+"page": 14
+},
+{
+"entry": 181,
+"section": "Thuốc trừ bệnh",
+"trade": "Atdimatca 36SC",
+"use": "chết cây con/dưa chuột",
+"org": "Công ty TNHH MTV XNK Quốc tế An Thành",
+"page": 14
+},
+{
+"entry": 182,
+"section": "Thuốc trừ bệnh",
+"trade": "HF-Phyto 40SC",
+"use": "mốc sương/khoai tây",
+"org": "Công ty TNHH TM Haflife Việt Nam",
+"page": 14
+},
+{
+"entry": 183,
+"section": "Thuốc trừ bệnh",
+"trade": "Arobate MD 69WP",
+"use": "giả sương mai/dưa chuột",
+"org": "Công ty TNHH Thuốc BVTV Nam Nông",
+"page": 14
+},
+{
+"entry": 184,
+"section": "Thuốc trừ bệnh",
+"trade": "Dimetop 480WP",
+"use": "chết nhanh/hồ tiêu",
+"org": "Công ty CP Kiên Nam",
+"page": 14
+},
+{
+"entry": 185,
+"section": "Thuốc trừ bệnh",
+"trade": "Hillstart 480SC",
+"use": "rỉ sắt/đậu tương; thán thư/cà phê",
+"org": "Công ty TNHH TM SX Thôn Trang",
+"page": 14
+},
+{
+"entry": 186,
+"section": "Thuốc trừ bệnh",
+"trade": "Pyramix 660WG",
+"use": "nứt thân xì mủ/sầu riêng",
+"org": "Công ty TNHH TM Vĩnh Thạnh",
+"page": 15
+},
+{
+"entry": 187,
+"section": "Thuốc trừ bệnh",
+"trade": "Dinazo 25EC",
+"use": "đốm đen/lạc",
+"org": "Công ty TNHH Á Châu Hoá Sinh",
+"page": 15
+},
+{
+"entry": 188,
+"section": "Thuốc trừ bệnh",
+"trade": "Prev-AMTM 5.4ME",
+"use": "phấn trắng/dưa chuột; đạo ôn/lúa",
+"org": "Oro Agri International B.V.",
+"page": 15
+},
+{
+"entry": 189,
+"section": "Thuốc trừ bệnh",
+"trade": "Zorvec® Encantia® 330SE",
+"use": "sương mai/vải",
+"org": "Công ty TNHH Corteva Agriscience Việt Nam",
+"page": 15
+},
+{
+"entry": 190,
+"section": "Thuốc trừ bệnh",
+"trade": "Titliss 40SC",
+"use": "đạo ôn/lúa",
+"org": "Công ty TNHH Nam Bắc",
+"page": 15
+},
+{
+"entry": 190,
+"section": "Thuốc trừ bệnh",
+"trade": "Xanil Top 40SC",
+"use": "đạo ôn/lúa",
+"org": "Công ty TNHH MTV Lucky",
+"page": 15
+},
+{
+"entry": 191,
+"section": "Thuốc trừ bệnh",
+"trade": "Newpro 360EC",
+"use": "đạo ôn/lúa",
+"org": "Công ty CP S New Rice",
+"page": 15
+},
+{
+"entry": 192,
+"section": "Thuốc trừ bệnh",
+"trade": "Fenotil 30SC",
+"use": "nấm hồng/cà phê",
+"org": "Công ty TNHH Hoá sinh Thái Nam",
+"page": 15
+},
+{
+"entry": 193,
+"section": "Thuốc trừ bệnh",
+"trade": "Roleguard 416.7SC",
+"use": "khô vằn/ngô",
+"org": "Shandong Runke Chemical Co., Ltd.",
+"page": 15
+},
+{
+"entry": 194,
+"section": "Thuốc trừ bệnh",
+"trade": "Fluzi 500SC",
+"use": "sương mai/cà chua",
+"org": "Công ty CP Hợp Trí Summit",
+"page": 15
+},
+{
+"entry": 194,
+"section": "Thuốc trừ bệnh",
+"trade": "Navi-fluzi 500SC",
+"use": "đốm vòng/khoai tây",
+"org": "Công ty CP Khử trùng Nam Việt",
+"page": 15
+},
+{
+"entry": 194,
+"section": "Thuốc trừ bệnh",
+"trade": "Topnam 500SC",
+"use": "thán thư/đào cảnh; ghẻ/cam",
+"org": "Công ty CP BMC Việt Nam",
+"page": 15
+},
+{
+"entry": 195,
+"section": "Thuốc trừ bệnh",
+"trade": "Naflucarb 687.5SC",
+"use": "giả sương mai/dưa hấu; sương mai/vải",
+"org": "Nanjing Agrochemical Co., Ltd.",
+"page": 15
+},
+{
+"entry": 196,
+"section": "Thuốc trừ bệnh",
+"trade": "Spring Inner 32SC",
+"use": "thán thư/cà phê",
+"org": "Công ty TNHH Spring Development",
+"page": 15
+},
+{
+"entry": 197,
+"section": "Thuốc trừ bệnh",
+"trade": "Mizuki 400EC",
+"use": "thán thư/hoa hồng",
+"org": "Công ty TNHH XNK Nông dược Uy Nông",
+"page": 15
+},
+{
+"entry": 198,
+"section": "Thuốc trừ bệnh",
+"trade": "Mibelya 400SC",
+"use": "sẹo/cam",
+"org": "BASF Vietnam Co., Ltd.",
+"page": 15
+},
+{
+"entry": 199,
+"section": "Thuốc trừ bệnh",
+"trade": "Crystal 500SC",
+"use": "giả sương mai/dưa chuột",
+"org": "Công ty CP Bigfive Việt Nam",
+"page": 15
+},
+{
+"entry": 200,
+"section": "Thuốc trừ bệnh",
+"trade": "Nanox 40WP",
+"use": "chết cây con/lạc",
+"org": "Công ty TNHH A2T Việt Nam",
+"page": 15
+},
+{
+"entry": 201,
+"section": "Thuốc trừ bệnh",
+"trade": "Biosuper 1SL",
+"use": "héo xanh/cà chua",
+"org": "Công ty CP Công nghệ sinh học và môi trường",
+"page": 15
+},
+{
+"entry": 201,
+"section": "Thuốc trừ bệnh",
+"trade": "Family 1SL",
+"use": "bạc lá/lúa; héo xanh/hoa cúc",
+"org": "Công ty TNHH Fujimoto Việt Nam",
+"page": 15
+},
+{
+"entry": 202,
+"section": "Thuốc trừ bệnh",
+"trade": "Anvil® 5 SC",
+"use": "khô vằn/lúa",
+"org": "Công ty TNHH Syngenta Việt Nam",
+"page": 15
+},
+{
+"entry": 202,
+"section": "Thuốc trừ bệnh",
+"trade": "Sinavil 10SC",
+"use": "rỉ sắt/cà phê; phấn trắng/hoa hồng",
+"org": "Công ty TNHH Sinaco Chemical",
+"page": 15
+},
+{
+"entry": 203,
+"section": "Thuốc trừ bệnh",
+"trade": "New Floxy 99.9SC",
+"use": "thán thư/cà phê",
+"org": "Công ty CP S New Rice",
+"page": 16
+},
+{
+"entry": 204,
+"section": "Thuốc trừ bệnh",
+"trade": "Gavil 130SC",
+"use": "khô vằn/ngô",
+"org": "Công ty CP Genta Thụy Sĩ",
+"page": 16
+},
+{
+"entry": 205,
+"section": "Thuốc trừ bệnh",
+"trade": "Hezamide 27.8SC",
+"use": "khô vằn/ngô",
+"org": "Shandong Weifang Rainbow Chemical Co., Ltd.",
+"page": 16
+},
+{
+"entry": 206,
+"section": "Thuốc trừ bệnh",
+"trade": "Longwolf 30SC",
+"use": "khô vằn/ngô",
+"org": "Công ty TNHH MTV Hóa sinh Cửu Long",
+"page": 16
+},
+{
+"entry": 207,
+"section": "Thuốc trừ bệnh",
+"trade": "AF-Hymexyl 30SL",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty TNHH Agrifuture",
+"page": 16
+},
+{
+"entry": 208,
+"section": "Thuốc trừ bệnh",
+"trade": "Prothanil 40SC",
+"use": "phấn trắng/hoa hồng",
+"org": "Công ty TNHH TM Hải Thụy",
+"page": 16
+},
+{
+"entry": 209,
+"section": "Thuốc trừ bệnh",
+"trade": "Unitop 520EC",
+"use": "thán thư/cà phê",
+"org": "Công ty CP Nông nghiệp Unilas Việt Nam",
+"page": 16
+},
+{
+"entry": 210,
+"section": "Thuốc trừ bệnh",
+"trade": "Kasuplus 4SL",
+"use": "thối nhũn/hành, cải bắp; loét/cam",
+"org": "Công ty TNHH Hoá sinh Thái Nam",
+"page": 16
+},
+{
+"entry": 210,
+"section": "Thuốc trừ bệnh",
+"trade": "Tutin 40SL",
+"use": "thán thư/sầu riêng; đốm nâu/thanh long",
+"org": "Công ty CP Công nghệ cao Kyoto Japan",
+"page": 16
+},
+{
+"entry": 210,
+"section": "Thuốc trừ bệnh",
+"trade": "VT-Kagami 3SL",
+"use": "thối nhũn/cải bắp",
+"org": "Công ty TNHH CNSH Quốc tế Việt Thái",
+"page": 16
+},
+{
+"entry": 211,
+"section": "Thuốc trừ bệnh",
+"trade": "Biolisa 10SL",
+"use": "thán thư/sầu riêng",
+"org": "Công ty TNHH BVTV Akita Việt Nam",
+"page": 16
+},
+{
+"entry": 212,
+"section": "Thuốc trừ bệnh",
+"trade": "Oxicoperusavb 33SC",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty TNHH Vbook Hoa Kỳ",
+"page": 16
+},
+{
+"entry": 213,
+"section": "Thuốc trừ bệnh",
+"trade": "AU-Perfect 36SC",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty TNHH Authentique Việt Nam",
+"page": 16
+},
+{
+"entry": 214,
+"section": "Thuốc trừ bệnh",
+"trade": "Krexim 44.3SC",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty CP SAM",
+"page": 16
+},
+{
+"entry": 215,
+"section": "Thuốc trừ bệnh",
+"trade": "Zebbul 800WP",
+"use": "rỉ sắt/lạc",
+"org": "Công ty CP Green Mê Kông",
+"page": 16
+},
+{
+"entry": 216,
+"section": "Thuốc trừ bệnh",
+"trade": "Metala 2M 58WP",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty TNHH Pesticide Nhật Bản",
+"page": 16
+},
+{
+"entry": 217,
+"section": "Thuốc trừ bệnh",
+"trade": "T-Double 70WP",
+"use": "thán thư/cà phê",
+"org": "Công ty CP Nông dược Nhật Thành",
+"page": 16
+},
+{
+"entry": 218,
+"section": "Thuốc trừ bệnh",
+"trade": "Orande® 280SC",
+"use": "thối quả/sầu riêng",
+"org": "Công ty TNHH Syngenta Việt Nam",
+"page": 16
+},
+{
+"entry": 219,
+"section": "Thuốc trừ bệnh",
+"trade": "Cevya 400SC",
+"use": "nứt thân chảy nhựa/dưa hấu",
+"org": "BASF Vietnam Co., Ltd.",
+"page": 16
+},
+{
+"entry": 220,
+"section": "Thuốc trừ bệnh",
+"trade": "Eroxyl Gold 250WP",
+"use": "sương mai/hoa hồng",
+"org": "Công ty CP SX và TM Công nghệ Châu Âu",
+"page": 16
+},
+{
+"entry": 220,
+"section": "Thuốc trừ bệnh",
+"trade": "Shaika 250SC",
+"use": "mốc sương/khoai tây",
+"org": "Công ty TNHH TM SX Vỹ Tâm",
+"page": 17
+},
+{
+"entry": 221,
+"section": "Thuốc trừ bệnh",
+"trade": "Topride 80 WG",
+"use": "thán thư/cà phê",
+"org": "Công ty CP VT Chem",
+"page": 17
+},
+{
+"entry": 222,
+"section": "Thuốc trừ bệnh",
+"trade": "Fabulous-AA 60WG",
+"use": "phấn trắng/hoa hồng",
+"org": "Công ty CP Hưng Toàn Vĩnh Phát",
+"page": 17
+},
+{
+"entry": 223,
+"section": "Thuốc trừ bệnh",
+"trade": "Dotpha 5SL",
+"use": "mốc sương/cà chua; rỉ sắt/đậu tương, hoa cúc",
+"org": "Công ty TNHH TM SX Vỹ Tâm",
+"page": 17
+},
+{
+"entry": 223,
+"section": "Thuốc trừ bệnh",
+"trade": "KT-Oligosa 0.5SL",
+"use": "chấm xám/chè",
+"org": "Công ty TNHH TM DV NN Kiên Thịnh",
+"page": 17
+},
+{
+"entry": 223,
+"section": "Thuốc trừ bệnh",
+"trade": "Omi Extra 5SL",
+"use": "đốm nâu/lạc",
+"org": "Công ty TNHH One Bee Việt Nam",
+"page": 17
+},
+{
+"entry": 224,
+"section": "Thuốc trừ bệnh",
+"trade": "HF-Copper 40SC",
+"use": "đốm lá/lạc",
+"org": "Công ty TNHH TM Haflife Việt Nam",
+"page": 17
+},
+{
+"entry": 225,
+"section": "Thuốc trừ bệnh",
+"trade": "Map Oni 2SL",
+"use": "bệnh loét/cam",
+"org": "Map Pacific Pte Ltd",
+"page": 17
+},
+{
+"entry": 226,
+"section": "Thuốc trừ bệnh",
+"trade": "Aproach® 250SC",
+"use": "lem lép hạt/lúa",
+"org": "Công ty TNHH Corteva Agriscience Việt Nam",
+"page": 17
+},
+{
+"entry": 227,
+"section": "Thuốc trừ bệnh",
+"trade": "BV Picozole 18.76SC",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty TNHH NN Công nghệ cao Bản Việt",
+"page": 17
+},
+{
+"entry": 227,
+"section": "Thuốc trừ bệnh",
+"trade": "Propitat 18.76SC",
+"use": "đốm nâu/lạc",
+"org": "Công ty TNHH TAT Hà Nội",
+"page": 17
+},
+{
+"entry": 228,
+"section": "Thuốc trừ bệnh",
+"trade": "Picoros 300SC",
+"use": "đốm vòng/cà chua; phấn trắng/hoa hồng; nứt thân xì mủ/sầu riêng",
+"org": "Công ty TNHH Phú Nông",
+"page": 17
+},
+{
+"entry": 229,
+"section": "Thuốc trừ bệnh",
+"trade": "Bio Top 30WP",
+"use": "bạc lá/lúa",
+"org": "Công ty CP Công nghệ cao Kyoto Japan",
+"page": 17
+},
+{
+"entry": 230,
+"section": "Thuốc trừ bệnh",
+"trade": "Khabib 250EC",
+"use": "thán thư/hoa hồng",
+"org": "Công ty TNHH TM SX Thôn Trang",
+"page": 17
+},
+{
+"entry": 231,
+"section": "Thuốc trừ bệnh",
+"trade": "Tecoraz 450WP",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty CP Vision Chemical",
+"page": 17
+},
+{
+"entry": 232,
+"section": "Thuốc trừ bệnh",
+"trade": "VT-Naraz 400EW",
+"use": "đốm lá/ngô",
+"org": "Công ty TNHH CNSH Quốc tế Việt Thái",
+"page": 17
+},
+{
+"entry": 233,
+"section": "Thuốc trừ bệnh",
+"trade": "Filia® 525 SE",
+"use": "đạo ôn cổ bông/lúa",
+"org": "Công ty TNHH Syngenta Việt Nam",
+"page": 17
+},
+{
+"entry": 234,
+"section": "Thuốc trừ bệnh",
+"trade": "Miravis® 200SC",
+"use": "phấn trắng/dưa chuột",
+"org": "Công ty TNHH Syngenta Việt Nam",
+"page": 17
+},
+{
+"entry": 235,
+"section": "Thuốc trừ bệnh",
+"trade": "Aclobin 350SC",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty TNHH Asia Agro",
+"page": 17
+},
+{
+"entry": 235,
+"section": "Thuốc trừ bệnh",
+"trade": "Itabym 25SC",
+"use": "mốc sương/khoai tây",
+"org": "Công ty TNHH TM Haflife Việt Nam",
+"page": 17
+},
+{
+"entry": 235,
+"section": "Thuốc trừ bệnh",
+"trade": "Paskin 25SC",
+"use": "thán thư/xoài; ghẻ/cam",
+"org": "Công ty CP BMC Việt Nam",
+"page": 17
+},
+{
+"entry": 235,
+"section": "Thuốc trừ bệnh",
+"trade": "Pyjama 250SC",
+"use": "phấn trắng/hoa hồng",
+"org": "Công ty CP Liên doanh quốc tế Fujimoto",
+"page": 17
+},
+{
+"entry": 235,
+"section": "Thuốc trừ bệnh",
+"trade": "Throne 250SC",
+"use": "đạo ôn/lúa",
+"org": "Công ty TNHH Alfa (Sài Gòn)",
+"page": 18
+},
+{
+"entry": 236,
+"section": "Thuốc trừ bệnh",
+"trade": "Sickking 32SC",
+"use": "đốm vòng/khoai tây",
+"org": "Công ty CP Công nghệ Israel Việt Nam",
+"page": 18
+},
+{
+"entry": 237,
+"section": "Thuốc trừ bệnh",
+"trade": "Forvilsuper 35SC",
+"use": "nứt thân chảy nhựa/dưa hấu; thán thư/cam",
+"org": "Công ty CP BVTV Phú Nông",
+"page": 18
+},
+{
+"entry": 238,
+"section": "Thuốc trừ bệnh",
+"trade": "Crown Extra 40WG",
+"use": "đốm nâu/lạc",
+"org": "Công ty TNHH One Bee Việt Nam",
+"page": 18
+},
+{
+"entry": 238,
+"section": "Thuốc trừ bệnh",
+"trade": "Madona 400SC",
+"use": "chết nhanh/hồ tiêu",
+"org": "Công ty CP Nông nghiệp CMP",
+"page": 18
+},
+{
+"entry": 238,
+"section": "Thuốc trừ bệnh",
+"trade": "Story 40SC",
+"use": "phấn trắng/hoa hồng",
+"org": "Công ty CP BMC Việt Nam",
+"page": 18
+},
+{
+"entry": 239,
+"section": "Thuốc trừ bệnh",
+"trade": "Reve 0.2SL",
+"use": "đốm nâu/lạc",
+"org": "Công ty CP Agrilas",
+"page": 18
+},
+{
+"entry": 240,
+"section": "Thuốc trừ bệnh",
+"trade": "Dutyfree 200SC",
+"use": "héo xanh/lạc",
+"org": "Công ty TNHH TM SX Thôn Trang",
+"page": 18
+},
+{
+"entry": 241,
+"section": "Thuốc trừ bệnh",
+"trade": "Sparkup 800EC",
+"use": "rỉ sắt/lạc",
+"org": "Shandong Weifang Rainbow Chemical Co., Ltd.",
+"page": 18
+},
+{
+"entry": 242,
+"section": "Thuốc trừ bệnh",
+"trade": "Thitivo 450SC",
+"use": "đốm lá/đậu tương",
+"org": "Công ty CP Vision Chemical",
+"page": 18
+},
+{
+"entry": 243,
+"section": "Thuốc trừ bệnh",
+"trade": "Aaron 30SC",
+"use": "rỉ sắt/cà phê",
+"org": "Xuzhou Jinhe Chemicals Co., Ltd",
+"page": 18
+},
+{
+"entry": 244,
+"section": "Thuốc trừ bệnh",
+"trade": "Itamax 75WG",
+"use": "rỉ sắt/hoa cúc",
+"org": "Công ty CP Itagro Việt Nam",
+"page": 18
+},
+{
+"entry": 244,
+"section": "Thuốc trừ bệnh",
+"trade": "Trivo Top 750WG",
+"use": "đốm nâu/lạc",
+"org": "Công ty CP US Farm Việt Nam",
+"page": 18
+},
+{
+"entry": 245,
+"section": "Thuốc trừ bệnh",
+"trade": "Domark 40ME",
+"use": "thán thư/cà phê; mốc xám, phấn trắng/hoa hồng",
+"org": "Công ty TNHH Kỹ thuật sinh học Mekong",
+"page": 18
+},
+{
+"entry": 246,
+"section": "Thuốc trừ bệnh",
+"trade": "Luza plus 240SC",
+"use": "thối quả/ca cao",
+"org": "Công ty TNHH Rồng Đại Dương",
+"page": 18
+},
+{
+"entry": 246,
+"section": "Thuốc trừ bệnh",
+"trade": "Luzamin 240SC",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty TNHH Fujimoto Việt Nam",
+"page": 18
+},
+{
+"entry": 246,
+"section": "Thuốc trừ bệnh",
+"trade": "Notizamide 24SC",
+"use": "mốc sương/khoai tây",
+"org": "Công ty TNHH Hóa sinh Nông Thịnh",
+"page": 18
+},
+{
+"entry": 246,
+"section": "Thuốc trừ bệnh",
+"trade": "Thiflu-Tpas 24SC",
+"use": "khô vằn/ngô",
+"org": "Công ty TNHH DVNN Thuận Phát",
+"page": 18
+},
+{
+"entry": 246,
+"section": "Thuốc trừ bệnh",
+"trade": "Vdimot 24SC",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty CP Quốc tế Việt Đức",
+"page": 18
+},
+{
+"entry": 247,
+"section": "Thuốc trừ bệnh",
+"trade": "Anti-one 200SC",
+"use": "héo xanh vi khuẩn/ớt",
+"org": "Công ty TNHH Phú Nông",
+"page": 18
+},
+{
+"entry": 248,
+"section": "Thuốc trừ bệnh",
+"trade": "Itaboom 50WP",
+"use": "mốc sương/khoai tây",
+"org": "Công ty CP Itagro Việt Nam",
+"page": 18
+},
+{
+"entry": 248,
+"section": "Thuốc trừ bệnh",
+"trade": "Solmis 800WG",
+"use": "đốm lá/phong lan",
+"org": "Công ty TNHH TM SX Thôn Trang",
+"page": 18
+},
+{
+"entry": 249,
+"section": "Thuốc trừ bệnh",
+"trade": "Himefon 25WP",
+"use": "rỉ sắt/cà phê",
+"org": "Công ty CP Hitaka",
+"page": 18
+},
+{
+"entry": 249,
+"section": "Thuốc trừ bệnh",
+"trade": "Nicalusa 250WP",
+"use": "đốm lá/đậu tương",
+"org": "Công ty TNHH TM SX Thôn Trang",
+"page": 18
+},
+{
+"entry": 250,
+"section": "Thuốc trừ bệnh",
+"trade": "Beyond 40SC",
+"use": "đạo ôn/lúa",
+"org": "Công ty TNHH Phương Nam Việt Nam",
+"page": 18
+},
+{
+"entry": 251,
+"section": "Thuốc trừ bệnh",
+"trade": "Mdan Hero 3WP",
+"use": "bạc lá/lúa",
+"org": "Công ty CP Mạnh Đan",
+"page": 19
+},
+{
+"entry": 251,
+"section": "Thuốc trừ bệnh",
+"trade": "Shemycin 3WP",
+"use": "thối nhũn/cải thảo; héo xanh/cà chua",
+"org": "Công ty CP Agri Shop",
+"page": 19
+},
+{
+"entry": 252,
+"section": "Thuốc trừ cỏ",
+"trade": "Quinzolin 14EC",
+"use": "cỏ/lạc",
+"org": "Công ty TNHH TAT Hà Nội",
+"page": 19
+},
+{
+"entry": 253,
+"section": "Thuốc trừ cỏ",
+"trade": "Bambuu 480SL",
+"use": "cỏ/đậu tương",
+"org": "Công ty TNHH Tấn Hưng Việt Nam",
+"page": 19
+},
+{
+"entry": 254,
+"section": "Thuốc trừ cỏ",
+"trade": "AA-Shunshine 49SL",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH XNK TM Agriasian",
+"page": 19
+},
+{
+"entry": 255,
+"section": "Thuốc trừ cỏ",
+"trade": "Tvazone 38SL",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH Hóa chất và TM Trần Vũ",
+"page": 19
+},
+{
+"entry": 256,
+"section": "Thuốc trừ cỏ",
+"trade": "AF-Stenzone 50SL",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH Agrifuture",
+"page": 19
+},
+{
+"entry": 257,
+"section": "Thuốc trừ cỏ",
+"trade": "Butpas 50EC",
+"use": "cỏ/lạc",
+"org": "Công ty TNHH DVNN Thuận Phát",
+"page": 19
+},
+{
+"entry": 258,
+"section": "Thuốc trừ cỏ",
+"trade": "Gentanil 42EC",
+"use": "cỏ/lạc",
+"org": "Công ty CP Genta Thụy Sĩ",
+"page": 19
+},
+{
+"entry": 259,
+"section": "Thuốc trừ cỏ",
+"trade": "Matda 550EC",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH Tấn Hưng Việt Nam",
+"page": 19
+},
+{
+"entry": 260,
+"section": "Thuốc trừ cỏ",
+"trade": "Alofop 20EC",
+"use": "cỏ/lúa gieo thẳng",
+"org": "Công ty TNHH MTV Lucky",
+"page": 19
+},
+{
+"entry": 261,
+"section": "Thuốc trừ cỏ",
+"trade": "Fop Super 250EC",
+"use": "cỏ/lạc",
+"org": "Công ty TNHH Fujimoto Việt Nam",
+"page": 19
+},
+{
+"entry": 262,
+"section": "Thuốc trừ cỏ",
+"trade": "Tenco 25OD",
+"use": "cỏ/lạc",
+"org": "Công ty CP Nông dược Nhật Thành",
+"page": 19
+},
+{
+"entry": 263,
+"section": "Thuốc trừ cỏ",
+"trade": "Protanil 400EC",
+"use": "cỏ/lúa gieo thẳng",
+"org": "Công ty TNHH XNK TM Agriasian",
+"page": 19
+},
+{
+"entry": 264,
+"section": "Thuốc trừ cỏ",
+"trade": "ET-Diquick 200SL",
+"use": "cỏ/ngô",
+"org": "Shanghai E-tong Chemical Co., Ltd.",
+"page": 19
+},
+{
+"entry": 264,
+"section": "Thuốc trừ cỏ",
+"trade": "Dimosa 373 SL",
+"use": "cỏ/cà phê",
+"org": "Sinon Corporation",
+"page": 19
+},
+{
+"entry": 265,
+"section": "Thuốc trừ cỏ",
+"trade": "XinRon 80SC",
+"use": "cỏ/xoài",
+"org": "Anhui Guangxin Agrochemical Co. Ltd.",
+"page": 19
+},
+{
+"entry": 266,
+"section": "Thuốc trừ cỏ",
+"trade": "Novixid® 32.5OD",
+"use": "cỏ/lúa gieo thẳng",
+"org": "Công ty TNHH Corteva Agriscience Việt Nam",
+"page": 19
+},
+{
+"entry": 267,
+"section": "Thuốc trừ cỏ",
+"trade": "Baloric® 310EC",
+"use": "cỏ/lúa gieo thẳng",
+"org": "Công ty TNHH Syngenta Việt Nam",
+"page": 19
+},
+{
+"entry": 268,
+"section": "Thuốc trừ cỏ",
+"trade": "Ziforsuper 150EC",
+"use": "cỏ/ngô",
+"org": "Công ty CP VT Chem",
+"page": 19
+},
+{
+"entry": 269,
+"section": "Thuốc trừ cỏ",
+"trade": "Bistar Plus 200OD",
+"use": "cỏ/cao su",
+"org": "Shandong Runke Chemical Co., Ltd.",
+"page": 20
+},
+{
+"entry": 270,
+"section": "Thuốc trừ cỏ",
+"trade": "New-meptyl 288EC",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH Mekong Agro",
+"page": 20
+},
+{
+"entry": 271,
+"section": "Thuốc trừ cỏ",
+"trade": "Nevi-Isotyl 43OD",
+"use": "cỏ/ngô",
+"org": "Công ty CP Newfarm Việt Nam",
+"page": 20
+},
+{
+"entry": 272,
+"section": "Thuốc trừ cỏ",
+"trade": "Afvglufo 30SL",
+"use": "cỏ/cà phê",
+"org": "Công ty CP Agrifarm Việt Nam",
+"page": 20
+},
+{
+"entry": 272,
+"section": "Thuốc trừ cỏ",
+"trade": "Atglyxim 200SL",
+"use": "cỏ/cà phê",
+"org": "Công ty TNHH MTV XNK Quốc tế An Thành",
+"page": 20
+},
+{
+"entry": 272,
+"section": "Thuốc trừ cỏ",
+"trade": "Gluking 200SL",
+"use": "cỏ/cà phê",
+"org": "Công ty TNHH Nông nghiệp Nhật Nguyệt",
+"page": 20
+},
+{
+"entry": 272,
+"section": "Thuốc trừ cỏ",
+"trade": "Glunium 200SL",
+"use": "cỏ/cà phê",
+"org": "Công ty TNHH Liên Minh Nông Nghiệp Bền Vững",
+"page": 20
+},
+{
+"entry": 272,
+"section": "Thuốc trừ cỏ",
+"trade": "Glusat 200SL",
+"use": "cỏ/cao su",
+"org": "Công ty CP Hoá chất Nông nghiệp và Công nghiệp AIC",
+"page": 20
+},
+{
+"entry": 272,
+"section": "Thuốc trừ cỏ",
+"trade": "Glu-up 200SL",
+"use": "cỏ/cà phê",
+"org": "Công ty CP SX và TM Công nghệ Châu Âu",
+"page": 20
+},
+{
+"entry": 272,
+"section": "Thuốc trừ cỏ",
+"trade": "Lanofosinate 200SL",
+"use": "cỏ/cao su",
+"org": "Công ty CP Hóa nông Lâm Ngọc",
+"page": 20
+},
+{
+"entry": 272,
+"section": "Thuốc trừ cỏ",
+"trade": "Oh Sate 13.5SL",
+"use": "cỏ/cao su, cà phê",
+"org": "Công ty TNHH Kona Crop Science",
+"page": 20
+},
+{
+"entry": 272,
+"section": "Thuốc trừ cỏ",
+"trade": "Paraxon 13.5SL",
+"use": "cỏ/cà phê",
+"org": "Công ty TNHH Thần Nông Việt",
+"page": 20
+},
+{
+"entry": 272,
+"section": "Thuốc trừ cỏ",
+"trade": "Silvodor 200SL",
+"use": "cỏ/cà phê",
+"org": "Công ty CP Đầu tư Quốc tế Long Hưng",
+"page": 20
+},
+{
+"entry": 272,
+"section": "Thuốc trừ cỏ",
+"trade": "VT-Fastar 300SL",
+"use": "cỏ/cà phê",
+"org": "Công ty TNHH CNSH Quốc tế Việt Thái",
+"page": 20
+},
+{
+"entry": 273,
+"section": "Thuốc trừ cỏ",
+"trade": "Halofine 75WG",
+"use": "cỏ/ngô",
+"org": "Jiangsu Agrochem Laboratory Co., Ltd",
+"page": 20
+},
+{
+"entry": 274,
+"section": "Thuốc trừ cỏ",
+"trade": "Hallaan 108EC",
+"use": "cỏ/lạc",
+"org": "Công ty TNHH Hoá nông Á Châu Hà Nội",
+"page": 20
+},
+{
+"entry": 274,
+"section": "Thuốc trừ cỏ",
+"trade": "Nevi-Halo H 108EC",
+"use": "cỏ/đậu tương",
+"org": "Công ty CP Newfarm Việt Nam",
+"page": 20
+},
+{
+"entry": 275,
+"section": "Thuốc trừ cỏ",
+"trade": "Medalylindiavb 32EC",
+"use": "cỏ/lạc",
+"org": "Công ty TNHH Vbook Hoa Kỳ",
+"page": 20
+},
+{
+"entry": 276,
+"section": "Thuốc trừ cỏ",
+"trade": "Terbu rio 55SC",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH Nông nghiệp Công nghệ xanh Bắc Giang",
+"page": 20
+},
+{
+"entry": 277,
+"section": "Thuốc trừ cỏ",
+"trade": "Margin 150 SC",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH Alfa (Sài Gòn)",
+"page": 21
+},
+{
+"entry": 277,
+"section": "Thuốc trừ cỏ",
+"trade": "Metsocali 15SC",
+"use": "cỏ/ngô",
+"org": "Công ty CP Hóa chất Nông nghiệp Hoàng Nông",
+"page": 21
+},
+{
+"entry": 278,
+"section": "Thuốc trừ cỏ",
+"trade": "DB-Naga 15EC",
+"use": "cỏ/lạc, đậu tương",
+"org": "Công ty TNHH Hóa chất Phân bón, Thuốc BVTV Dubai",
+"page": 21
+},
+{
+"entry": 279,
+"section": "Thuốc trừ cỏ",
+"trade": "Nimeto 720EC",
+"use": "cỏ/ngô",
+"org": "Công ty CP Nicotex",
+"page": 21
+},
+{
+"entry": 279,
+"section": "Thuốc trừ cỏ",
+"trade": "T-Cotot 720EC",
+"use": "cỏ/lạc",
+"org": "Công ty CP Nông dược Nhật Thành",
+"page": 21
+},
+{
+"entry": 280,
+"section": "Thuốc trừ cỏ",
+"trade": "Canyon 20WG",
+"use": "cỏ/cao su",
+"org": "Công ty CP Thương mại và Đầu tư Bắc Mỹ",
+"page": 21
+},
+{
+"entry": 281,
+"section": "Thuốc trừ cỏ",
+"trade": "AF-Pendimex 40SC",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH Agrifuture",
+"page": 21
+},
+{
+"entry": 282,
+"section": "Thuốc trừ cỏ",
+"trade": "Thanset 10OD",
+"use": "cỏ/lúa gieo thẳng",
+"org": "Công ty CP ĐT TM và PTNN ADI",
+"page": 21
+},
+{
+"entry": 283,
+"section": "Thuốc trừ cỏ",
+"trade": "Sentazone 500SC",
+"use": "cỏ/mía",
+"org": "Shandong Weifang Rainbow Chemical Co., Ltd.",
+"page": 21
+},
+{
+"entry": 284,
+"section": "Thuốc trừ cỏ",
+"trade": "Navada 34.4SC",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH Giải pháp Nông nghiệp Việt Nam",
+"page": 21
+},
+{
+"entry": 284,
+"section": "Thuốc trừ cỏ",
+"trade": "Temone 34.4SC",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH BVTV TAT Hà Nội",
+"page": 21
+},
+{
+"entry": 284,
+"section": "Thuốc trừ cỏ",
+"trade": "Teppi 8 OD",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH Fujimoto Việt Nam",
+"page": 21
+},
+{
+"entry": 284,
+"section": "Thuốc trừ cỏ",
+"trade": "Vietembo 8 OD",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH TM DV Vietcropchem",
+"page": 21
+},
+{
+"entry": 285,
+"section": "Thuốc trừ cỏ",
+"trade": "Cornean 30SC",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH Bio Delta",
+"page": 21
+},
+{
+"entry": 285,
+"section": "Thuốc trừ cỏ",
+"trade": "Hirosu 30 OD",
+"use": "cỏ/ngô",
+"org": "Công ty CP BVTV I TW",
+"page": 21
+},
+{
+"entry": 285,
+"section": "Thuốc trừ cỏ",
+"trade": "Top Helmer 10 OD",
+"use": "cỏ/ngô",
+"org": "Công ty TNHH B.Helmer",
+"page": 21
+},
+{
+"entry": 286,
+"section": "Thuốc điều hòa sinh trưởng",
+"trade": "Basino 0.01SL",
+"use": "kích thích sinh trưởng/cam",
+"org": "Công ty CP Hợp Trí Summit",
+"page": 21
+},
+{
+"entry": 286,
+"section": "Thuốc điều hòa sinh trưởng",
+"trade": "Brano 0.01SL",
+"use": "kích thích sinh trưởng/cam",
+"org": "Công ty CP Tập đoàn Lộc Trời",
+"page": 21
+},
+{
+"entry": 286,
+"section": "Thuốc điều hòa sinh trưởng",
+"trade": "Petersens 0.01SL",
+"use": "kích thích sinh trưởng/xoài, cam",
+"org": "Công ty TNHH TM SX Thôn Trang",
+"page": 21
+},
+{
+"entry": 287,
+"section": "Thuốc điều hòa sinh trưởng",
+"trade": "Grow Fast 0.004SL",
+"use": "kích thích sinh trưởng/cà chua",
+"org": "Công ty TNHH BVTV TAT Hà Nội",
+"page": 21
+},
+{
+"entry": 288,
+"section": "Thuốc điều hòa sinh trưởng",
+"trade": "ADS-Rantio 250SC",
+"use": "diệt chồi nách/thuốc lá",
+"org": "Công ty TNHH ADU Việt Nam",
+"page": 21
+},
+{
+"entry": 289,
+"section": "Thuốc điều hòa sinh trưởng",
+"trade": "Pacitaly 15WP",
+"use": "điều hòa sinh trưởng/khoai lang",
+"org": "Công ty CP SAM",
+"page": 21
+},
+{
+"entry": 289,
+"section": "Thuốc điều hòa sinh trưởng",
+"trade": "Pakloindia 23SC",
+"use": "điều hòa sinh trưởng/khoai lang",
+"org": "Công ty CP Hóa chất SAM",
+"page": 22
+},
+{
+"entry": 290,
+"section": "Thuốc trừ ốc",
+"trade": "Galix 6GR",
+"use": "ốc sên nhỏ/hoa hồng",
+"org": "Công ty CP Genta Thụy Sĩ",
+"page": 22
+},
+{
+"entry": 291,
+"section": "Thuốc trừ mối",
+"trade": "Bifencid 5.0SC",
+"use": "mối/công trình xây dựng",
+"org": "Công ty TNHH Hóa sinh Vinchem",
+"page": 22
+},
+{
+"entry": 292,
+"section": "Thuốc trừ mối",
+"trade": "Safe 200SC",
+"use": "mối/công trình xây dựng",
+"org": "Công ty TNHH Đầu tư và Phát triển Ngọc Lâm",
+"page": 22
+}
+]
+}

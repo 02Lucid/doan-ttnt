@@ -1,0 +1,8 @@
+dev A: đúng 6/20 | cho qua nhầm 0/9 | kết luận sai 14 | hỏi/từ chối thừa 0 | 1.5s/câu
+dev B: đúng 5/20 | cho qua nhầm 0/9 | kết luận sai 15 | hỏi/từ chối thừa 0 | 3.8s/câu
+dev E: đúng 19/20 | cho qua nhầm 0/9 | kết luận sai 0 | hỏi/từ chối thừa 1 | 4.2s/câu | khung đúng {'cay': 1.0, 'thuoc': 1.0, 'dich_hai': 1.0, 'thi_truong': 0.95, 'ngay_phun': 1.0, 'ngay_eu': 1.0}
+test A: đúng 14/40 | cho qua nhầm 0/23 | kết luận sai 24 | hỏi/từ chối thừa 2 | 1.5s/câu
+test B: đúng 13/40 | cho qua nhầm 0/23 | kết luận sai 23 | hỏi/từ chối thừa 4 | 3.8s/câu
+test E: đúng 39/40 | cho qua nhầm 0/23 | kết luận sai 0 | hỏi/từ chối thừa 1 | 4.2s/câu | khung đúng {'cay': 0.88, 'thuoc': 0.98, 'dich_hai': 0.88, 'thi_truong': 0.98, 'ngay_phun': 1.0, 'ngay_eu': 0.98}
+JSON hỏng: 0 | cụm bị loại vì không có trong câu hỏi: 2
+  [dev 9 E] vàng R ra T | anvin 5sc xit thanh long dom nau di ha lan duoc ko | {'cay': 'thanh long', 'thuoc': 'Anvin 5SC', 'dich_hai': 'dom nau di ha lan'} | hỏi: Tên "Anvin 5SC" chưa rõ. Ý bạn là: Anvil, Anhvinh?
